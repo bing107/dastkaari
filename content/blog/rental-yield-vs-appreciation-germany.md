@@ -4,7 +4,7 @@ slug: "rental-yield-vs-appreciation-germany"
 description: "Rental yield vs appreciation in Germany explained for Pakistani expats: how to calculate both, what the costs do to your return, and how to choose a city."
 date: 2026-12-16
 lastVerified: "2026-12-16"
-draft: true
+draft: false
 showDisclaimer: true
 categories: ["Real Estate & Investment"]
 tags: ["rental yield", "appreciation", "property investment", "germany", "expat", "buy to let", "real estate"]
