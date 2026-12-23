@@ -4,7 +4,7 @@ slug: "german-language-exam-levels-a1-c2"
 description: "German language exam levels A1 to C2 explained: what each level means, which certificates (Goethe, telc, TestDaF, DTZ) count, and which level your visa needs."
 date: 2026-12-23
 lastVerified: "2026-12-23"
-draft: true
+draft: false
 showDisclaimer: true
 categories: ["Settling In"]
 tags: ["german language levels", "A1 to C2", "goethe zertifikat", "telc", "TestDaF", "DTZ", "german exam", "CEFR", "pakistan"]
