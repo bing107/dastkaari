@@ -141,7 +141,7 @@ IT specialists without a comparable degree need proof of their experience instea
 
 You also need secure income, enough living space and basic knowledge of life and law in Germany. The permit [costs EUR 113](https://www.gesetze-im-internet.de/aufenthv/__44.html). See our [exam levels guide](/german-language-exam-levels-a1-c2/).
 
-**Citizenship** normally takes [five years](https://www.gesetze-im-internet.de/stag/__10.html) of legal residence, plus B1 and other conditions. The old three-year fast track no longer exists. Germany doesn't ask you to give up your Pakistani nationality, and Pakistan [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php) among its dual nationality countries. Confirm the current position with the Pakistani authorities before you apply.
+**Citizenship** normally takes [five years](https://www.gesetze-im-internet.de/stag/__10.html) of legal residence, plus B1 and other conditions. The old three-year fast track no longer exists. Germany doesn't ask you to give up your Pakistani nationality. Pakistan's side is less clear. Its passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php) for dual nationality, but the note there only names children of Pakistani parents who grew up in Germany and became German through birth there. **Adults should not assume they keep their Pakistani nationality.** Ask the Pakistani embassy in writing before you apply.
 
 ## Common Problems
 

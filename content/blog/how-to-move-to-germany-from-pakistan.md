@@ -255,9 +255,9 @@ After 5 years of residence (reduced from 8 years under the 2024 reform), you can
 - **Citizenship test:** 33 multiple-choice questions about German law, society, and history (310 possible questions - study materials are freely available online)
 - **Financial independence:** Supporting yourself without social welfare
 - **Clean criminal record**
-- **Dual citizenship:** Germany now allows dual citizenship as of the June 2024 reform. You do NOT have to give up your Pakistani passport
+- **Dual citizenship:** since June 2024, Germany no longer asks you to give up your old nationality. Pakistan's side is less clear. Its passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php) for dual nationality, but the note there only names children of Pakistani parents who grew up in Germany and became German through birth there. **Adults should not assume they keep their Pakistani nationality.** Ask the Pakistani embassy in writing before you apply.
 
-> **Important:** Citizenship rules changed significantly in 2024. The residence requirement dropped from 8 to 5 years (or 3 years with special integration achievements). The dual citizenship reform was a major change that benefits Pakistani nationals.
+> **Important:** Citizenship rules changed significantly in 2024. The residence requirement dropped from 8 to 5 years. The three-year fast track that came with the reform has since been abolished.
 
 ## Common Mistakes to Avoid
 
@@ -338,7 +338,7 @@ Yes. Once you have a valid residence permit and meet income and housing requirem
 
 ### Do I need to give up my Pakistani citizenship?
 
-No. Since June 2024, Germany allows dual citizenship. You can become a German citizen while keeping your Pakistani passport.
+Germany doesn't require it since June 2024. Pakistan's side is less clear. Its passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php) for dual nationality, but the note there only names children of Pakistani parents who grew up in Germany and became German through birth there. **Adults should not assume they keep their Pakistani nationality.** Ask the Pakistani embassy in writing before you apply.
 
 ## Your Next Step
 

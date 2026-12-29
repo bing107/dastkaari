@@ -344,7 +344,7 @@ Here is how the three main work-related visa options compare for Pakistani profe
 | **Employer required?** | No - you work for yourself | Yes - need a job contract | Yes - need a job contract |
 | **Minimum salary** | No fixed minimum (must show sustainability) | EUR 53,100/year (EUR 48,108.60 for shortage occupations) | No fixed minimum |
 | **Degree required?** | Not always (but helps) | Yes - recognized university degree | Depends on the role |
-| **Permanent residency** | After 5 years (3 with B1 German) | After 27 months (21 with B1 German) | After 4-5 years |
+| **Permanent residency** | Normally after 5 years | After 27 months (21 with B1 German) | After 4-5 years |
 | **Family reunification** | Yes (spouse can work) | Yes (spouse can work immediately) | Yes (conditions apply) |
 | **Can change employer?** | N/A - you choose your clients | First 2 years need approval | Need approval |
 | **Best for** | IT consultants, designers, translators, independent professionals | Highly qualified employees | All employed workers |
@@ -412,10 +412,10 @@ Many German companies use intermediaries (*Vermittler*) to find freelancers. Get
 
 The freelancer visa is initially temporary (1-3 years, renewable). After building a successful freelance career, you can apply for:
 
-- **Settlement permit (*Niederlassungserlaubnis*)** after **5 years** (or 3 years with B1 German and sufficient contributions to the pension system)
+- **Settlement permit (*Niederlassungserlaubnis*)** normally after **5 years**. The faster three-year route for the self-employed [doesn't cover freelance permits](https://www.gesetze-im-internet.de/aufenthg_2004/__21.html)
 - **German citizenship** after **5-8 years** (with B1 German, financial self-sufficiency, and integration requirements met)
 
-Pakistan permits dual nationality, and Germany has relaxed its dual citizenship rules as of 2024, so you may not need to renounce your Pakistani citizenship.
+Since 2024, Germany no longer asks you to renounce your old nationality. Pakistan's side is less clear. Its passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php) for dual nationality, but the note there only names children of Pakistani parents who grew up in Germany and became German through birth there. **Adults should not assume they keep their Pakistani nationality.** Ask the Pakistani embassy in writing before you apply.
 
 ## Frequently Asked Questions
 

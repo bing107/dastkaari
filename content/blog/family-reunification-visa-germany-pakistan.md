@@ -315,7 +315,7 @@ A family member can apply for a settlement permit after **5 years** of holding a
 
 ### German Citizenship
 
-After **8 years** of legal residence (reducible to 7 with integration course completion, or 6 with B2 German), family members can apply for German citizenship (Einbürgerung). Since June 2024, Germany allows dual citizenship without restrictions, so your family member can keep their Pakistani passport.
+After [**5 years**](https://www.gesetze-im-internet.de/stag/__10.html) of legal residence, family members can apply for German citizenship (Einbürgerung) if they meet the other conditions, such as B1 German and secure income. Since June 2024, Germany no longer asks them to give up their old nationality. Pakistan's side is less clear. Its passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php) for dual nationality, but the note there only names children of Pakistani parents who grew up in Germany and became German through birth there. **Adults should not assume they keep their Pakistani nationality.** Ask the Pakistani embassy in writing before you apply.
 
 ## Common Rejection Reasons and How to Avoid Them
 
