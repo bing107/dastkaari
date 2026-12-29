@@ -148,7 +148,7 @@ Salary negotiation in Germany follows conventions that differ from both Pakistan
 **How to answer:**
 - Give a range, not a single number. For example: "Based on my research and experience level, I am looking at a range of €58,000 to €65,000 gross per year."
 - Base your range on market data, not your previous salary in Pakistan. German employers do not expect (and legally should not demand) your previous salary.
-- If you are on a Blue Card, be aware of the minimum salary threshold. For 2026, the general threshold is approximately €50,700 and the shortage occupation threshold is approximately €45,934. Your salary must meet the applicable threshold for your Blue Card to be issued.
+- If you are on a Blue Card, be aware of the minimum salary threshold. From January 2027, the general threshold is €53,100 and the shortage occupation threshold is €48,108.60. Your salary must meet the applicable threshold for your Blue Card to be issued.
 
 **What is negotiable beyond base salary:**
 - Bonus structure

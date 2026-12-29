@@ -293,12 +293,12 @@ Expect the entire process to take **3-6 weeks** from first contact to offer. Som
 
 The **EU Blue Card** is the ideal visa for Pakistani tech professionals moving to Germany. IT is officially classified as a **shortage occupation**, which means you benefit from a lower salary threshold.
 
-### Blue Card Requirements for IT Professionals (2026)
+### Blue Card Requirements for IT Professionals (from January 2027)
 
 | Requirement | Details |
 |---|---|
-| Minimum salary (IT/shortage occupation) | **€45,934.20** gross per year |
-| Minimum salary (standard) | €50,700 gross per year |
+| Minimum salary (IT/shortage occupation) | **€48,108.60** gross per year |
+| Minimum salary (standard) | €53,100 gross per year |
 | Degree requirement | Recognized university degree **OR** 2+ years of IT work experience (no degree needed) |
 | Job offer | Must have a binding job offer or contract from a German employer |
 | Processing time | 4-8 weeks (from Pakistan, apply at German Embassy in Islamabad) |
@@ -308,7 +308,7 @@ The **EU Blue Card** is the ideal visa for Pakistani tech professionals moving t
 This is a game-changer. Since the 2024 reform of the Skilled Immigration Act, **IT professionals without a university degree** can qualify for the Blue Card if they have:
 
 - At least **2 years of professional IT experience** (reduced from 3 years) within the past 7 years
-- A salary offer meeting the shortage occupation threshold (€45,934.20 in 2026)
+- A salary offer meeting the shortage occupation threshold (€48,108.60 from January 2027)
 
 This means self-taught developers, bootcamp graduates, and those with diplomas or certifications from Pakistan can qualify - as long as they have the work experience to back it up.
 

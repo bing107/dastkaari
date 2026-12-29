@@ -197,15 +197,15 @@ Use these free tools to calculate your exact net salary:
 
 Enter your gross salary, tax class, state (Bundesland), church tax status, and number of children to get an accurate net figure.
 
-## EU Blue Card Salary Thresholds for 2026
+## EU Blue Card Salary Thresholds from January 2027
 
-If you are coming to Germany on a [Blue Card](/germany-blue-card-guide-pakistanis/), you need to meet minimum salary requirements. These thresholds increased as of January 1, 2026:
+If you are coming to Germany on a [Blue Card](/germany-blue-card-guide-pakistanis/), you need to meet minimum salary requirements. These thresholds apply from January 1, 2027:
 
 | Category | Annual Gross Minimum | Monthly Gross Minimum |
 |----------|---------------------:|----------------------:|
-| **Standard occupations** | €50,700 | €4,225 |
-| **Shortage occupations** (STEM, IT, healthcare) | €45,934 | €3,828 |
-| **Recent graduates** (degree within last 3 years) | €45,934 | €3,828 |
+| **Standard occupations** | €53,100 | €4,425 |
+| **Shortage occupations** (STEM, IT, healthcare) | €48,108.60 | €4,009 |
+| **Recent graduates** (degree within last 3 years) | €48,108.60 | €4,009 |
 
 ### What Counts as a Shortage Occupation?
 
@@ -216,7 +216,7 @@ Most Pakistani professionals qualify for the lower threshold because their field
 - **Healthcare** (doctors, nurses, pharmacists)
 - **Construction and technical trades**
 
-This means a Pakistani software developer can get a Blue Card with a salary as low as **€45,934/year** - achievable even for entry-level positions in most German cities.
+This means a Pakistani software developer can get a Blue Card with a salary as low as **€48,108.60/year** - achievable even for entry-level positions in most German cities.
 
 The thresholds are recalculated annually based on changes to the social security contribution ceiling. They reflect 50% (standard) or 45.3% (shortage) of the pension insurance assessment ceiling.
 
@@ -312,7 +312,7 @@ If the employer cannot move on base salary, negotiate:
 
 ### 6. Know Your Blue Card Floor
 
-If you need a [Blue Card](/germany-blue-card-guide-pakistanis/), remember that the employer **must** pay at least the Blue Card threshold (€50,700 or €45,934 for shortage occupations). This actually gives you leverage - the company cannot go below this floor if they want to sponsor your visa.
+If you need a [Blue Card](/germany-blue-card-guide-pakistanis/), remember that the employer **must** pay at least the Blue Card threshold (€53,100 or €48,108.60 for shortage occupations). This actually gives you leverage - the company cannot go below this floor if they want to sponsor your visa.
 
 ### 7. Do Not Compare to Pakistani Salaries
 

@@ -13,7 +13,7 @@ showDisclaimer: true
 showTOC: true
 ---
 
-You have made it to Germany. You have your residence permit, a job, and an apartment. But your family is still in Pakistan, and you want them by your side. The **family reunification visa** (Familiennachzug) is the legal pathway to bring your spouse, children, and in rare cases your parents to Germany.
+You have made it to Germany. You have your residence permit, a job, and an apartment. But your family is still in Pakistan, and you want them by your side. The **family reunification visa** (Familiennachzug) is the legal pathway to bring your spouse, children, and in some cases your parents to Germany.
 
 This guide covers everything you need to know as a Pakistani living in Germany who wants to reunite with family - from eligibility requirements and document checklists to the new mandatory Consular Services Portal, realistic processing times, and what happens after your family lands in Germany.
 
@@ -29,7 +29,11 @@ Your legally married spouse can apply for a family reunification visa. This is t
 
 Your unmarried children under the age of 18 can join you. If only one parent holds custody, the other parent must provide notarized consent. Children aged 16 or 17 face stricter requirements - they may need to demonstrate German language skills (C1 level) or show that integration into the German way of life is ensured, unless they move together with their parents.
 
-### Parents (Hardship Cases Only)
+### Parents
+
+**If you hold a Blue Card or skilled worker permit** that you first received on or after 1 March 2024, your parents [can apply to join you](https://www.gesetze-im-internet.de/aufenthg_2004/__36.html). It's discretionary. You need secure income, adequate health cover for them and enough living space. Our [Blue Card guide](/germany-blue-card-guide-pakistanis/) has more.
+
+**In all other cases:**
 
 Reunification with parents is extremely difficult. It is only possible to prevent an **exceptional hardship** (außergewöhnliche Härte) - for example, if a parent is seriously ill and has no other family to care for them in Pakistan. You must prove that you can fully support them financially, including private health insurance, and that they will not depend on German social welfare. In practice, very few applications from Pakistan succeed in this category.
 

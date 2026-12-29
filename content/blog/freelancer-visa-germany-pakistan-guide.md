@@ -342,7 +342,7 @@ Here is how the three main work-related visa options compare for Pakistani profe
 | Feature | Freelancer Visa | EU Blue Card | Employment Visa |
 |---|---|---|---|
 | **Employer required?** | No - you work for yourself | Yes - need a job contract | Yes - need a job contract |
-| **Minimum salary** | No fixed minimum (must show sustainability) | EUR 50,700/year (EUR 45,934 for shortage occupations) | No fixed minimum |
+| **Minimum salary** | No fixed minimum (must show sustainability) | EUR 53,100/year (EUR 48,108.60 for shortage occupations) | No fixed minimum |
 | **Degree required?** | Not always (but helps) | Yes - recognized university degree | Depends on the role |
 | **Permanent residency** | After 5 years (3 with B1 German) | After 27 months (21 with B1 German) | After 4-5 years |
 | **Family reunification** | Yes (spouse can work) | Yes (spouse can work immediately) | Yes (conditions apply) |

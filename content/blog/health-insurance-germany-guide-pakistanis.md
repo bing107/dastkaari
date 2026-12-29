@@ -133,7 +133,7 @@ You can opt for private insurance if:
 2. **You are self-employed or a freelancer:** Regardless of income, self-employed people can choose private insurance from day one.
 3. **You are a civil servant (*Beamter*):** Not relevant for most Pakistani expats, but included for completeness.
 
-**Important:** If you are on a Blue Card or work visa and earn between the Blue Card minimum (around EUR 45,934) and EUR 77,400, you **must** stay in public insurance. You do not have the choice to go private until your income crosses the threshold.
+**Important:** If you are on a Blue Card or work visa and earn between the Blue Card minimum (around EUR 48,108.60) and EUR 77,400, you **must** stay in public insurance. You do not have the choice to go private until your income crosses the threshold.
 
 ### How Private Insurance Premiums Work
 

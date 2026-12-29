@@ -55,7 +55,7 @@ If you applied for an extension before your permit expires, you are legally allo
 
 ### 3. Changing Your Employer
 
-If you hold a **Blue Card** or a standard work permit, changing employers usually requires notifying or getting approval from the Ausländerbehörde. For Blue Card holders, this restriction lifts after 12 months with the same employer (reduced from 24 months under the 2024 reforms). But in your first year, you need ABH approval before switching.
+If you hold a **Blue Card**, you don't need permission to change employers. In the first 12 months you must report the change to the Ausländerbehörde, which can pause it for 30 days and refuse it if you no longer meet the [Blue Card](/germany-blue-card-guide-pakistanis/) conditions. With another work permit, check the conditions printed on it and ask the office before you switch.
 
 ### 4. Changing Your Visa Type
 
@@ -136,7 +136,7 @@ Here is what to bring for the most common scenarios:
 ### Additional Documents by Permit Type
 
 **Blue Card application/extension:**
-- [ ] Employment contract showing salary meets the threshold (EUR 50,700 general / EUR 45,934 for shortage occupations as of 2026 - verify current thresholds)
+- [ ] Employment contract showing salary meets the threshold (EUR 53,100 general / EUR 48,108.60 for shortage occupations from 1 January 2027)
 - [ ] University degree recognition (anabin printout showing H+ status, or ZAB recognition certificate)
 - [ ] Latest salary slips (3 months)
 

@@ -196,7 +196,7 @@ Twenty hours at the [2027 minimum wage](https://www.bundesregierung.de/breg-de/a
 | Fast-track by employer | [Not available](https://innen.hessen.de/sites/innen.hessen.de/files/2025-02/aktualisierung_der_anwendungshinweise_des_bundesministeriums_des_inneren_und_fuer_heimat_zum_fachkraefteeinwanderungsgesetz.pdf) | [Priority list in Islamabad](https://pakistan.diplo.de/pk-en/service/4-work-jobseeker-1676106) with a pre-approval letter |
 | Family | Difficult | Blue Card families can apply together with you |
 
-**Our view:** if your degree is comparable and employers already invite you to video interviews, look for a job from Pakistan first. It costs far less, and you arrive with an income. Our [Blue Card guide](/germany-blue-card-guide-pakistanis/) explains that route. Use the 2027 salary figures above.
+**Our view:** if your degree is comparable and employers already invite you to video interviews, look for a job from Pakistan first. It costs far less, and you arrive with an income. Our [Blue Card guide](/germany-blue-card-guide-pakistanis/) explains that route.
 
 The card makes more sense if employers in your field want to meet you in person, you already speak useful German, and you could afford to come home without a job. We wouldn't borrow the blocked amount for it.
 
