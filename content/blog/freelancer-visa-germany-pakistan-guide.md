@@ -210,7 +210,7 @@ Submit your *Fragebogen zur steuerlichen Erfassung* to the local tax office. Thi
 
 ### Route 2: Switching from Another Visa While in Germany
 
-If you are already in Germany on a student visa, [Job Seeker Visa](/chancenkarte-opportunity-card-germany-pakistan/), or another residence permit, you may be able to switch to a freelancer residence permit.
+If you are already in Germany on a student visa, [Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/), or another residence permit, you may be able to switch to a freelancer residence permit.
 
 **Step 1: Check Your Current Permit**
 

@@ -130,7 +130,7 @@ No. Unlike other residence permits, Blue Card holders' spouses are exempt from t
 
 ### Can I apply from inside Germany?
 
-Yes, if you are already in Germany on another valid visa (e.g., tourist visa or job seeker visa), you can apply to convert it to a Blue Card.
+Often yes, if you already hold a residence permit in Germany, for example for studies or a Chancenkarte. A tourist visa normally doesn't allow this switch: you would have to apply for the right visa from abroad.
 
 ---
 

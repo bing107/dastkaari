@@ -59,7 +59,7 @@ If you hold a **Blue Card** or a standard work permit, changing employers usuall
 
 ### 4. Changing Your Visa Type
 
-Want to switch from a student visa to a work permit? From a Job Seeker Visa to a Blue Card? From a work permit to a freelancer visa? All of these require a new application at the Ausländerbehörde. You are essentially applying for a completely new residence title.
+Want to switch from a student visa to a work permit? From a Chancenkarte to a Blue Card? From a work permit to a freelancer visa? All of these require a new application at the Ausländerbehörde. You are essentially applying for a completely new residence title.
 
 ### 5. Permanent Residency Application
 

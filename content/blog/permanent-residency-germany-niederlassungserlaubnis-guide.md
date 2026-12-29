@@ -165,7 +165,6 @@ This pathway does not require pension contributions for the same duration, since
 This is the **default pathway** for anyone who does not qualify for the accelerated routes above. It applies to most residence permit holders, including those on:
 
 - Skilled worker permits (§18a, §18b)
-- [Job Seeker Visa](/germany-job-seeker-visa-pakistan/) holders who transitioned to work permits
 - [Chancenkarte (Opportunity Card)](/chancenkarte-opportunity-card-germany-pakistan/) holders who found employment
 - Family reunification visa holders (non-spouse)
 
@@ -517,9 +516,9 @@ Absolutely. Thousands of non-EU nationals, including Pakistanis, have done it. T
 
 Not usually. If your case is straightforward (stable employment, all documents ready, no complications), you can handle it yourself. Consider a lawyer only if you have gaps in employment, complicated family situations, or previous immigration issues.
 
-### Can I apply for PR while on a job-seeker visa?
+### Can I apply for PR while on a Chancenkarte or job search permit?
 
-No. The job-seeker visa and [Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/) do not count toward the residency requirement for PR. You need a proper work residence permit first.
+No, not directly. You first need a work residence permit. Whether time spent on a [Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/) counts later depends on the rule you apply under, so ask your immigration office.
 
 ---
 
@@ -540,7 +539,6 @@ Permanent residency in Germany is not a distant dream - for most Pakistani profe
 
 - [The Complete EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/)
 - [Chancenkarte (Opportunity Card) - Complete Guide for Pakistanis](/chancenkarte-opportunity-card-germany-pakistan/)
-- [Germany Job Seeker Visa for Pakistanis](/germany-job-seeker-visa-pakistan/)
 
 ---
 

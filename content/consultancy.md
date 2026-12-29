@@ -18,7 +18,7 @@ Now you can book a 1-on-1 video call with us and get answers tailored to your sp
 ## What We Can Help With
 
 - **Blue Card applications** - Requirements, salary thresholds, document checklist, and common mistakes that delay approvals
-- **Visa strategy** - Which visa type makes sense for your profile (Blue Card, Job Seeker, student pathway, freelancer visa, Chancenkarte)
+- **Visa strategy** - Which visa type makes sense for your profile (Blue Card, Chancenkarte, student pathway, freelancer visa)
 - **Document preparation** - What to get attested, translated, and apostilled before you leave Pakistan
 - **Ausländerbehörde appointments** - What to expect, what to bring, and how to handle follow-up requests
 - **Family reunification planning** - Bringing your spouse and children to Germany, income requirements, and timelines

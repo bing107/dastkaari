@@ -35,7 +35,7 @@ The name "Dastkaari" (دستکاری) means craftsmanship in Urdu. We chose it b
 
 Our content is built around five pillars, covering the full journey from Pakistan to Germany and beyond:
 
-**1. Immigration & Visas** — Step-by-step guides for the Blue Card, Job Seeker Visa, family reunification, student visa pathways, freelancer visa, permanent residency, and citizenship. We break down the paperwork so you know exactly what to expect.
+**1. Immigration & Visas** — Step-by-step guides for the Blue Card, Chancenkarte (Opportunity Card), family reunification, student visa pathways, freelancer visa, permanent residency, and citizenship. We break down the paperwork so you know exactly what to expect.
 
 **2. Settling In** — The practical stuff nobody tells you: registering your address (Anmeldung), opening a bank account, choosing health insurance, getting a tax ID, finding housing, and surviving your first month without losing your mind.
 

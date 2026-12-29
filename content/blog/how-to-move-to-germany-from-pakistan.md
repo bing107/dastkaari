@@ -54,7 +54,6 @@ Germany offers several visa routes for Pakistani nationals. The right one depend
 |-----------|-------------|------------------|-----------------|------|-------------|------------|
 | **[EU Blue Card](/germany-blue-card-guide-pakistanis/)** | Skilled workers with a job offer | Recognized degree + job offer meeting salary threshold (€50,700 or €45,934 for shortage occupations in 2026) | 4-12 weeks | €75 visa + €100 permit | Full, employer-specific initially | 21 months (B1 German) or 27 months (A1) |
 | **[Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/)** | Qualified professionals seeking jobs | Points-based: degree, experience, age, language, German connection (need 6+ points) | 4-8 weeks | €75 visa + €100 permit | Side jobs up to 20 hrs/week, trial work | Convert to work permit once employed |
-| **[Job Seeker Visa](/germany-job-seeker-visa-pakistan/)** | Professionals looking for work | Recognized degree + financial means (blocked account, ~€1,091/month; confirm current figure) | 4-12 weeks | €75 | Limited (no full-time work) | Convert to work permit once employed |
 | **[Student Visa](/germany-student-visa-pakistan-guide/)** | University applicants | University admission + [blocked account](/blocked-account-germany-pakistan-fintiba-expatrio/) (~€11,904/year) + health insurance | 6-12 weeks | €75 | 120 full days or 240 half days/year | Via post-graduation work permit |
 | **[Freelancer Visa](/freelancer-visa-germany-pakistan-guide/)** | Self-employed professionals | Business plan + client letters + financial proof | 4-12 weeks | €75 visa + €100 permit | Self-employment only (in approved field) | 5 years (standard route) |
 | **[Family Reunification](/family-reunification-visa-germany-pakistan/)** | Spouses/children of residents | Sponsor in Germany + basic German (A1 for spouses) + financial proof | 8-16 weeks | €75 | Full work rights (for spouses) | Through sponsor's status |
@@ -63,7 +62,7 @@ Germany offers several visa routes for Pakistani nationals. The right one depend
 
 **If you already have a job offer:** The [EU Blue Card](/germany-blue-card-guide-pakistanis/) is the clear winner. It offers the fastest path to PR and the most benefits.
 
-**If you are a qualified professional without a job offer yet:** The [Chancenkarte (Opportunity Card)](/chancenkarte-opportunity-card-germany-pakistan/) is Germany's newest pathway, launched in 2024. It uses a points system based on your qualifications, and lets you come to Germany to search for work. The older [Job Seeker Visa](/germany-job-seeker-visa-pakistan/) is still available but the Chancenkarte is generally more flexible.
+**If you are a qualified professional without a job offer yet:** The [Chancenkarte (Opportunity Card)](/chancenkarte-opportunity-card-germany-pakistan/) is Germany's newest pathway, launched in 2024. Many graduates with a comparable four-year degree qualify without points, others need six. It lets you come to Germany to search for work. It replaced the old job seeker visa for people applying from abroad on 1 June 2024.
 
 **If you want to study:** The [student visa](/germany-student-visa-pakistan-guide/) is your route. Germany's tuition-free education is genuinely world-class, and the 18-month post-study work permit gives you time to find a job and transition to a work permit. You will need a [blocked account](/blocked-account-germany-pakistan-fintiba-expatrio/) to prove financial means.
 
@@ -199,7 +198,7 @@ Once you are settled, focus on building a successful career.
 
 ### Finding a Job
 
-If you arrived on a job-seeking visa (Chancenkarte or Job Seeker Visa), finding employment is your top priority:
+If you arrived on a job-seeking visa (Chancenkarte), finding employment is your top priority:
 
 - **Job portals:** LinkedIn, StepStone, Indeed.de, Xing, and Glassdoor are the main platforms. For tech roles specifically, check our guide on [tech jobs for Pakistani developers](/tech-jobs-germany-pakistani-developers/)
 - **Networking:** Germany's job market is heavily network-driven. Attend meetups, industry events, and join professional communities
@@ -289,7 +288,6 @@ We have created detailed guides covering every aspect of the Pakistan-to-Germany
 
 **Visa and Immigration**
 - [EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/)
-- [Job Seeker Visa Guide](/germany-job-seeker-visa-pakistan/)
 - [Chancenkarte (Opportunity Card) Guide](/chancenkarte-opportunity-card-germany-pakistan/)
 - [Student Visa Guide](/germany-student-visa-pakistan-guide/)
 - [Blocked Account Guide (Fintiba vs Expatrio)](/blocked-account-germany-pakistan-fintiba-expatrio/)
@@ -349,7 +347,7 @@ The move from Pakistan to Germany is a big one, but thousands of Pakistanis make
 **Start here based on your situation:**
 
 - **Have a job offer?** Read the [Blue Card Guide](/germany-blue-card-guide-pakistanis/)
-- **Looking for work?** Read the [Chancenkarte Guide](/chancenkarte-opportunity-card-germany-pakistan/) or [Job Seeker Visa Guide](/germany-job-seeker-visa-pakistan/)
+- **Looking for work?** Read the [Chancenkarte Guide](/chancenkarte-opportunity-card-germany-pakistan/)
 - **Want to study?** Read the [Student Visa Guide](/germany-student-visa-pakistan-guide/)
 - **Self-employed?** Read the [Freelancer Visa Guide](/freelancer-visa-germany-pakistan-guide/)
 - **Joining family?** Read the [Family Reunification Guide](/family-reunification-visa-germany-pakistan/)

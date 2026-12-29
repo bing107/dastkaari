@@ -32,7 +32,7 @@ The key principle is **solidarity**: everyone contributes based on their income,
 
 German law (*Versicherungspflicht*) requires every resident to have health insurance. When you apply for your residence permit at the *Ausländerbehörde*, they will ask for proof of health insurance. Without it, your application can be delayed or denied.
 
-If you are employed, your employer will typically register you with a public insurer on your first day. If you are self-employed, a freelancer, or arriving on a job seeker visa, you need to arrange your own coverage before or immediately after arrival.
+If you are employed, your employer will typically register you with a public insurer on your first day. If you are self-employed, a freelancer, or arriving on a Chancenkarte, you need to arrange your own coverage before or immediately after arrival.
 
 ## Public Health Insurance (GKV): The Default for Most Expats
 
