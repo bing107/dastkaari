@@ -45,23 +45,9 @@ The details vary by case, but the standard route to naturalization (*Einbürgeru
 
 If you're still working out which permit to hold first, our [permanent residency guide](/permanent-residency-germany-niederlassungserlaubnis-guide/) covers the settlement permit, and the [Blue Card guide](/germany-blue-card-guide-pakistanis/) explains the faster routes for skilled workers.
 
-## The Pakistani side: where it gets complicated
+## The Pakistani Side
 
-Germany saying yes is not the end of the story. Pakistan's rules on dual nationality are separate, and they have historically been country-specific.
-
-Pakistan has recognised dual nationality with a list of named countries, rather than with every country. As far as we know, Germany has not been on that list. We can't confirm the current position from here, and rules and notifications can change.
-
-What this could mean in practice:
-
-- Pakistan may not treat you as a dual national once you become German.
-- You might need to go through a formal process with Pakistani authorities, depending on how they treat your case.
-- Your NICOP (National Identity Card for Overseas Pakistanis) is meant for Pakistani citizens. If your Pakistani citizenship ends, that card may no longer apply to you.
-
-Don't assume the best case. Contact the Embassy of Pakistan in Berlin, or NADRA, and get the answer in writing if you can. The Pakistan Ministry of Interior is the authority that publishes the rules.
-
-### Pakistan Origin Card (POC)
-
-People of Pakistani origin who hold another citizenship may be eligible for the Pakistan Origin Card issued by NADRA. It has generally been described as giving visa-free travel to Pakistan and some rights, such as staying long term and owning property. It is not the same as citizenship. Eligibility and the exact benefits are set by NADRA, so check the NADRA website for the current list of what the card does and doesn't cover.
+Pakistan's embassy in Berlin said in [January](https://pakemb.de/wp-content/uploads/2026/01/IMG_2965.jpeg) and [March 2026](https://pakemb.de/wp-content/uploads/2026/03/reclamation_pakistani_nationality.jpg) that Pakistan now has a dual nationality arrangement with Germany, and that people of Pakistani origin who become German don't have to renounce their Pakistani nationality. If you formally renounced it earlier, you can [apply to reclaim it](https://pakemb.de/consular-services/reclamation-of-pakistani-nationality/). The passport office's [country list](https://dgip.gov.pk/immigration/dual_nationality.php) still carries an older, narrower note on Germany, and we couldn't find the legal notification itself. So ask your Pakistani mission for written confirmation before you apply.
 
 ## Property in Pakistan if your status changes
 
