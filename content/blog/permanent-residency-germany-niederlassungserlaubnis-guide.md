@@ -95,8 +95,8 @@ The majority of Pakistani professionals in Germany arrive on Blue Cards, especia
 
 Your Blue Card salary requirements do not change for the PR application, but you must still be employed above the threshold:
 
-- **Standard professions:** EUR 50,700 gross per year
-- **Shortage occupations** (IT, engineering, medicine): EUR 45,934.20 gross per year
+- **Standard professions:** EUR 53,100 gross per year
+- **Shortage occupations** (IT, engineering, medicine): EUR 48,108.60 gross per year
 
 For the full Blue Card breakdown, see our [Complete EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/).
 
@@ -374,33 +374,11 @@ The fastest realistic timeline from landing in Germany to holding a German passp
 
 ---
 
-## Dual Nationality: Great News for Pakistanis
+## Dual Nationality
 
-This is one of the most significant recent developments for Pakistanis in Germany.
+Since June 2024, Germany no longer asks you to give up your old nationality when you become German.
 
-### Pakistan Now Allows Dual Nationality with Germany
-
-As of **January 9, 2026**, Pakistan officially added Germany to its list of dual nationality countries under the Pakistan Citizenship (Amendment) Bill 2024. This means:
-
-- **You can become a German citizen without losing your Pakistani passport**
-- You retain full rights in Pakistan - property ownership, inheritance, CNIC/NICOP
-- Your children can hold both nationalities
-- You can travel to Pakistan on your Pakistani passport and to the EU on your German passport
-
-This change removed the biggest obstacle that previously discouraged many Pakistanis from pursuing German citizenship. Before this amendment, naturalizing as German meant giving up Pakistani nationality, which had implications for property, inheritance, and family ties back home.
-
-### Germany Also Allows Dual Nationality
-
-Germany reformed its nationality law to generally permit dual citizenship. You no longer need to renounce your previous nationality when naturalizing as German, which aligns perfectly with Pakistan's new policy.
-
-### Practical Impact
-
-For Pakistani permanent residents in Germany, the path is now clear:
-
-1. Get your Niederlassungserlaubnis (this guide)
-2. After 5 years of total residency, apply for German citizenship
-3. Keep your Pakistani passport - no renunciation required on either side
-4. Enjoy the benefits of both nationalities
+Pakistan now allows it too: in January 2026 its embassy in Berlin [announced](https://migrando.de/en/news/naturalization/doppelte-staatsbuergerschaft-pakistan-erlaubt-doppelpass-mit-deutschland/) that Pakistanis who become German no longer lose their Pakistani nationality. Germans of Pakistani origin who gave it up earlier can [apply to reclaim it](https://pakemb.de/consular-services/reclamation-of-pakistani-nationality/). Pakistan's passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php), but its page still has an older note that mentions only children born in Germany. So ask the embassy to confirm your own case before you apply.
 
 ---
 

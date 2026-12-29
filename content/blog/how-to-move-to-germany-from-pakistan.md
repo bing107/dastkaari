@@ -255,7 +255,7 @@ After 5 years of residence (reduced from 8 years under the 2024 reform), you can
 - **Citizenship test:** 33 multiple-choice questions about German law, society, and history (310 possible questions - study materials are freely available online)
 - **Financial independence:** Supporting yourself without social welfare
 - **Clean criminal record**
-- **Dual citizenship:** since June 2024, Germany no longer asks you to give up your old nationality. Pakistan's side is less clear. Its passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php) for dual nationality, but the note there only names children of Pakistani parents who grew up in Germany and became German through birth there. **Adults should not assume they keep their Pakistani nationality.** Ask the Pakistani embassy in writing before you apply.
+- **Dual citizenship:** since June 2024, Germany no longer asks you to give up your old nationality. Pakistan now allows it too: in January 2026 its embassy in Berlin [announced](https://migrando.de/en/news/naturalization/doppelte-staatsbuergerschaft-pakistan-erlaubt-doppelpass-mit-deutschland/) that Pakistanis who become German no longer lose their Pakistani nationality. Germans of Pakistani origin who gave it up earlier can [apply to reclaim it](https://pakemb.de/consular-services/reclamation-of-pakistani-nationality/). Pakistan's passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php), but its page still has an older note that mentions only children born in Germany. So ask the embassy to confirm your own case before you apply.
 
 > **Important:** Citizenship rules changed significantly in 2024. The residence requirement dropped from 8 to 5 years. The three-year fast track that came with the reform has since been abolished.
 
@@ -338,7 +338,7 @@ Yes. Once you have a valid residence permit and meet income and housing requirem
 
 ### Do I need to give up my Pakistani citizenship?
 
-Germany doesn't require it since June 2024. Pakistan's side is less clear. Its passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php) for dual nationality, but the note there only names children of Pakistani parents who grew up in Germany and became German through birth there. **Adults should not assume they keep their Pakistani nationality.** Ask the Pakistani embassy in writing before you apply.
+Germany doesn't require it since June 2024. Pakistan now allows it too: in January 2026 its embassy in Berlin [announced](https://migrando.de/en/news/naturalization/doppelte-staatsbuergerschaft-pakistan-erlaubt-doppelpass-mit-deutschland/) that Pakistanis who become German no longer lose their Pakistani nationality. Germans of Pakistani origin who gave it up earlier can [apply to reclaim it](https://pakemb.de/consular-services/reclamation-of-pakistani-nationality/). Pakistan's passport office [lists Germany](https://dgip.gov.pk/immigration/dual_nationality.php), but its page still has an older note that mentions only children born in Germany. So ask the embassy to confirm your own case before you apply.
 
 ## Your Next Step
 
