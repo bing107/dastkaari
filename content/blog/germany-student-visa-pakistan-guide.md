@@ -114,7 +114,7 @@ Three things to check first:
 - **Amount:** the embassy can ask for up to two years of funds in particular cases.
 - **Transfer:** ask your bank in Pakistan which papers it needs, what limits apply and how long it takes.
 
-Our [blocked account guide](/blocked-account-germany-pakistan-fintiba-expatrio/) covers the process. Use the prices above.
+Our [blocked account guide](/blocked-account-germany-pakistan-fintiba-expatrio/) covers the transfer from Pakistan, the attestation and refunds.
 
 ### 5. Apply on the Consular Services Portal
 

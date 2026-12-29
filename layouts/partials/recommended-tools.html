@@ -36,11 +36,18 @@
   {{ end }}
 {{ end }}
 
-{{ if gt (len $unique) 0 }}
+{{/* Only real affiliate partners (partner = true in data/affiliates.toml) appear here */}}
+{{ $shown := slice }}
+{{ range $unique }}
+  {{ $aff := index $affiliates . }}
+  {{ if and $aff $aff.partner }}{{ $shown = $shown | append . }}{{ end }}
+{{ end }}
+
+{{ if gt (len $shown) 0 }}
 <aside class="recommended-tools">
   <h3>Recommended Tools</h3>
   <p class="tools-subtitle">Services we recommend for your move to Germany</p>
-  {{ range $unique }}
+  {{ range $shown }}
     {{ $aff := index $affiliates . }}
     {{ if $aff }}
     <div class="tool-card">

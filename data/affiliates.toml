@@ -1,7 +1,9 @@
 # Affiliate links — managed centrally, used in templates and shortcodes
 # Replace placeholder URLs with your actual referral links after signing up
 
+# partner = true: we have a real referral link. Only these appear in the Recommended Tools box.
 [wise]
+partner = true
 name = "Wise"
 tagline = "Send money to Pakistan with the real exchange rate"
 url = "https://wise.com/invite/dic/hassans69"
@@ -9,6 +11,7 @@ category = "money-transfer"
 cta = "Try Wise Free"
 
 [n26]
+partner = true
 name = "N26"
 tagline = "Open a German bank account in minutes — no paperwork"
 url = "https://n26.com/r/hassanus6957?cid=0JY&lang=en"

@@ -41,7 +41,7 @@ Nothing on this site guarantees that you will receive a visa, residence permit, 
 
 Some links on this website are **affiliate links**. This means that if you click on a link and make a purchase or sign up for a service, we may earn a commission — **at no additional cost to you**.
 
-Our affiliate partners include services such as **Wise, N26, Expatrio, Lingoda, GetSafe, ImmobilienScout24, and NordVPN**, among others.
+Our affiliate partners are **Wise** and **N26**. Links to other services are ordinary links, and we earn nothing from them.
 
 We only recommend products and services that we believe are genuinely useful to Pakistanis moving to or living in Germany. Affiliate relationships do not influence the factual content of our articles. Our recommendations are based on our own experience and research.
 

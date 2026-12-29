@@ -1,319 +1,172 @@
 ---
-title: "Blocked Account Germany - Fintiba vs Expatrio"
+title: "Blocked Account Germany from Pakistan: 2027 Costs and Steps"
 date: 2026-03-09
 slug: "blocked-account-germany-pakistan-fintiba-expatrio"
-description: "Compare Fintiba vs Expatrio vs Deutsche Bank for your German blocked account. EUR 11,904 requirement and step-by-step setup from Pakistan."
+description: "Blocked account for Germany from Pakistan: the 2027 amount, Expatrio and Fintiba fees compared, sending money under SBP rules, and visa refusal refunds."
 tags: ["blocked account", "sperrkonto", "fintiba", "expatrio", "germany", "student visa", "pakistan", "finances"]
 categories: ["Immigration & Visas", "Settling In"]
 pillars: ["Immigration & Visas", "Settling In"]
 draft: false
 author: "Dastkaari"
-lastVerified: "2026-08-02"
+lastVerified: "2026-12-29"
 showDisclaimer: true
 showTOC: true
 ---
 
-If you are a Pakistani student or job seeker planning to move to Germany, one of the first things you need to sort out is a **blocked account** (*Sperrkonto*). It is a mandatory requirement for your German visa application, and you cannot skip it.
+A blocked account (Sperrkonto) proves to the German embassy that you can pay for your stay. For a study visa from Pakistan you need **EUR 11,904 for 12 months**, plus the provider's fees. That's about PKR 3.6 million in total at the end of December 2026. After you arrive, the money comes back to you in monthly payments.
 
-This guide covers everything you need to know: what a blocked account is, the 2026 required amount, a detailed comparison of the top providers, and practical advice for transferring money from Pakistan to Germany - including how to deal with SBP regulations and SWIFT transfers.
+This guide is for students, language learners and job seekers applying from Pakistan. It covers the amount, the fees, the transfer and what happens if your visa is refused.
 
-## What Is a Blocked Account (Sperrkonto)?
+**Affiliate note:** we earn nothing from Expatrio or Fintiba, and this comparison doesn't rank them. The "Recommended Tools" box below shows Wise and N26, our two [affiliate partners](/disclaimer/). We may earn a commission if you sign up there.
 
-A **blocked account** (*Sperrkonto* in German) is a special type of bank account required by the German government as **proof of financial resources**. It shows the German embassy or consulate that you have enough money to support yourself during your stay in Germany.
+## How Much Do You Need in a German Blocked Account?
 
-Unlike a regular bank account, the money in a blocked account is "locked." You cannot withdraw the full amount at once. Instead, a fixed monthly amount is released to your regular German bank account after you arrive in Germany and activate the disbursement.
+The amount depends on your visa:
 
-### Who Needs a Blocked Account?
+| Your purpose | Per month | 12 months | Valid for |
+|--------------|-----------|-----------|-----------|
+| Degree, Studienkolleg or study preparation (Section 16b) | EUR 992 | EUR 11,904 | [2027, official](https://www.bundesanzeiger.de/pub/publication/rcu95YOitFNtByLRPOj/content/rcu95YOitFNtByLRPOj/BAnz%20AT%2031.08.2026%20B1.pdf?inline) |
+| Looking for a study place (Section 17) | EUR 1,091 | EUR 13,092 | [2026](https://www.make-it-in-germany.com/pdf-lebensunterhaltssicherung) |
+| Language course only, not preparing for study (Section 16f) | EUR 1,091 | EUR 13,092 | 2026 |
+| [Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/) (Section 20a) | EUR 1,091 | EUR 13,092 | 2026 |
 
-You need a blocked account if you are applying for:
+We found no official 2027 notice for the three EUR 1,091 visas. For the first two, [the law](https://www.gesetze-im-internet.de/aufenthg_2004/__2.html) sets the study amount plus 10%, which is EUR 1,091.20 a month for 2027. That's slightly more than EUR 1,091. At least one German mission, [in Amman](https://amman.diplo.de/resource/blob/2168088/9ee3098854b9c5fe250cac9237cf1178/merkblatt-arbeitsplatzsuche-chancenkarte-data.pdf), asks for EUR 1,092. Get the exact number from the embassy or the Consular Services Portal before you transfer.
 
-- A **German student visa** (the most common use case for Pakistanis)
-- A **job seeker visa** (see our [Job Seeker Visa guide](/germany-job-seeker-visa-pakistan/))
-- A **language course visa** for stays longer than 90 days
-- Any other national visa where proof of funds is required
+The study amount could change too. A [student aid reform](https://www.bundestag.de/dokumente/textarchiv/2026/kw42-de-bafoeg-1223582) was still before parliament at our last check.
 
-If you are applying for an [EU Blue Card](/germany-blue-card-guide-pakistanis/), you typically prove finances through your employment contract and salary instead.
+Two more points:
 
-## 2026 Required Amount: EUR 11,904
+- The account usually covers one year, or [less if your stay is shorter](https://www.auswaertiges-amt.de/en/sperrkonto-388600). The missions in Pakistan can [ask for up to two years](https://pakistan.diplo.de/pk-en/service/1995528-1995528) in particular cases.
+- The embassy's older student leaflet still says EUR 11,208. Its finance page has the current EUR 11,904.
 
-The German government sets the blocked account amount based on the **BAfoG rate** - the national standard for the minimum amount a student needs to live in Germany.
+## Expatrio vs Fintiba: Fees Over 12 Months
 
-As of **2026**, the required amount is:
+You choose the provider. The Foreign Office [recommends none](https://www.auswaertiges-amt.de/en/sperrkonto-388600) and deleted its old provider list. These are the two we could confirm as open to new customers on 29 December 2026:
 
-| Period | Amount |
-|--------|--------|
-| Per month | **EUR 992** |
-| Per year (12 months) | **EUR 11,904** |
+| | [Expatrio](https://www.expatrio.com/blocked-account) | [Fintiba](https://www.fintiba.com/blocked-account-germany) |
+|---|---|---|
+| Setup fee | EUR 119 | EUR 159 |
+| Monthly fee | EUR 9 | EUR 9.90 |
+| **Fees over 12 months** | **EUR 227** | **EUR 277.80** |
+| Study visa, amount plus fees | EUR 12,131 | EUR 12,181.80 |
+| Same in rupees* | about PKR 3.58 million | about PKR 3.59 million |
+| Document to sign up | Passport, plus your tax number (see below) | Passport, sometimes more depending on nationality |
+| Bank account for payouts | Included, or use your own | You open one yourself |
+| Fees if your visa is refused | Provider's fees refunded | Opening fee and transfer fees not refunded |
 
-This amount has remained stable since the 2024 BAfoG update. You must deposit the full annual amount (EUR 11,904) before your visa appointment, plus any setup fees and buffer amounts required by your provider.
+*At the State Bank of Pakistan's [revaluation rate of PKR 294.79 per euro](https://www.sbp.org.pk/assets/document/mark-to-market-revaluation-exchange-rate-29-december-2026.pdf) on 29 December 2026. Your bank's selling rate will differ, and its charges come on top.
 
-**Important:** The EUR 11,904 is the *minimum*. You cannot deposit less. Some embassies may accept a proportional amount if your stay is shorter than 12 months (for example, EUR 5,952 for a 6-month language course), but always confirm with the German embassy in Islamabad or the consulate in Karachi before your appointment.
+**Your real fees may be higher.** Expatrio charges its monthly fee [from the day the account opens](https://help.expatrio.com/article/kb-360029158292), Fintiba from the day your money arrives. If you wait three months for a visa, that adds about EUR 27 to 30.
 
-### What About the Buffer Amount?
+**Do they accept Pakistanis?** Expatrio has [instructions for Pakistani applicants](https://help.expatrio.com/article/kb-20542675465756). Fintiba has a [page for students from Pakistan](https://www.fintiba.com/germany/visa/student-requirements-pakistan), and Pakistan isn't on its list of excluded groups. Each still checks you individually.
 
-Most providers require you to deposit slightly more than EUR 11,904 to cover:
+**Coracle is closed to new customers.** [Its website](https://www.coracle.de/) says it isn't accepting new applications, so ignore older comparisons that recommend it.
 
-- **Setup fees** (EUR 89–159 depending on the provider)
-- **Monthly maintenance fees** (EUR 4.90–9.90/month)
-- **Currency buffer** (~EUR 100) to absorb exchange rate fluctuations and intermediary bank charges during your SWIFT transfer
+**About cashback:** Expatrio advertises "up to EUR 90" with its insurance package. The small print ties it to an optional tariff at one health insurer. It isn't a refund of your setup fee. Choose [health insurance](/health-insurance-germany-guide-pakistanis/) on its own merits.
 
-Plan to transfer approximately **EUR 12,200–12,300** in total to be safe.
+If you consider another provider, check that it offers the embassy a login code or a contact to verify your account. The [embassy asks for this](https://pakistan.diplo.de/pk-en/service/1995528-1995528).
 
-## Blocked Account Providers: The Big Comparison
+## How to Open a Blocked Account from Pakistan
 
-Deutsche Bank used to be the default option for blocked accounts, but they **stopped offering this service in July 2022**. Today, the main providers are online fintech companies. The three most popular among Pakistani students are **Fintiba**, **Expatrio**, and **Coracle**.
+1. **Confirm the amount** for your visa and the number of months.
+2. **Get your tax number if you choose Expatrio.** Pakistani tax residents [can't activate the account or get payouts](https://help.expatrio.com/article/kb-20542675465756) without one. Your CNIC only counts once you've registered with the FBR. Do this before you fly. With Fintiba, ask whether you need one.
+3. **Apply online** with your passport. Your name must match it exactly.
+4. **Ask about the signature attestation** (see the next section).
+5. **Talk to your bank in Pakistan** before you start the payment.
+6. **Send the full amount shown in your provider's portal.** It should include the fees, so check the breakdown.
+7. **Download the blocking confirmation** once the money arrives, and add it to your visa application.
 
-### Fintiba vs Expatrio vs Coracle: Detailed Comparison
+Fintiba suggests starting [three to four weeks before your visa appointment](https://www.fintiba.com/blocked-account-germany). Allow more time if your bank hasn't handled this before.
 
-| Feature | **Expatrio** | **Fintiba** | **Coracle** |
-|---------|-------------|------------|------------|
-| **Setup fee** | EUR 89 | EUR 159 | EUR 99 (EUR 59 with Prime) |
-| **Monthly fee** | EUR 5.00 | EUR 9.90 | None |
-| **Extension fee** | - | EUR 159 | EUR 60/year |
-| **Total cost (Year 1)** | **~EUR 149** | **~EUR 278** | **~EUR 99** |
-| **Processing time** | ~24 hours | ~24 hours | ~48 hours |
-| **Minimum deposit** | EUR 11,904 + fees | EUR 11,904 + fees + EUR 100 buffer | EUR 11,904 + fees |
-| **Free bank account included** | Yes (Expatrio Bank Account) | No | No |
-| **Health insurance bundle** | Yes (Value Package with cashback) | Yes (separate product) | Yes (Prime package) |
-| **App available** | Yes (iOS & Android) | Yes (iOS & Android) | Yes |
-| **Accepted by all German embassies** | Yes | Yes | Yes |
-| **Officially recognized** | Yes (Federal Foreign Office) | Yes (Federal Foreign Office) | Yes |
-| **Best for** | Budget-conscious students | Students who want an established provider | Students who want lowest ongoing costs |
+## What the Embassy Wants Attested
 
-### Our Recommendation for Pakistani Students
+The [embassy's finance page](https://pakistan.diplo.de/pk-en/service/1995528-1995528) says your signature on the account opening documents must be attested. You can do that at the embassy in Islamabad, the consulate in Karachi or the Honorary Consul in Lahore.
 
-**Expatrio** is the best overall choice for most Pakistani applicants for three reasons:
+- Bring your passport and a black-and-white copy, including the page with your signature.
+- The fee at the embassy is EUR 25, and you need the exact amount. The rupee figure on the page looks out of date, so ask for the current one.
+- Book it separately. It isn't part of your visa appointment.
 
-1. **Lowest total cost.** At EUR 89 setup + EUR 5/month, you save over EUR 100 compared to Fintiba in the first year alone.
-2. **Free bank account included.** The Expatrio Bank Account is automatically connected to your blocked account, so your monthly disbursements go straight into a usable account. With Fintiba, you need to open a separate German bank account.
-3. **Value Package cashback.** If you bundle your blocked account with health insurance through Expatrio's Value Package, you get the EUR 89 setup fee back as cashback once you arrive in Germany and activate both services. That effectively makes the setup fee **zero**.
+The page makes no exception for online providers. Yet Expatrio and Fintiba ask only for a passport at sign-up, and we found no attestation step in their public instructions. **Ask your provider and the embassy in writing** whether you need it.
 
-**Fintiba** is a solid alternative if you prefer a more established brand (they have been around longer and have a strong reputation). The EUR 159 setup fee and EUR 9.90/month are higher, but some students feel more comfortable with Fintiba's customer support and interface.
+## How to Send the Money from Pakistan
 
-**Coracle** is the cheapest option if you only need the blocked account without monthly fees. However, it is newer and less widely discussed in Pakistani student communities, so you may find fewer Urdu/English guides and peer experiences.
+### State Bank rules for students
 
-## Step-by-Step: How to Open a Blocked Account from Pakistan
+The State Bank's [Foreign Exchange Manual, Chapter 17, paragraph 38](https://www.sbp.org.pk/assets/document/Chapter-17-foreign-exchange-manual.pdf) lets banks send up to **USD 70,000 per student per calendar year** for tuition, living expenses and similar costs. For tuition and living expenses, it lists these documents:
 
-The entire process is done online. You do **not** need to visit any German office or bank in person. Here is how it works, using Expatrio as the example (Fintiba and Coracle follow a similar process):
+- the application form (Appendix V-82), filled in by you or your parent or guardian
+- your CNIC or Form B, and your parent's or guardian's CNIC
+- a copy of your passport
+- your admission letter
+- a letter or cost sheet from the university showing the expenses
 
-### Step 1: Register Online (10 minutes)
+Tuition must go straight to the university. Living expenses can be sent to you. The paragraph doesn't mention blocked accounts, so ask your bank how it handles them and what it accepts if your university doesn't issue a cost sheet.
 
-1. Go to [Expatrio.com](https://www.expatrio.com) (or [Fintiba.com](https://www.fintiba.com) if you prefer Fintiba)
-2. Click "Open Blocked Account"
-3. Fill in your personal details - name exactly as it appears on your passport
-4. Upload a scan or clear photo of your **passport** (this is the only document you need for registration)
-5. Select your start date and duration (usually 12 months)
-6. Choose whether you want the Value Package (health insurance bundle)
+**No admission yet, or applying for a Chancenkarte?** This rule is written for students who already have a place abroad. Ask your bank which rule covers you before you pay any provider.
 
-### Step 2: Verify Your Identity
+### Choosing a transfer route
 
-- Expatrio and Fintiba use **video identification** - you will do a short video call where you show your passport
-- Alternatively, some providers accept **document upload verification**
-- This step usually takes 15–30 minutes and can be done from Pakistan
+Both providers work with Flywire for students and TransferMate for others. Your portal shows what's available from Pakistan. We couldn't confirm that you can pay in rupees, so check that first.
 
-### Step 3: Receive Your Account Details
+- **Who can send:** you or close family, such as a parent, spouse, sibling, grandparent, aunt or uncle. [Expatrio](https://help.expatrio.com/article/kb-360014782199) and [Fintiba](https://www.fintiba.com/flywire) both rule out business accounts, and Expatrio also names friends and sponsoring institutions.
+- **Route at Expatrio:** students outside the EU are [normally assigned to Flywire](https://help.expatrio.com/article/kb-360014782199). Expatrio's help pages disagree on whether a direct euro transfer from Pakistan is possible, so follow what your portal shows. If you're offered the direct transfer, send euros only.
+- **Deadline:** a Flywire payment must be [started within 24 to 72 hours](https://help.expatrio.com/article/kb-360014632059) of setting it up, a TransferMate payment within 48 hours. After that you have to renew it, and the amount can change. **Get your bank's approval first, then create the payment in the portal.**
+- **Charges:** for a direct bank transfer, ask your bank for the "OUR" option, where the sender pays the charges. Banks along the way may still deduct something. Ask your provider whether to add a small buffer.
+- **Time:** Fintiba gives 3 to 10 business days for an international bank transfer and 2 to 5 for a Flywire bank transfer. Your bank's own checks come on top.
+- **Receipt:** keep your bank's transfer confirmation. For a direct transfer, ask for the MT103, which helps to trace the money.
 
-Within **24 hours** of verification, you receive:
+Wise isn't a way around this. You [can't pay rupees into it from a bank account](https://wise.com/help/articles/2932334/guide-to-pkr-transfers).
 
-- Your blocked account IBAN (German bank account number)
-- SWIFT/BIC code
-- The exact amount to transfer (EUR 11,904 + fees + buffer)
-- Instructions for the bank transfer
+## After You Arrive in Germany
 
-### Step 4: Transfer Money from Pakistan (The Critical Step)
+1. Register your address. Our [first 30 days checklist](/first-30-days-germany-checklist-pakistanis/) explains how.
+2. Activate the payouts:
+   - **Expatrio** asks for your [passport, proof of address, and visa or residence permit](https://help.expatrio.com/article/kb-16071579621916), plus an identity check online or at a post office.
+   - **Fintiba** asks for your visa and the IBAN of your bank account. Some nationalities need [an extra identity check](https://www.fintiba.com/blocked-account-germany), so ask before you travel.
+3. You then receive the monthly amount, for example EUR 992.
 
-This is where it gets Pakistan-specific. See the detailed section below on [transferring money from Pakistan](#transferring-money-from-pakistan-to-your-blocked-account).
+You can't take out the rest early on your own. The block can only be lifted [with the agreement of the authority named on the account](https://www.auswaertiges-amt.de/en/sperrkonto-388600). Bring separate money for your deposit and first weeks.
 
-### Step 5: Receive Your Blocking Confirmation
+**Second year:** you'll need to show funds again to extend your permit, but it doesn't always have to be a blocked account. Ask your immigration office what it accepts. [Expatrio](https://help.expatrio.com/article/kb-360029158292) and [Fintiba](https://help.fintiba.com/hc/en-gb/articles/360000981234-Are-there-fees-for-the-account-extension-When-and-how-do-I-have-to-pay-them) both charge a new setup fee for an extension.
 
-Once the full amount arrives in your blocked account (usually 3–7 business days after the SWIFT transfer), the provider issues a **Blocking Confirmation** (*Sperrbescheinigung*). This is the official document you need for your visa appointment.
+## If Your Visa Is Refused
 
-- Expatrio: Issued within hours of receiving your funds
-- Fintiba: Issued within 1–2 business days of receiving your funds
+Your blocked money comes back to you. The Foreign Office says the [refusal notice is enough](https://www.auswaertiges-amt.de/en/sperrkonto-388600) to lift the block.
 
-**Print this document** and bring it to your visa appointment at the German embassy in Islamabad or consulate in Karachi.
+- **Expatrio** [refunds its setup and monthly fees](https://help.expatrio.com/article/kb-360001061071) after a refusal. It handles closing requests within four weeks of receiving all documents correctly.
+- **Fintiba** [refunds the blocked amount](https://www.fintiba.com/blocked-account-germany), minus the opening fee and any transfer fees. Ask about the monthly fees and the timing.
 
-### Step 6: Attend Your Visa Appointment
+Other banks can deduct charges on the way back, and the exchange rate may have moved.
 
-Present the Blocking Confirmation along with your other visa documents. The embassy will verify it as part of your financial proof.
+**Changed your mind, or never applied?** You usually need a release letter from the mission. In Pakistan it [costs EUR 36](https://pakistan.diplo.de/pk-en/service/legal-uess-1680522), paid in rupees. Ask your provider first whether you need it. Expatrio keeps its setup fee and the monthly fees in this case.
 
-## Transferring Money from Pakistan to Your Blocked Account
+## Alternatives to a Blocked Account
 
-This is the part that causes the most stress for Pakistani students. Sending EUR 12,000+ from Pakistan involves navigating SBP (State Bank of Pakistan) regulations, high exchange rate spreads, and slow SWIFT transfers. Here is what you need to know.
+The missions in Pakistan [list two others](https://pakistan.diplo.de/pk-en/service/1995528-1995528):
 
-### SBP Regulations on Education Remittances
+- **Obligation letter (Verpflichtungserklärung):** a sponsor living in Germany signs it at their immigration office and proves their income. They become liable for your costs, so it's a serious favour to ask.
+- **Scholarship:** an official German or foreign one. From Pakistan, only HEC scholarships count, not one from a Pakistani university.
 
-The State Bank of Pakistan allows **authorized dealer banks** (your commercial bank) to remit foreign exchange for education abroad. The key rules:
+For the Chancenkarte, a signed part-time contract of up to 20 hours a week [can count towards the amount](https://www.make-it-in-germany.com/pdf-lebensunterhaltssicherung).
 
-- **Annual limit:** Up to **USD 70,000** (or equivalent in EUR) per student per calendar year for tuition fees, living expenses, and related costs. Your blocked account amount of ~EUR 12,200 is well within this limit.
-- **Cash allowance:** Authorized dealers can also release up to **USD 5,000** in cash foreign exchange, endorsed on your passport, for initial expenses like boarding and lodging upon arrival.
-- **Required documentation:** Your bank will ask for specific documents (detailed below).
-
-### Documents Your Pakistani Bank Will Need
-
-When you go to your bank to initiate the SWIFT transfer, bring:
-
-1. **Your CNIC** (Computerized National Identity Card)
-2. **Parent/guardian's CNIC** (if the account is in their name or they are funding the transfer)
-3. **Your passport** (valid, with at least 6 months remaining)
-4. **University admission letter** (from your German university)
-5. **Cost sheet or fee breakdown** from the university showing expenses
-6. **Blocked account details** - the IBAN, SWIFT/BIC code, and exact amount from your provider (Expatrio/Fintiba)
-7. **Form M** (foreign exchange declaration form, your bank will provide this)
-
-**Pro tip:** Some banks may not be familiar with blocked accounts. Print out the Expatrio or Fintiba account details page and explain that this is a mandatory German government requirement for student visas. Bring a printout of the German embassy's website page on blocked accounts as backup.
-
-### Which Pakistani Banks Work Best for SWIFT Transfers to Germany?
-
-Based on community feedback from Pakistani students who have been through this process:
-
-| Bank | Experience | Notes |
-|------|-----------|-------|
-| **HBL (Habib Bank)** | Good | Large international correspondent network. HBL branches in major cities handle education remittances regularly. |
-| **UBL (United Bank)** | Good | Similar to HBL. Their foreign exchange desks are familiar with student remittances. |
-| **MCB Bank** | Good | Reliable for SWIFT transfers. Ask for their foreign remittance desk specifically. |
-| **Standard Chartered Pakistan** | Very good | International bank, so their SWIFT processing is typically faster and smoother. Higher fees though. |
-| **Meezan Bank** | Moderate | Islamic banking option. Can do SWIFT transfers but the process may take slightly longer due to additional compliance checks. |
-| **Bank Alfalah** | Good | Competitive exchange rates in some branches. Ask about their education remittance service. |
-
-**Recommendation:** If you or your parents have an account at HBL, UBL, MCB, or Standard Chartered, use that. If not, HBL is the safest bet for most cities in Pakistan - they handle the highest volume of education-related remittances.
-
-### SWIFT Transfer Tips for Pakistanis
-
-1. **Initiate the transfer early.** SWIFT transfers from Pakistan to Germany take **5–10 business days**. During peak visa season (May–August), it can take longer. Start at least 2–3 weeks before your visa appointment.
-
-2. **Send in EUR, not USD.** Tell your bank to send the transfer in **euros**. If you send USD, the German receiving bank may convert it to EUR at an unfavorable rate, and you could end up short of the required amount.
-
-3. **Add a buffer of EUR 50–100 extra.** Intermediary banks (correspondent banks between your Pakistani bank and the German bank) may deduct charges. If you send exactly EUR 11,904 and a correspondent bank deducts EUR 20, you will be short and your blocking confirmation will be delayed.
-
-4. **Use the OUR (charges on sender) option.** When filling out the SWIFT form at your bank, select **"OUR"** for the charges option. This means all transfer fees are paid by you (the sender) upfront, so the full amount arrives at the destination. The alternatives - "BEN" (beneficiary pays) or "SHA" (shared) - may result in deductions from the transferred amount.
-
-5. **Get the SWIFT reference number.** After initiating the transfer, get the **MT103 SWIFT confirmation** or at minimum the transaction reference number from your bank. You can provide this to Expatrio/Fintiba so they can trace your incoming payment if there are delays.
-
-6. **Check the exchange rate.** Pakistani banks apply a spread (markup) on the EUR/PKR rate. The State Bank reference rate is usually 1–3% lower than what you will actually pay. Compare rates between your bank's branch and their online banking portal - sometimes online rates are slightly better.
-
-7. **Timing matters.** Exchange rates fluctuate. The EUR/PKR rate can move significantly in a week. If you have flexibility, watch the rate for a few days before transferring.
-
-### How Much Will You Actually Pay in PKR?
-
-The total cost in Pakistani Rupees depends on the EUR/PKR exchange rate at the time of transfer. Here is a rough estimate (rates are illustrative - check the current rate before transferring):
-
-| Component | EUR Amount | Approx. PKR (at EUR 1 = PKR 78)* |
-|-----------|-----------|----------------------------------|
-| Blocked account minimum | EUR 11,904 | PKR 928,512 |
-| Setup fee (Expatrio) | EUR 89 | PKR 6,942 |
-| Buffer for fees | EUR 100 | PKR 7,800 |
-| **Total to transfer** | **~EUR 12,093** | **~PKR 943,254** |
-| SWIFT transfer fee (bank) | - | PKR 3,000–8,000 |
-| **Total out-of-pocket** | | **~PKR 950,000–955,000** |
-
-*Exchange rate is illustrative only. Check the actual rate with your bank before transferring. Rates change daily.*
-
-## What Happens After You Arrive in Germany
-
-Once you land in Germany and complete your [first 30 days checklist](/first-30-days-germany-checklist-pakistanis/) (including city registration or *Anmeldung*), here is how the blocked account works:
-
-### Activating Monthly Disbursements
-
-1. **Open a regular German bank account** (Girokonto) - if you used Expatrio, you already have the Expatrio Bank Account. Otherwise, open an account with N26, Commerzbank, or your local Sparkasse.
-2. **Log in to your Expatrio or Fintiba account** and set up the monthly disbursement to your regular account.
-3. **EUR 992/month** will be automatically transferred to your regular account on a set date each month.
-
-### Can You Access More Than EUR 992/Month?
-
-No. The EUR 992 monthly limit is set by German regulations. You cannot withdraw more than this from your blocked account, even in an emergency. This is why having additional savings, a part-time job, or a scholarship is important.
-
-However, once your blocked account is empty (after 12 months), you are no longer bound by this restriction - any new money you earn or receive goes into your regular account.
-
-### Renewing Your Blocked Account
-
-If your study program extends beyond your initial blocked account period, you will need to either:
-
-- **Top up** your existing blocked account with another EUR 11,904 for the next year
-- **Open a new** blocked account (some providers charge extension fees - Fintiba charges EUR 159 for extensions)
-
-Your residence permit renewal (*Aufenthaltserlaubnis*) at the Auslanderbehorde will require proof of continued financial resources.
-
-## Closing Your Blocked Account
-
-You can close your blocked account when:
-
-- You have **permanent employment** in Germany and no longer need it for visa purposes
-- You are **leaving Germany** and want to transfer the remaining balance back
-- Your **residence status changes** (e.g., you get a Blue Card or permanent residency)
-
-To close the account:
-
-1. Log in to your provider's platform
-2. Request account closure
-3. Provide your bank details for the remaining balance transfer
-4. The remaining funds are transferred to your nominated account within a few business days
-
-**Note:** If you are transferring the balance back to Pakistan, SBP regulations on inward remittances apply. The amount will be received in PKR at the prevailing exchange rate.
+The page doesn't list an ordinary Pakistani bank statement as an alternative. Ask the embassy before you rely on one.
 
 ## Frequently Asked Questions
 
-### Can I open a blocked account without a university admission letter?
+### Can I open the account before I have admission?
 
-Yes. The blocked account itself only requires your **passport**. However, your Pakistani bank will need the admission letter to process the SWIFT transfer under education remittance rules. If you are applying for a language course visa, use your language school enrollment letter instead.
+You don't need an admission letter to sign up. Your bank in Pakistan is the hurdle, because the State Bank's student rule needs an admission letter. Fees also start early, so don't open it too soon.
 
-### How long does the whole process take from Pakistan?
+### Can my parents send the money?
 
-| Step | Time |
-|------|------|
-| Account registration + verification | 1–2 days |
-| SWIFT transfer from Pakistan | 5–10 business days |
-| Blocking confirmation issued | 1–2 days after funds arrive |
-| **Total** | **~10–14 business days** |
+Yes, both providers accept transfers from parents. Your bank will need their CNIC.
 
-Start the process **at least 3–4 weeks** before your visa appointment to be safe.
+### Does a blocked account guarantee the visa?
 
-### What if my SWIFT transfer is delayed or lost?
+No. It only covers the money part. See our [student visa guide](/germany-student-visa-pakistan-guide/) for everything else.
 
-Contact your Pakistani bank first and ask them to **trace the transfer** using the MT103 reference number. Also contact your blocked account provider (Expatrio/Fintiba) with the reference number so they can check with their receiving bank. In most cases, delays are caused by intermediary banks holding the transfer for compliance checks.
+## Your Next Step
 
-### Can my parents transfer the money from their account?
+Before you pay anyone, get three answers in writing: the exact amount from the embassy, the attestation question from your provider, and the document list from your bank. Then open the account and send the money.
 
-Yes. The SWIFT transfer does not need to come from your own account. A parent or guardian can send it from their bank account. The Pakistani bank will need the parent's CNIC and your relationship documentation.
-
-### Is Wise (TransferWise) a good option for funding the blocked account?
-
-Wise offers competitive exchange rates and lower fees than traditional SWIFT transfers. However, there are two considerations:
-
-1. Wise transfers from Pakistan have limited EUR sending options - check their current availability
-2. Some blocked account providers require the transfer to come from an account **in your name**. Verify with your provider before using Wise.
-
-If Wise is available for PKR-to-EUR transfers at the time you need it, it can save you money on exchange rates compared to a traditional bank SWIFT transfer.
-
-### What if I get rejected for the visa? Can I get my money back?
-
-Yes. If your visa is denied, you can close your blocked account and get the full deposited amount back (minus any non-refundable setup fees and monthly charges that have already been deducted). The refund process takes about 1–2 weeks.
-
-## Key Takeaways
-
-1. **The 2026 blocked account requirement is EUR 11,904** (EUR 992/month)
-2. **Expatrio is the best value** for Pakistani students - EUR 89 setup, EUR 5/month, free bank account included
-3. **Start early** - the SWIFT transfer from Pakistan alone takes 5–10 business days
-4. **Send in EUR, use OUR charges, add a buffer** to avoid your transfer arriving short
-5. **HBL, UBL, MCB, and Standard Chartered** are the most reliable Pakistani banks for this transfer
-6. **Keep your MT103 SWIFT reference** - you will need it if there are delays
-7. **Budget approximately PKR 950,000–955,000** total (at current approximate rates - always check the actual rate)
-
-Opening a blocked account feels overwhelming when you are doing it for the first time, but it is a straightforward process once you understand the steps. Thousands of Pakistani students do this every year. Start early, follow the steps above, and you will have your Blocking Confirmation ready for your visa appointment.
-
----
-
-**Related guides:**
-- [Germany Student Visa Guide for Pakistanis](/germany-student-visa-pakistan-guide/)
-- [First 30 Days in Germany - Complete Checklist for Pakistanis](/first-30-days-germany-checklist-pakistanis/)
-- [Health Insurance in Germany - Guide for Pakistanis](/health-insurance-germany-guide-pakistanis/)
-- [Cost of Living in Germany for Pakistanis (2026)](/cost-of-living-germany-2026-pakistanis/)
-
----
-
-*This is informational content, not legal or financial advice. Always verify current requirements with official sources or a qualified immigration lawyer. Blocked account amounts and provider fees may change - check the provider's website for the latest pricing.*
-
-**Official sources referenced:**
-- [German Federal Foreign Office - Blocked Bank Accounts](https://www.auswaertiges-amt.de/en/sperrkonto-388600)
-- [State Bank of Pakistan - Foreign Exchange Manual](https://www.sbp.org.pk/)
-- [Make-it-in-Germany.com](https://www.make-it-in-germany.com/)
+**Disclaimer:** This article is for informational purposes only and does not constitute legal advice. Immigration rules change frequently. Always verify current requirements with the relevant German authorities or consult a qualified immigration lawyer.
