@@ -19,7 +19,9 @@
 {{/* SEO Meta */}}
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 <meta name="author" content="{{ with .Params.author }}{{ . }}{{ else }}{{ .Site.Params.author }}{{ end }}">
-<link rel="canonical" href="{{ .Permalink }}">
+{{/* Tag, category and pillar lists are thin copies of the article list: keep them out of search */}}
+{{ if or .Params.noindex (in (slice "term" "taxonomy" "404") .Kind) }}<meta name="robots" content="noindex, follow">{{ end }}
+{{ if ne .Kind "404" }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
 
 {{/* Open Graph */}}
 <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
