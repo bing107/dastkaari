@@ -101,7 +101,7 @@ Social contributions are the other large deduction from your payslip. They are s
 
 The contribution assessment ceilings mean that if you earn above €69,750, your health insurance contributions are capped at that amount. Similarly, pension and unemployment contributions are capped at €101,400. Anything you earn above these ceilings is not subject to those particular contributions.
 
-For more on health insurance specifics, see our [health insurance guide for Pakistanis in Germany](/blog/health-insurance-germany-guide-pakistanis/).
+For more on health insurance specifics, see our [health insurance guide for Pakistanis in Germany](/health-insurance-germany-guide-pakistanis/).
 
 ## Tax ID (Steuerliche Identifikationsnummer) vs. Tax Number (Steuernummer)
 
@@ -172,7 +172,7 @@ Let us walk through what a Pakistani expat actually takes home at different sala
 
 These are estimates. For precise calculations, use a German net salary calculator (Brutto-Netto-Rechner). Your exact numbers depend on your specific health insurance fund, state, age, and number of children.
 
-For detailed salary expectations by profession, see our [salary guide for Pakistani professionals in Germany](/blog/salary-guide-germany-2026-pakistani-professionals/).
+For detailed salary expectations by profession, see our [salary guide for Pakistani professionals in Germany](/salary-guide-germany-2026-pakistani-professionals/).
 
 ## The Annual Tax Return (Steuererklärung) - Why You Should Always File
 
@@ -294,7 +294,7 @@ This works out to **€3,108 per year per child**. For a family with three child
 
 **How to apply:** Submit the application to the Familienkasse (family benefits office), which is part of the Bundesagentur für Arbeit. You will need your Steuer-ID, your children's Steuer-IDs, birth certificates, and proof of your residence permit.
 
-**Important for expats:** If your children still live in Pakistan and have not yet joined you in Germany, you generally **cannot** claim Kindergeld. The children must reside in Germany or another EU/EEA country. Once your family reunification is complete and your children are registered in Germany, you can apply. See our [family reunification guide](/blog/family-reunification-visa-germany-pakistan/) for more details.
+**Important for expats:** If your children still live in Pakistan and have not yet joined you in Germany, you generally **cannot** claim Kindergeld. The children must reside in Germany or another EU/EEA country. Once your family reunification is complete and your children are registered in Germany, you can apply. See our [family reunification guide](/family-reunification-visa-germany-pakistan/) for more details.
 
 **Child tax allowance alternative:** Instead of Kindergeld, the Finanzamt automatically checks whether the **Kinderfreibetrag** (child tax allowance) of **€9,756 per child** (combined child and childcare allowance, 2026) would benefit you more. If your income is high enough that the tax savings from the allowance exceed the Kindergeld payments, the Finanzamt applies the allowance instead. This is calculated automatically - you do not need to choose.
 
@@ -320,7 +320,7 @@ If you work as a freelancer in Germany - a path some Pakistani expats take, espe
 5. **Quarterly VAT returns** (Umsatzsteuervoranmeldung) and annual income tax returns are mandatory.
 6. **More deductions available.** Home office, equipment, software, travel, professional development, and a portion of your rent can all be business expenses.
 
-For a complete walkthrough, see our [freelancer visa guide](/blog/freelancer-visa-germany-pakistan-guide/).
+For a complete walkthrough, see our [freelancer visa guide](/freelancer-visa-germany-pakistan-guide/).
 
 ### Estimated Tax Burden for Freelancers
 
@@ -349,7 +349,7 @@ If you invest in stocks, ETFs, bonds, or other financial instruments while in Ge
 - **Crypto:** Cryptocurrency gains are taxed differently - they are tax-free if held for more than one year. If sold within one year, gains above €1,000 are taxed at your personal income tax rate (not the flat 25%).
 - **Property:** Real estate capital gains are tax-free if you held the property for more than 10 years, or if you lived in it yourself for at least 2 of the last 3 years.
 
-For more on property investment, see our [guide to buying property in Germany](/blog/buy-property-germany-pakistani-expat-guide/).
+For more on property investment, see our [guide to buying property in Germany](/buy-property-germany-pakistani-expat-guide/).
 
 ## Property Tax Implications
 
@@ -441,7 +441,7 @@ Many Pakistanis compare German salaries to Gulf countries (UAE, Saudi Arabia) wh
 
 The higher deductions in Germany buy you **social security, healthcare, pension rights, and a path to permanent settlement.** Your net salary is lower, but your total compensation - including benefits and long-term security - is often comparable or better.
 
-For a detailed breakdown of living costs, see our [cost of living guide for Pakistanis in Germany](/blog/cost-of-living-germany-2026-pakistani-professionals/).
+For a detailed breakdown of living costs, see our [cost of living guide for Pakistanis in Germany](/cost-of-living-germany-2026-pakistanis/).
 
 ## Summary
 

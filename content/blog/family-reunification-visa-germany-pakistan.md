@@ -81,7 +81,7 @@ You will need to provide your rental contract showing the apartment size, or a c
 
 You must have health insurance that will cover your family members, or they must arrange their own. Public health insurance (gesetzliche Krankenversicherung) in Germany automatically covers your spouse and children under family insurance (Familienversicherung) if they have no income. If you are privately insured, your family members each need their own private policy.
 
-For details on choosing the right insurance, see our [Health Insurance Guide for Pakistanis in Germany](/blog/health-insurance-germany-guide-pakistanis/).
+For details on choosing the right insurance, see our [Health Insurance Guide for Pakistanis in Germany](/health-insurance-germany-guide-pakistanis/).
 
 ## Spouse Visa Requirements in Detail
 
@@ -95,7 +95,7 @@ The applicant spouse in Pakistan must pass a **Goethe-Zertifikat A1: Start Deuts
 
 You do **not** need the A1 certificate if your spouse in Germany holds:
 
-- An **EU Blue Card** - This is the biggest advantage of the Blue Card for families. Your spouse can come without any German language requirement. (Read our [EU Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/) to learn more.)
+- An **EU Blue Card** - This is the biggest advantage of the Blue Card for families. Your spouse can come without any German language requirement. (Read our [EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/) to learn more.)
 - A **settlement permit** (Niederlassungserlaubnis) obtained as a highly qualified worker
 - Recognition as a **researcher** under Section 18d AufenthG
 
@@ -272,7 +272,7 @@ Once your family member arrives with the family reunification visa, the clock st
 
 ### First 2 Weeks: Critical Steps
 
-1. **Anmeldung (Address Registration)** - Register at the local Bürgeramt within 14 days of moving into your apartment. This is mandatory. See our [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/) for the full list.
+1. **Anmeldung (Address Registration)** - Register at the local Bürgeramt within 14 days of moving into your apartment. This is mandatory. See our [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/) for the full list.
 
 2. **Apply for Aufenthaltserlaubnis (Residence Permit)** - The family reunification visa is temporary (usually 90 days). Your family member must apply for a residence permit at the local Ausländerbehörde before the visa expires. Book this appointment as early as possible - in cities like Berlin, wait times can be months.
 
@@ -369,7 +369,7 @@ Understanding why applications get rejected helps you submit a stronger applicat
 
 ### Blue Card Holders
 
-If you hold an [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/), family reunification is significantly easier:
+If you hold an [EU Blue Card](/germany-blue-card-guide-pakistanis/), family reunification is significantly easier:
 
 - **No A1 requirement** for your spouse
 - **No waiting period** - you can apply for family reunification immediately after receiving your Blue Card

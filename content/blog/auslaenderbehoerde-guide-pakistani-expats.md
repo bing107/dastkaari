@@ -31,7 +31,7 @@ Their responsibilities include:
 - **Extending residence permits** when your current one is about to expire
 - **Changing visa types** - for example, switching from a student visa to a work permit
 - **Processing employer changes** for Blue Card and work permit holders
-- **Issuing permanent residency** (*Niederlassungserlaubnis*) - see our [complete PR guide](/blog/permanent-residency-germany-niederlassungserlaubnis-guide/)
+- **Issuing permanent residency** (*Niederlassungserlaubnis*) - see our [complete PR guide](/permanent-residency-germany-niederlassungserlaubnis-guide/)
 - **Issuing the Fiktionsbescheinigung** (temporary permit while your application is being processed)
 - **Processing family reunification** cases for spouses and children joining you
 
@@ -43,7 +43,7 @@ Here are the main reasons you will need an appointment:
 
 ### 1. Initial Residence Permit (After Arriving in Germany)
 
-When you first arrive in Germany on a national visa (type D), your visa is typically valid for 3-6 months. During this time, you **must** apply for a residence permit at the Ausländerbehörde. Do not wait until the last week. Start the process immediately after your [Anmeldung (city registration)](/blog/first-30-days-germany-checklist-pakistanis/).
+When you first arrive in Germany on a national visa (type D), your visa is typically valid for 3-6 months. During this time, you **must** apply for a residence permit at the Ausländerbehörde. Do not wait until the last week. Start the process immediately after your [Anmeldung (city registration)](/first-30-days-germany-checklist-pakistanis/).
 
 **Timeline:** Apply within the first 2-4 weeks of arrival. Even if your visa is valid for 6 months, booking an appointment can take weeks or months, so start early.
 
@@ -63,7 +63,7 @@ Want to switch from a student visa to a work permit? From a Job Seeker Visa to a
 
 ### 5. Permanent Residency Application
 
-When you qualify for *Niederlassungserlaubnis* (permanent residency), you apply at - you guessed it - the Ausländerbehörde. This is the big one. Check our [permanent residency guide](/blog/permanent-residency-germany-niederlassungserlaubnis-guide/) for detailed eligibility timelines.
+When you qualify for *Niederlassungserlaubnis* (permanent residency), you apply at - you guessed it - the Ausländerbehörde. This is the big one. Check our [permanent residency guide](/permanent-residency-germany-niederlassungserlaubnis-guide/) for detailed eligibility timelines.
 
 ### 6. Other Situations
 
@@ -235,7 +235,7 @@ These tips come from years of collective experience among Pakistani expats who h
 
 5. **Ask for everything in writing.** If a Sachbearbeiter tells you something verbally - especially if it contradicts what you have read online - ask them to write it down or send it to you by email. Verbal promises are worthless in German bureaucracy.
 
-6. **Follow up in writing if you do not hear back.** If your application has been pending for longer than the stated processing time, send a formal letter (Fristsetzung) giving them a deadline to respond. We cover this in detail in our [bureaucracy survival guide](/blog/german-bureaucracy-survival-guide-pakistanis/).
+6. **Follow up in writing if you do not hear back.** If your application has been pending for longer than the stated processing time, send a formal letter (Fristsetzung) giving them a deadline to respond. We cover this in detail in our [bureaucracy survival guide](/german-bureaucracy-survival-guide-pakistanis/).
 
 7. **Learn at least basic German.** Even A2-level German makes a massive difference. Your Sachbearbeiter will be more patient, more helpful, and more willing to go the extra mile if you make an effort in their language.
 
@@ -462,7 +462,7 @@ The Ausländerbehörde is an unavoidable part of life as a Pakistani in Germany.
 
 And remember: every single Pakistani who has built a successful life in Germany has sat in that same waiting room, clutching that same plastic folder full of documents, wondering if they brought enough passport photos. They made it through, and so will you.
 
-For more on navigating German bureaucracy, check out our [German bureaucracy survival guide for Pakistanis](/blog/german-bureaucracy-survival-guide-pakistanis/). And if you have just arrived, do not miss our [first 30 days in Germany checklist](/blog/first-30-days-germany-checklist-pakistanis/).
+For more on navigating German bureaucracy, check out our [German bureaucracy survival guide for Pakistanis](/german-bureaucracy-survival-guide-pakistanis/). And if you have just arrived, do not miss our [first 30 days in Germany checklist](/first-30-days-germany-checklist-pakistanis/).
 
 ---
 

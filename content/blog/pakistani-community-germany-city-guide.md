@@ -19,7 +19,7 @@ The good news: the **Pakistani community in Germany** is larger, more establishe
 
 This guide is your city-by-city map to finding Pakistani restaurants, halal grocery stores, mosques with Urdu or English khutbahs, community organizations, and cultural events. Whether you just landed last week or have been here for years, this will help you find your people.
 
-If you are still in the early stages of settling in, check out our [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/) for a step-by-step plan.
+If you are still in the early stages of settling in, check out our [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/) for a step-by-step plan.
 
 ## The Pakistani Diaspora in Germany: A Quick Overview
 
@@ -99,7 +99,7 @@ Berlin has over 80 mosques. While most conduct khutbahs in Turkish or Arabic, se
 
 **Tips for Berlin**
 
-Berlin is the most affordable major German city for rent and dining out. The Pakistani food scene here is arguably the best in Germany. Check our [cost of living guide](/blog/cost-of-living-germany-2026-pakistanis/) and [housing guide](/blog/finding-housing-germany-guide-pakistanis/) for Berlin-specific tips.
+Berlin is the most affordable major German city for rent and dining out. The Pakistani food scene here is arguably the best in Germany. Check our [cost of living guide](/cost-of-living-germany-2026-pakistanis/) and [housing guide](/finding-housing-germany-guide-pakistanis/) for Berlin-specific tips.
 
 ---
 
@@ -380,6 +380,6 @@ The key is to be proactive. Join the Facebook groups before you arrive. Walk int
 
 You are not choosing between two identities. You are building a life that holds both.
 
-If you are still planning your move, start with our [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/). For budgeting your new life, see our [Cost of Living in Germany guide](/blog/cost-of-living-germany-2026-pakistanis/). And when you are ready to find a place to live, our [Housing Guide](/blog/finding-housing-germany-guide-pakistanis/) has you covered.
+If you are still planning your move, start with our [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/). For budgeting your new life, see our [Cost of Living in Germany guide](/cost-of-living-germany-2026-pakistanis/). And when you are ready to find a place to live, our [Housing Guide](/finding-housing-germany-guide-pakistanis/) has you covered.
 
 *Welcome to Germany. Khush amdeed.*

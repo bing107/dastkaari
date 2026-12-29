@@ -116,7 +116,7 @@ After arriving in Germany:
 
 ## After You Arrive
 
-Once you are in Germany with your Blue Card, you will need to handle several things quickly. We cover these in detail in our [First 30 Days in Germany](/blog/first-30-days-germany-checklist/) checklist.
+Once you are in Germany with your Blue Card, you will need to handle several things quickly. We cover these in detail in our [First 30 Days in Germany](/first-30-days-germany-checklist-pakistanis/) checklist.
 
 ## Frequently Asked Questions
 

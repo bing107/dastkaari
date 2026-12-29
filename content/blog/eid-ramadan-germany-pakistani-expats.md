@@ -19,7 +19,7 @@ If you have felt that silence, this guide is for you. The truth is, **Eid and Ra
 
 This guide covers everything: fasting schedules (including those brutal summer Ramadans), your rights at work, where to find community iftars, Eid prayer locations, Qurbani rules, and where to buy Rooh Afza in March. Let us make your Ramadan in Germany feel a little more like home.
 
-If you are new to Germany, start with our [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/) to get your basics sorted before Ramadan arrives.
+If you are new to Germany, start with our [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/) to get your basics sorted before Ramadan arrives.
 
 ## Ramadan Fasting in Germany: What to Expect
 
@@ -77,7 +77,7 @@ Most German colleagues and managers are respectful once they understand what Ram
 - **Adjusted start/end times:** If suhoor is at 4:00 AM and you are exhausted by 3:00 PM, ask about shifting your hours slightly. German workplaces with Gleitzeit (flextime) can often accommodate this.
 - **Working from home:** If your role allows it, request a few more home office days during Ramadan. This eliminates commute fatigue and lets you manage energy better.
 
-For more on navigating German workplace norms, read our [German Work Culture Guide](/blog/german-work-culture-guide-pakistanis/).
+For more on navigating German workplace norms, read our [German Work Culture Guide](/german-work-culture-guide-pakistanis/).
 
 ### Managing Energy During Ramadan
 
@@ -124,7 +124,7 @@ Taraweeh prayers are the spiritual heart of Ramadan, and finding a mosque where 
 - **Ahmadiyya mosques:** Active community with mosques across Germany, particularly the Bait-ul-Rasheed in Hamburg and Bait-un-Nasir in Augsburg.
 - **Musallahs and prayer rooms:** Many cities have small prayer rooms in residential areas. These are intimate, community-driven, and often the warmest places for taraweeh.
 
-For a detailed list of mosques with Pakistani communities, see our [Pakistani Community in Germany City Guide](/blog/pakistani-community-germany-city-guide/).
+For a detailed list of mosques with Pakistani communities, see our [Pakistani Community in Germany City Guide](/pakistani-community-germany-city-guide/).
 
 ### Taraweeh Logistics
 
@@ -253,7 +253,7 @@ Eid is not complete without sending Eidi to nieces, nephews, and younger cousins
 - **Western Union:** More expensive but useful for cash pickup if the recipient does not have a bank account.
 - **Your German bank (Auslandsüberweisung):** Usually the worst option - high fees, poor exchange rates, slow.
 
-For a full comparison of transfer services, read our detailed guide on [Sending Money from Germany to Pakistan](/blog/send-money-pakistan-germany-cheapest-ways/).
+For a full comparison of transfer services, read our detailed guide on [Sending Money from Germany to Pakistan](/send-money-pakistan-germany-cheapest-ways/).
 
 **Eidi tip:** Send it a day or two before Eid so it arrives on time. Eid morning WhatsApp calls with excited kids showing off their Eidi hit differently when you are 6,000 km away.
 
@@ -284,7 +284,7 @@ You cannot have a proper Pakistani Ramadan without the right ingredients. Here i
 - **Munich:** Schwanthalerstraße area, Indian/Pakistani stores near Hauptbahnhof
 - **Cologne:** Keupstraße (Turkish) and Eigelstein area
 
-For a complete city-by-city list of Pakistani grocery stores, see our [Pakistani Community in Germany City Guide](/blog/pakistani-community-germany-city-guide/).
+For a complete city-by-city list of Pakistani grocery stores, see our [Pakistani Community in Germany City Guide](/pakistani-community-germany-city-guide/).
 
 **Online options:** Amazon.de has become surprisingly good for South Asian groceries. Rooh Afza, shan masala boxes, and even frozen parathas are available with Prime delivery. Websites like desiclik.com and Asia Food Land also deliver across Germany.
 
@@ -390,4 +390,4 @@ Ramadan Mubarak. Eid Mubarak. And welcome to your new home.
 
 ---
 
-*For more on connecting with the Pakistani community in Germany, read our [Pakistani Community in Germany City Guide](/blog/pakistani-community-germany-city-guide/). If you are still settling in, our [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/) covers all the essentials.*
+*For more on connecting with the Pakistani community in Germany, read our [Pakistani Community in Germany City Guide](/pakistani-community-germany-city-guide/). If you are still settling in, our [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/) covers all the essentials.*

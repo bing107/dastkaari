@@ -119,7 +119,7 @@ Many Pakistani professionals debate between Munich and Berlin. Here is the reali
 - **Berlin** has a lower cost of living, a larger Pakistani community, more English-friendly workplaces (especially in tech startups), and a more international atmosphere.
 - **Net purchasing power** often ends up similar. Munich's higher salary is largely absorbed by higher housing costs.
 
-For a detailed cost breakdown, see our [Cost of Living Guide for Pakistanis in Germany](/blog/cost-of-living-germany-2026-pakistanis/).
+For a detailed cost breakdown, see our [Cost of Living Guide for Pakistanis in Germany](/cost-of-living-germany-2026-pakistanis/).
 
 ## Gross vs. Net Salary: What You Actually Take Home
 
@@ -199,7 +199,7 @@ Enter your gross salary, tax class, state (Bundesland), church tax status, and n
 
 ## EU Blue Card Salary Thresholds for 2026
 
-If you are coming to Germany on a [Blue Card](/blog/germany-blue-card-guide-pakistanis/), you need to meet minimum salary requirements. These thresholds increased as of January 1, 2026:
+If you are coming to Germany on a [Blue Card](/germany-blue-card-guide-pakistanis/), you need to meet minimum salary requirements. These thresholds increased as of January 1, 2026:
 
 | Category | Annual Gross Minimum | Monthly Gross Minimum |
 |----------|---------------------:|----------------------:|
@@ -312,7 +312,7 @@ If the employer cannot move on base salary, negotiate:
 
 ### 6. Know Your Blue Card Floor
 
-If you need a [Blue Card](/blog/germany-blue-card-guide-pakistanis/), remember that the employer **must** pay at least the Blue Card threshold (€50,700 or €45,934 for shortage occupations). This actually gives you leverage - the company cannot go below this floor if they want to sponsor your visa.
+If you need a [Blue Card](/germany-blue-card-guide-pakistanis/), remember that the employer **must** pay at least the Blue Card threshold (€50,700 or €45,934 for shortage occupations). This actually gives you leverage - the company cannot go below this floor if they want to sponsor your visa.
 
 ### 7. Do Not Compare to Pakistani Salaries
 
@@ -339,7 +339,7 @@ Here is a practical comparison showing what different salaries feel like in each
 
 **Key insight:** Despite significant gross salary differences, the **savings potential is remarkably similar** across cities. Munich's higher salary is almost entirely absorbed by higher rent. Berlin and Cologne offer the most relaxed lifestyle for the money, while Frankfurt and Stuttgart offer the best balance of salary and cost.
 
-For a full breakdown of monthly expenses, see our [Cost of Living Guide](/blog/cost-of-living-germany-2026-pakistanis/).
+For a full breakdown of monthly expenses, see our [Cost of Living Guide](/cost-of-living-germany-2026-pakistanis/).
 
 ## Salary Growth and Career Progression
 
@@ -406,9 +406,9 @@ Gross salaries in Germany are typically 10–20% lower than the UK and 30–50% 
 
 ## What to Read Next
 
-- **[The Complete EU Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/)** - Everything you need to know about getting your work permit
-- **[Cost of Living in Germany 2026](/blog/cost-of-living-germany-2026-pakistanis/)** - Detailed breakdown of monthly expenses by city
-- **[Health Insurance in Germany](/blog/health-insurance-germany-guide-pakistanis/)** - Public vs. private, how to choose, and what it costs
+- **[The Complete EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/)** - Everything you need to know about getting your work permit
+- **[Cost of Living in Germany 2026](/cost-of-living-germany-2026-pakistanis/)** - Detailed breakdown of monthly expenses by city
+- **[Health Insurance in Germany](/health-insurance-germany-guide-pakistanis/)** - Public vs. private, how to choose, and what it costs
 
 ---
 

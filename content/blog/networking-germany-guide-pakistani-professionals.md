@@ -41,7 +41,7 @@ This does not mean Germans are unfriendly. It means the relationship escalation 
 
 When a German professional says "I cannot help you with that," they mean exactly that. It is not passive-aggression, and it is not a negotiation opening. Similarly, when they give feedback on your work, it will be direct. This directness actually makes networking easier once you get used to it - you always know where you stand.
 
-For more on how German work culture differs from what you are used to, read our [guide to German work culture for Pakistanis](/blog/german-work-culture-guide-pakistanis/).
+For more on how German work culture differs from what you are used to, read our [guide to German work culture for Pakistanis](/german-work-culture-guide-pakistanis/).
 
 ## LinkedIn Germany: Different from What You Are Used To
 
@@ -60,7 +60,7 @@ LinkedIn is the dominant international professional network in Germany, with ove
 2. **Location:** Set it to your German city, or the city you are moving to. Recruiters filter by location.
 3. **Language:** Write your profile in English. Most international companies and recruiters in Germany search in English. If you speak German, add a German summary section as well.
 4. **Photo:** Professional headshot. This matters more in Germany than in many countries.
-5. **Experience:** Quantify achievements. German employers want specifics, not vague descriptions. See our [CV guide for Pakistani professionals](/blog/german-cv-resume-guide-pakistani-professionals/) for detailed formatting advice.
+5. **Experience:** Quantify achievements. German employers want specifics, not vague descriptions. See our [CV guide for Pakistani professionals](/german-cv-resume-guide-pakistani-professionals/) for detailed formatting advice.
 
 ### LinkedIn Outreach Script
 
@@ -363,7 +363,7 @@ Learning from others' mistakes saves time. Here are patterns we have seen repeat
 
 5. **Not following up.** Meeting someone is step one. The relationship is built in the follow-up - the LinkedIn message the next day, the article you send them a week later, the coffee you suggest a month later.
 
-For more on finding the right opportunities to apply your network, check out our guide to [tech jobs in Germany for Pakistani developers](/blog/tech-jobs-germany-pakistani-developers/).
+For more on finding the right opportunities to apply your network, check out our guide to [tech jobs in Germany for Pakistani developers](/tech-jobs-germany-pakistani-developers/).
 
 ## Final Thoughts
 

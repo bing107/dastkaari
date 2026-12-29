@@ -176,7 +176,7 @@ Here are realistic gross annual salary ranges in euros for 2026. These are base 
 
 > **Important:** These are gross salaries. After taxes and social contributions (health insurance, pension, unemployment insurance), your net take-home will be roughly 55-65% of gross, depending on your tax class and whether you are married. Use a German salary calculator like [Brutto-Netto-Rechner](https://www.brutto-netto-rechner.info/) to estimate your net pay.
 
-For a detailed breakdown across all professions, see our [Salary Guide for Pakistani Professionals in Germany 2026](/blog/salary-guide-germany-2026-pakistani-professionals/).
+For a detailed breakdown across all professions, see our [Salary Guide for Pakistani Professionals in Germany 2026](/salary-guide-germany-2026-pakistani-professionals/).
 
 ## Top Employers Hiring International Talent
 
@@ -317,7 +317,7 @@ This means self-taught developers, bootcamp graduates, and those with diplomas o
 - **21 months** with B1 German language skills
 - **27 months** with A1 German language skills
 
-For a complete walkthrough of the Blue Card application process, required documents, and tips, read our [EU Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/).
+For a complete walkthrough of the Blue Card application process, required documents, and tips, read our [EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/).
 
 ## Working Culture in German Tech Companies
 
@@ -385,7 +385,7 @@ German CVs have specific conventions that differ from what you may be used to. K
 - **Include your date of birth and nationality** (standard in Germany)
 - **Write it in English** for tech roles at international companies
 
-For a complete guide on formatting your CV for the German market, read our [German CV/Resume Guide for Pakistani Professionals](/blog/german-cv-resume-guide-pakistani-professionals/).
+For a complete guide on formatting your CV for the German market, read our [German CV/Resume Guide for Pakistani Professionals](/german-cv-resume-guide-pakistani-professionals/).
 
 ### Your Portfolio
 
@@ -416,7 +416,7 @@ Here is a concrete plan to go from reading this guide to landing a tech job in G
 - Start a list of 20 target companies from this guide
 
 **This Month:**
-- Format your CV using [German standards](/blog/german-cv-resume-guide-pakistani-professionals/)
+- Format your CV using [German standards](/german-cv-resume-guide-pakistani-professionals/)
 - Apply to 5-10 jobs per week
 - Start a free German course on Duolingo or Deutsche Welle
 - Practice LeetCode (focus on medium difficulty)
@@ -427,7 +427,7 @@ Here is a concrete plan to go from reading this guide to landing a tech job in G
 - Target your first interview
 
 **Once You Have an Offer:**
-- Read our [Blue Card Guide](/blog/germany-blue-card-guide-pakistanis/) and start the visa process
+- Read our [Blue Card Guide](/germany-blue-card-guide-pakistanis/) and start the visa process
 - Ask your employer about relocation support
 - Join Pakistani community WhatsApp groups in your destination city
 

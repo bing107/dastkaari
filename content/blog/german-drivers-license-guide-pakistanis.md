@@ -27,7 +27,7 @@ Here is how it works:
 - During these 6 months, you **must** carry your Pakistani license along with either a **certified German translation** or an **International Driving Permit (IDP)** issued in Pakistan.
 - After 6 months, your Pakistani license is no longer valid for driving in Germany. If you are caught driving with it, you face fines and potentially criminal charges for driving without a license (Fahren ohne Fahrerlaubnis).
 
-**Important:** The 6-month clock starts ticking from your Anmeldung, so register your address promptly after arrival. See our [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/) for the full registration process.
+**Important:** The 6-month clock starts ticking from your Anmeldung, so register your address promptly after arrival. See our [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/) for the full registration process.
 
 ### International Driving Permit (IDP) - A Temporary Solution
 
@@ -232,7 +232,7 @@ Here is a realistic cost breakdown for getting a German driver's license in 2026
 
 **Why the range is so wide:** The biggest variable is how many regular practice lessons you need. An experienced Pakistani driver who adapts quickly to German rules might need 18-22 lessons. Someone who has never driven may need 30-40+. Each lesson at EUR 55-75 adds up fast.
 
-**Budget tip:** Set aside EUR 3,000 as your working budget. If you come in under, great. If you need more, you will not be caught off guard. Factor this into your [cost of living calculations](/blog/cost-of-living-germany-2026-pakistanis/).
+**Budget tip:** Set aside EUR 3,000 as your working budget. If you come in under, great. If you need more, you will not be caught off guard. Factor this into your [cost of living calculations](/cost-of-living-germany-2026-pakistanis/).
 
 ## Automatic vs Manual License (Automatik vs Schaltung)
 
@@ -363,7 +363,7 @@ Yes. Some Fahrschulen offer intensive courses (Ferienkurs or Intensivkurs) where
 
 ## Bureaucracy Tip
 
-The Führerscheinstelle appointment and application process is part of the wider German bureaucracy system. If you are still getting comfortable with how German offices work, read our [German Bureaucracy Survival Guide](/blog/german-bureaucracy-survival-guide-pakistanis/) for tips on booking appointments, required documents, and dealing with processing times.
+The Führerscheinstelle appointment and application process is part of the wider German bureaucracy system. If you are still getting comfortable with how German offices work, read our [German Bureaucracy Survival Guide](/german-bureaucracy-survival-guide-pakistanis/) for tips on booking appointments, required documents, and dealing with processing times.
 
 ## Final Thoughts
 

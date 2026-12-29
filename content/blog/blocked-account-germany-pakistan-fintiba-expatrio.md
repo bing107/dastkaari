@@ -28,11 +28,11 @@ Unlike a regular bank account, the money in a blocked account is "locked." You c
 You need a blocked account if you are applying for:
 
 - A **German student visa** (the most common use case for Pakistanis)
-- A **job seeker visa** (see our [Job Seeker Visa guide](/blog/germany-job-seeker-visa-pakistan/))
+- A **job seeker visa** (see our [Job Seeker Visa guide](/germany-job-seeker-visa-pakistan/))
 - A **language course visa** for stays longer than 90 days
 - Any other national visa where proof of funds is required
 
-If you are applying for an [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/), you typically prove finances through your employment contract and salary instead.
+If you are applying for an [EU Blue Card](/germany-blue-card-guide-pakistanis/), you typically prove finances through your employment contract and salary instead.
 
 ## 2026 Required Amount: EUR 11,904
 
@@ -211,7 +211,7 @@ The total cost in Pakistani Rupees depends on the EUR/PKR exchange rate at the t
 
 ## What Happens After You Arrive in Germany
 
-Once you land in Germany and complete your [first 30 days checklist](/blog/first-30-days-germany-checklist-pakistanis/) (including city registration or *Anmeldung*), here is how the blocked account works:
+Once you land in Germany and complete your [first 30 days checklist](/first-30-days-germany-checklist-pakistanis/) (including city registration or *Anmeldung*), here is how the blocked account works:
 
 ### Activating Monthly Disbursements
 
@@ -304,10 +304,10 @@ Opening a blocked account feels overwhelming when you are doing it for the first
 ---
 
 **Related guides:**
-- [Germany Student Visa Guide for Pakistanis](/blog/germany-student-visa-pakistan-guide/)
-- [First 30 Days in Germany - Complete Checklist for Pakistanis](/blog/first-30-days-germany-checklist-pakistanis/)
-- [Health Insurance in Germany - Guide for Pakistanis](/blog/health-insurance-germany-guide-pakistanis/)
-- [Cost of Living in Germany for Pakistanis (2026)](/blog/cost-of-living-germany-2026-pakistanis/)
+- [Germany Student Visa Guide for Pakistanis](/germany-student-visa-pakistan-guide/)
+- [First 30 Days in Germany - Complete Checklist for Pakistanis](/first-30-days-germany-checklist-pakistanis/)
+- [Health Insurance in Germany - Guide for Pakistanis](/health-insurance-germany-guide-pakistanis/)
+- [Cost of Living in Germany for Pakistanis (2026)](/cost-of-living-germany-2026-pakistanis/)
 
 ---
 

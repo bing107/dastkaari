@@ -44,7 +44,7 @@ German banks evaluate mortgage applications based on risk. Your residence permit
 | **Other work permits** | Difficult | 50-60% | Banks want larger down payments |
 | **Non-resident (living abroad)** | Most difficult | 40-50% | Very few banks will lend; expect 40%+ equity requirement |
 
-**The key insight for Pakistani expats:** If you hold a [Blue Card](/blog/germany-blue-card-guide-pakistanis/) and have been in Germany for 2+ years with a stable income, your mortgage terms will be significantly better than if you just arrived. Many banks want to see at least 6 to 12 months of German payslips.
+**The key insight for Pakistani expats:** If you hold a [Blue Card](/germany-blue-card-guide-pakistanis/) and have been in Germany for 2+ years with a stable income, your mortgage terms will be significantly better than if you just arrived. Many banks want to see at least 6 to 12 months of German payslips.
 
 If you have a **Niederlassungserlaubnis**, you are in the strongest position. Banks view permanent residents as low-risk borrowers, and you will qualify for the same terms as German citizens in most cases.
 
@@ -402,7 +402,7 @@ However, property ownership **indirectly strengthens** your profile:
 - It shows you have ties to Germany
 - Banks granting you a mortgage means you have passed their own financial vetting
 
-If you are on a [Blue Card](/blog/germany-blue-card-guide-pakistanis/), focus on the actual requirements for permanent residency rather than buying property as a shortcut. But if you plan to stay long-term, buying property aligns well with building your life in Germany.
+If you are on a [Blue Card](/germany-blue-card-guide-pakistanis/), focus on the actual requirements for permanent residency rather than buying property as a shortcut. But if you plan to stay long-term, buying property aligns well with building your life in Germany.
 
 ## Managing Property as an Expat
 
@@ -483,10 +483,10 @@ REITs are a good starting point if you want real estate exposure while saving fo
 4. **Research your target city** - Use our analysis above as a starting point, then dive deeper into specific neighborhoods.
 5. **Start browsing ImmobilienScout24** - Set up search alerts for your budget and target area.
 6. **Read our related guides:**
-   - [The Complete EU Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/) - Your residence permit affects your mortgage terms
-   - [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/) - Anmeldung and bank account setup, which you need before buying property
-   - [Health Insurance in Germany](/blog/health-insurance-germany-guide-pakistanis/) - Required for any residence permit
-   - [Cost of Living in Germany 2026](/blog/cost-of-living-germany-2026-pakistanis/) - Understand your monthly expenses before committing to a mortgage
+   - [The Complete EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/) - Your residence permit affects your mortgage terms
+   - [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/) - Anmeldung and bank account setup, which you need before buying property
+   - [Health Insurance in Germany](/health-insurance-germany-guide-pakistanis/) - Required for any residence permit
+   - [Cost of Living in Germany 2026](/cost-of-living-germany-2026-pakistanis/) - Understand your monthly expenses before committing to a mortgage
 
 ---
 

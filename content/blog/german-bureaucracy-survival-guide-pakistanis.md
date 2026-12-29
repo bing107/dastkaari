@@ -70,7 +70,7 @@ Here is your map to the German bureaucratic system. These are the offices you wi
 
 **Critical tip:** Never let your residence permit expire without at least having a renewal appointment booked. If your appointment is after your permit expires, the booking confirmation (Terminbestätigung) itself serves as temporary proof that your stay is legal - but only if you booked before expiry. Carry a printed copy of this confirmation.
 
-If you are on a Blue Card, check our [complete Blue Card guide](/blog/germany-blue-card-guide-pakistanis/) for specific Ausländerbehörde requirements.
+If you are on a Blue Card, check our [complete Blue Card guide](/germany-blue-card-guide-pakistanis/) for specific Ausländerbehörde requirements.
 
 ### Finanzamt (Tax Office)
 
@@ -146,7 +146,7 @@ You need to build a document folder (a real, physical folder - Germans love pape
 
 ## Anmeldung Deep Dive: Your First Bureaucratic Boss Battle
 
-The Anmeldung (address registration) is the foundation of your entire life in Germany. Without it, you cannot open a bank account, get health insurance, receive your tax ID, or do practically anything official. Our [First 30 Days Checklist](/blog/first-30-days-germany-checklist-pakistanis/) covers the timeline, but here is the detailed breakdown of the process itself.
+The Anmeldung (address registration) is the foundation of your entire life in Germany. Without it, you cannot open a bank account, get health insurance, receive your tax ID, or do practically anything official. Our [First 30 Days Checklist](/first-30-days-germany-checklist-pakistanis/) covers the timeline, but here is the detailed breakdown of the process itself.
 
 ### What You Need
 
@@ -466,7 +466,7 @@ Not migration-specific, but incredibly helpful for understanding contracts, insu
 
 ### Pakistani Community Organizations
 
-Connect with Pakistani community organizations in your city. They often run informal "bureaucracy buddy" programs where experienced expats accompany newcomers to appointments. Check our [Pakistani Community Guide](/blog/pakistani-community-germany-city-guide/) for city-specific contacts.
+Connect with Pakistani community organizations in your city. They often run informal "bureaucracy buddy" programs where experienced expats accompany newcomers to appointments. Check our [Pakistani Community Guide](/pakistani-community-germany-city-guide/) for city-specific contacts.
 
 ### Online Communities
 
@@ -486,7 +486,7 @@ Here are the golden rules that will carry you through any encounter with German 
 
 3. **Bring a German speaker if possible.** Even in big cities, not all Sachbearbeiter speak English. A German-speaking friend, colleague, or partner can be invaluable. If you do not have one, ask your Migrationsberatung for an interpreter or escort service.
 
-4. **Learn basic German.** You do not need fluency, but basic bureaucratic German will dramatically improve your experience. Our [guide to learning German](/blog/learn-german-guide-pakistanis/) has practical recommendations.
+4. **Learn basic German.** You do not need fluency, but basic bureaucratic German will dramatically improve your experience. Our [guide to learning German](/learn-german-guide-pakistanis/) has practical recommendations.
 
 5. **Arrive early, but not too early.** 10-15 minutes before your appointment is the sweet spot.
 
@@ -504,7 +504,7 @@ German bureaucracy will test your patience. There will be moments when you want 
 
 You have navigated Pakistani bureaucracy, which in many ways is far more chaotic. German bureaucracy is just different - it is rigid where Pakistani bureaucracy is flexible, predictable where Pakistani bureaucracy is unpredictable. Embrace the structure, do your homework before every appointment, and you will be fine.
 
-Once you have your Anmeldung sorted and your first few Amt visits behind you, check out our [Permanent Residency Guide](/blog/permanent-residency-germany-niederlassungserlaubnis-guide/) to start planning the long game. Germany rewards patience, and the bureaucracy - believe it or not - is part of that lesson.
+Once you have your Anmeldung sorted and your first few Amt visits behind you, check out our [Permanent Residency Guide](/permanent-residency-germany-niederlassungserlaubnis-guide/) to start planning the long game. Germany rewards patience, and the bureaucracy - believe it or not - is part of that lesson.
 
 ---
 

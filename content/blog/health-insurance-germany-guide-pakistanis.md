@@ -36,7 +36,7 @@ If you are employed, your employer will typically register you with a public ins
 
 ## Public Health Insurance (GKV): The Default for Most Expats
 
-Public health insurance is what most Pakistani expats in Germany will use, especially in their first years. If you arrive on a [Blue Card](/blog/germany-blue-card-guide-pakistanis/) or a standard work visa with an employment contract, you will almost certainly start with public insurance.
+Public health insurance is what most Pakistani expats in Germany will use, especially in their first years. If you arrive on a [Blue Card](/germany-blue-card-guide-pakistanis/) or a standard work visa with an employment contract, you will almost certainly start with public insurance.
 
 ### How Contributions Work
 
@@ -258,7 +258,7 @@ That is over EUR 12,000/year difference. Unless you are earning well above EUR 1
 
 ### During Your First 30 Days
 
-Health insurance is one of the critical tasks in your [first 30 days in Germany](/blog/first-30-days-germany-checklist-pakistanis/). Here is how to handle it:
+Health insurance is one of the critical tasks in your [first 30 days in Germany](/first-30-days-germany-checklist-pakistanis/). Here is how to handle it:
 
 - **If you have an employer:** They will guide you through the process. Just tell them which public insurer you want (or that you are going private).
 - **If you are arriving independently:** Get travel health insurance to cover your first few weeks, then switch to a proper German policy once you have your address registration (*Anmeldung*).

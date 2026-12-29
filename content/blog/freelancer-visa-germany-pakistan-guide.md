@@ -15,7 +15,7 @@ showTOC: true
 
 Germany is one of the few countries in Europe that offers a dedicated residence permit for freelancers. If you are a Pakistani software developer, IT consultant, designer, translator, or other skilled professional, the **German freelancer visa** (often called the *Freiberufler* visa) could be your path to building an independent career in Europe's largest economy.
 
-Unlike the [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/), which requires a full-time job offer from a German employer, the freelancer visa lets you work for multiple clients on your own terms. This guide covers everything a Pakistani professional needs to know - from the critical Freiberufler vs. Gewerbe distinction to business plans, documents, taxes, and finding your first clients.
+Unlike the [EU Blue Card](/germany-blue-card-guide-pakistanis/), which requires a full-time job offer from a German employer, the freelancer visa lets you work for multiple clients on your own terms. This guide covers everything a Pakistani professional needs to know - from the critical Freiberufler vs. Gewerbe distinction to business plans, documents, taxes, and finding your first clients.
 
 ## Freiberufler vs. Gewerbe - The Most Important Distinction
 
@@ -210,7 +210,7 @@ Submit your *Fragebogen zur steuerlichen Erfassung* to the local tax office. Thi
 
 ### Route 2: Switching from Another Visa While in Germany
 
-If you are already in Germany on a student visa, [Job Seeker Visa](/blog/chancenkarte-opportunity-card-germany-pakistan/), or another residence permit, you may be able to switch to a freelancer residence permit.
+If you are already in Germany on a student visa, [Job Seeker Visa](/chancenkarte-opportunity-card-germany-pakistan/), or another residence permit, you may be able to switch to a freelancer residence permit.
 
 **Step 1: Check Your Current Permit**
 
@@ -240,7 +240,7 @@ If approved, you receive a freelancer residence permit (*Aufenthaltserlaubnis zu
 
 ## Health Insurance for Freelancers
 
-Health insurance is **mandatory** in Germany, and this is one of the most important - and most confusing - topics for freelancers. For a full guide, see our [Health Insurance Guide for Pakistanis in Germany](/blog/health-insurance-germany-guide-pakistanis/).
+Health insurance is **mandatory** in Germany, and this is one of the most important - and most confusing - topics for freelancers. For a full guide, see our [Health Insurance Guide for Pakistanis in Germany](/health-insurance-germany-guide-pakistanis/).
 
 ### Your Options
 
@@ -349,7 +349,7 @@ Here is how the three main work-related visa options compare for Pakistani profe
 | **Can change employer?** | N/A - you choose your clients | First 2 years need approval | Need approval |
 | **Best for** | IT consultants, designers, translators, independent professionals | Highly qualified employees | All employed workers |
 
-**Key takeaway:** The [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/) offers faster permanent residency, but the freelancer visa gives you independence. Many Pakistani tech professionals start with a Blue Card (for the security and fast PR track) and switch to freelancing after getting permanent residency.
+**Key takeaway:** The [EU Blue Card](/germany-blue-card-guide-pakistanis/) offers faster permanent residency, but the freelancer visa gives you independence. Many Pakistani tech professionals start with a Blue Card (for the security and fast PR track) and switch to freelancing after getting permanent residency.
 
 ## Finding Clients in Germany
 
@@ -447,9 +447,9 @@ Yes. Your spouse receives a residence permit that allows full employment - both 
 4. **Gather and translate your documents** - Start early; attestation takes time
 5. **Book your embassy appointment** - Wait times can be long; do not delay
 6. **Read our related guides:**
-   - [The Complete EU Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/)
-   - [Chancenkarte (Opportunity Card) Guide for Pakistanis](/blog/chancenkarte-opportunity-card-germany-pakistan/)
-   - [Health Insurance in Germany Guide for Pakistanis](/blog/health-insurance-germany-guide-pakistanis/)
+   - [The Complete EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/)
+   - [Chancenkarte (Opportunity Card) Guide for Pakistanis](/chancenkarte-opportunity-card-germany-pakistan/)
+   - [Health Insurance in Germany Guide for Pakistanis](/health-insurance-germany-guide-pakistanis/)
 
 Germany's freelancer visa is a genuine opportunity for skilled Pakistani professionals. The process requires thorough preparation, but the reward - building an independent career in one of the world's strongest economies - is well worth the effort. Start preparing today, and take control of your professional future.
 

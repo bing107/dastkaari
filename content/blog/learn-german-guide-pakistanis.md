@@ -31,7 +31,7 @@ German is not optional for many immigration pathways. You need specific language
 - **Medical profession** - C1 level for Approbation (medical license)
 - **University admission** - B2 or C1 depending on the programme
 
-If you are planning to bring your spouse to Germany, they need to pass an A1 exam before the visa is issued. There is no getting around this for most applicants. Read our [complete guide to family reunification](/blog/family-reunification-visa-germany-pakistan/) for the full picture.
+If you are planning to bring your spouse to Germany, they need to pass an A1 exam before the visa is issued. There is no getting around this for most applicants. Read our [complete guide to family reunification](/family-reunification-visa-germany-pakistan/) for the full picture.
 
 ### Career Growth
 
@@ -115,7 +115,7 @@ Here is a quick reference for the German level required for different milestones
 | Most office jobs (non-tech) | **B2+** | Practical requirement, not legal |
 | Tech jobs in English-speaking companies | **None-A2** | But B1+ helps significantly for career growth |
 
-For a full breakdown of the [permanent residency pathway](/blog/permanent-residency-germany-niederlassungserlaubnis-guide/), including language requirements, check our detailed guide.
+For a full breakdown of the [permanent residency pathway](/permanent-residency-germany-niederlassungserlaubnis-guide/), including language requirements, check our detailed guide.
 
 ## Realistic Timelines: How Long Will It Actually Take?
 
@@ -368,7 +368,7 @@ We talked to Pakistani expats across Germany about what actually worked for them
 
 Almost every person we spoke to wished they had started earlier. Even reaching A1 before landing in Germany makes the first few weeks dramatically easier. You can understand signs, read basic documents, and show German officials that you are making an effort - which genuinely matters in how you are treated.
 
-Check out our [first 30 days checklist](/blog/first-30-days-germany-checklist-pakistanis/) to see how many tasks involve German.
+Check out our [first 30 days checklist](/first-30-days-germany-checklist-pakistanis/) to see how many tasks involve German.
 
 ### "Find Pakistani Friends Who Speak German, Not Just Urdu"
 
@@ -441,4 +441,4 @@ You moved to a new country - learning a new language is just the next challenge.
 
 ---
 
-*Have questions about learning German as a Pakistani? Join our community or [check your first 30 days checklist](/blog/first-30-days-germany-checklist-pakistanis/) for what to do right after landing.*
+*Have questions about learning German as a Pakistani? Join our community or [check your first 30 days checklist](/first-30-days-germany-checklist-pakistanis/) for what to do right after landing.*

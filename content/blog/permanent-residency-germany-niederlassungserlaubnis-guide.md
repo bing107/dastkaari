@@ -65,7 +65,7 @@ Now let us look at each pathway in detail.
 
 ## Pathway 1: EU Blue Card Fast-Track (21–27 Months)
 
-This is the **fastest route to PR for most Pakistani professionals** in Germany. If you hold an [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/), you are already on the express lane.
+This is the **fastest route to PR for most Pakistani professionals** in Germany. If you hold an [EU Blue Card](/germany-blue-card-guide-pakistanis/), you are already on the express lane.
 
 ### Timeline
 
@@ -98,7 +98,7 @@ Your Blue Card salary requirements do not change for the PR application, but you
 - **Standard professions:** EUR 50,700 gross per year
 - **Shortage occupations** (IT, engineering, medicine): EUR 45,934.20 gross per year
 
-For the full Blue Card breakdown, see our [Complete EU Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/).
+For the full Blue Card breakdown, see our [Complete EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/).
 
 ---
 
@@ -165,8 +165,8 @@ This pathway does not require pension contributions for the same duration, since
 This is the **default pathway** for anyone who does not qualify for the accelerated routes above. It applies to most residence permit holders, including those on:
 
 - Skilled worker permits (§18a, §18b)
-- [Job Seeker Visa](/blog/germany-job-seeker-visa-pakistan/) holders who transitioned to work permits
-- [Chancenkarte (Opportunity Card)](/blog/chancenkarte-opportunity-card-germany-pakistan/) holders who found employment
+- [Job Seeker Visa](/germany-job-seeker-visa-pakistan/) holders who transitioned to work permits
+- [Chancenkarte (Opportunity Card)](/chancenkarte-opportunity-card-germany-pakistan/) holders who found employment
 - Family reunification visa holders (non-spouse)
 
 ### Requirements
@@ -519,7 +519,7 @@ Not usually. If your case is straightforward (stable employment, all documents r
 
 ### Can I apply for PR while on a job-seeker visa?
 
-No. The job-seeker visa and [Chancenkarte](/blog/chancenkarte-opportunity-card-germany-pakistan/) do not count toward the residency requirement for PR. You need a proper work residence permit first.
+No. The job-seeker visa and [Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/) do not count toward the residency requirement for PR. You need a proper work residence permit first.
 
 ---
 
@@ -538,9 +538,9 @@ Permanent residency in Germany is not a distant dream - for most Pakistani profe
 
 ## Related Guides
 
-- [The Complete EU Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/)
-- [Chancenkarte (Opportunity Card) - Complete Guide for Pakistanis](/blog/chancenkarte-opportunity-card-germany-pakistan/)
-- [Germany Job Seeker Visa for Pakistanis](/blog/germany-job-seeker-visa-pakistan/)
+- [The Complete EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/)
+- [Chancenkarte (Opportunity Card) - Complete Guide for Pakistanis](/chancenkarte-opportunity-card-germany-pakistan/)
+- [Germany Job Seeker Visa for Pakistanis](/germany-job-seeker-visa-pakistan/)
 
 ---
 

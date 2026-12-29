@@ -273,7 +273,7 @@ Here is how to set up Wise in Germany and send your first transfer to Pakistan.
 
 **Pro tip:** If you send money regularly, save your recipient's details. Future transfers take less than 2 minutes.
 
-> If you do not have a German bank account yet, read our guide on [how to open a bank account in Germany as a Pakistani](/blog/open-bank-account-germany-guide-pakistanis/) - it covers everything from N26 and Wise to traditional Sparkasse accounts.
+> If you do not have a German bank account yet, read our guide on [how to open a bank account in Germany as a Pakistani](/open-bank-account-germany-guide-pakistanis/) - it covers everything from N26 and Wise to traditional Sparkasse accounts.
 
 ## Tips for Getting the Best Exchange Rate
 
@@ -342,7 +342,7 @@ RDA is not ideal for regular family remittances (SWIFT fees are higher than Wise
 - Maintain a Pakistani bank account for your own use when visiting
 - Invest in the Pakistan Stock Exchange from Germany
 
-If you are interested in Pakistani real estate investment, check our detailed guide on [buying property in Germany as a Pakistani expat](/blog/buy-property-germany-pakistani-expat-guide/) - many of the financial principles apply to both markets.
+If you are interested in Pakistani real estate investment, check our detailed guide on [buying property in Germany as a Pakistani expat](/buy-property-germany-pakistani-expat-guide/) - many of the financial principles apply to both markets.
 
 ## Regular vs. One-Time Transfers: Which Approach?
 
@@ -390,7 +390,7 @@ The cheapest service last year might not be cheapest this year. Remittance compa
 
 ## Managing Costs: How Remittances Fit Your Budget
 
-If you are living in Germany on a typical salary, remittances are probably one of your biggest monthly expenses after rent. To understand how remittances fit into your overall financial picture, read our detailed breakdown of the [cost of living in Germany for Pakistanis in 2026](/blog/cost-of-living-germany-2026-pakistanis/).
+If you are living in Germany on a typical salary, remittances are probably one of your biggest monthly expenses after rent. To understand how remittances fit into your overall financial picture, read our detailed breakdown of the [cost of living in Germany for Pakistanis in 2026](/cost-of-living-germany-2026-pakistanis/).
 
 A good rule of thumb: most Pakistani expats in Germany send 15-25% of their net salary home. On a net salary of €2,500/month, that is €375-625 per month in remittances. At that level, saving even 2% on transfer costs puts an extra €90-150 per year in your family's pocket.
 

@@ -78,7 +78,7 @@ You need a place to stay while you search for permanent housing. Do not try to s
 
 **Monteurwohnungen** (worker apartments) are a hidden gem. These are basic furnished rooms originally designed for construction workers on temporary assignments. They are clean, functional, and dramatically cheaper than Airbnb. Search on monteurwohnung.de or monteurzimmer.de.
 
-**Important for Anmeldung:** You need a registered address (Anmeldung) to do almost anything in Germany - open a bank account, get a tax ID, sign a phone contract. Some temporary housing providers will give you a Wohnungsgeberbestätigung (landlord confirmation) for registration, but many Airbnb hosts will not. Confirm this before booking. For more on this, see our [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/).
+**Important for Anmeldung:** You need a registered address (Anmeldung) to do almost anything in Germany - open a bank account, get a tax ID, sign a phone contract. Some temporary housing providers will give you a Wohnungsgeberbestätigung (landlord confirmation) for registration, but many Airbnb hosts will not. Confirm this before booking. For more on this, see our [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/).
 
 ---
 
@@ -304,7 +304,7 @@ Here is what you can realistically expect to pay for a 2-room apartment (roughly
 
 **Rule of thumb:** Your total Warmmiete should not exceed one-third of your net monthly income. If you are earning a typical Blue Card salary in tech (EUR 3,500-4,500 net), you can realistically afford up to EUR 1,200-1,500 per month in warm rent.
 
-For a detailed breakdown of all living expenses, see our [Cost of Living in Germany guide](/blog/cost-of-living-germany-2026-pakistanis/).
+For a detailed breakdown of all living expenses, see our [Cost of Living in Germany guide](/cost-of-living-germany-2026-pakistanis/).
 
 ---
 
@@ -393,7 +393,7 @@ Here is a realistic timeline for finding housing as a Pakistani expat arriving i
 
 ### Week 1-2 in Germany
 
-- [ ] Complete your Anmeldung at the Bürgeramt. See our [First 30 Days Checklist](/blog/first-30-days-germany-checklist-pakistanis/) for details.
+- [ ] Complete your Anmeldung at the Bürgeramt. See our [First 30 Days Checklist](/first-30-days-germany-checklist-pakistanis/) for details.
 - [ ] Open a German bank account (N26, or a local bank).
 - [ ] Start receiving your salary so you have German payslips.
 - [ ] Order your Schufa BonitätsAuskunft.
@@ -417,7 +417,7 @@ Here is a realistic timeline for finding housing as a Pakistani expat arriving i
 
 ## Thinking Beyond Renting?
 
-If you are settled in Germany with a stable income and considering building wealth, owning property is a viable path. Germany allows non-EU residents to buy property with no restrictions. Mortgage financing is available to expats with the right documentation. For a complete guide on property ownership, check out our [guide to buying property in Germany as a Pakistani expat](/blog/buy-property-germany-pakistani-expat-guide/).
+If you are settled in Germany with a stable income and considering building wealth, owning property is a viable path. Germany allows non-EU residents to buy property with no restrictions. Mortgage financing is available to expats with the right documentation. For a complete guide on property ownership, check out our [guide to buying property in Germany as a Pakistani expat](/buy-property-germany-pakistani-expat-guide/).
 
 ---
 
@@ -435,4 +435,4 @@ Yeh ghar dhundna mushkil zaroor hai, lekin namumkin nahi. (Finding a home is def
 
 ---
 
-*Have questions about housing in Germany? Join our community of Pakistani expats who have been through the process and are happy to help. And make sure to read our [First 30 Days Checklist](/blog/first-30-days-germany-checklist-pakistanis/) and [Cost of Living Guide](/blog/cost-of-living-germany-2026-pakistanis/) for more practical advice on settling in.*
+*Have questions about housing in Germany? Join our community of Pakistani expats who have been through the process and are happy to help. And make sure to read our [First 30 Days Checklist](/first-30-days-germany-checklist-pakistanis/) and [Cost of Living Guide](/cost-of-living-germany-2026-pakistanis/) for more practical advice on settling in.*

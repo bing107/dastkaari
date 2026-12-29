@@ -342,7 +342,7 @@ A few costs that surprised us and most Pakistanis we know:
 
 Now that you know what living in Germany costs, here are the logical next steps:
 
-1. **Plan your move:** If you are considering the Blue Card route, read our [complete EU Blue Card guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/) for step-by-step instructions.
+1. **Plan your move:** If you are considering the Blue Card route, read our [complete EU Blue Card guide for Pakistanis](/germany-blue-card-guide-pakistanis/) for step-by-step instructions.
 2. **Build your first-month budget:** Use the numbers above to plan for your security deposit, first month's rent, and initial setup costs. Budget €3,000–€5,000 for the first month.
 3. **Set up your finances early:** Open a Wise account before you leave Pakistan to have a cheap remittance channel ready from day one.
 

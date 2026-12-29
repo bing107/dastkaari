@@ -105,7 +105,7 @@ This is where many Pakistani applicants stumble. German employers may not know w
 
 Most major Pakistani universities (LUMS, NUST, GIKI, FAST-NUCES, UET Lahore, IBA Karachi, COMSATS, PIEAS, Quaid-i-Azam University) have an H+ rating in anabin, meaning they are recognized. However, always verify your specific institution and degree program.
 
-If you are coming to Germany on a [Blue Card](/blog/germany-blue-card-guide-pakistanis/), your degree recognition is part of the visa requirement, so you will likely already have this sorted.
+If you are coming to Germany on a [Blue Card](/germany-blue-card-guide-pakistanis/), your degree recognition is part of the visa requirement, so you will likely already have this sorted.
 
 ### 4. Skills (*Kenntnisse*)
 
@@ -195,7 +195,7 @@ The German cover letter follows the DIN 5008 business letter standard:
 
 - Do not oversell yourself in the American/Pakistani style ("I am the best candidate for this role"). German employers find this off-putting. Be confident but factual
 - Address the specific job requirements point by point
-- If you are applying from Pakistan, briefly explain your relocation plan and visa status (e.g., "I hold a [Chancenkarte](/blog/chancenkarte-opportunity-card-germany-pakistan/) and am available to start from [date]")
+- If you are applying from Pakistan, briefly explain your relocation plan and visa status (e.g., "I hold a [Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/) and am available to start from [date]")
 - If your German is not fluent, write the cover letter in English (if the job posting is in English) and mention that you are actively learning German
 
 ## Sample German CV Structure
@@ -416,7 +416,7 @@ Combine all documents into a **single PDF** when possible, or follow the specifi
 
 ## Salary Context
 
-Knowing your market value helps you negotiate confidently. Check out our [Salary Guide for Germany 2026](/blog/salary-guide-germany-2026-pakistani-professionals/) for detailed breakdowns by role, industry, and city. Salary expectations are sometimes requested in the cover letter - never put them on the CV itself.
+Knowing your market value helps you negotiate confidently. Check out our [Salary Guide for Germany 2026](/salary-guide-germany-2026-pakistani-professionals/) for detailed breakdowns by role, industry, and city. Salary expectations are sometimes requested in the cover letter - never put them on the CV itself.
 
 ## Next Steps
 
@@ -426,7 +426,7 @@ Knowing your market value helps you negotiate confidently. Check out our [Salary
 4. **Draft your Lebenslauf** using the structure above
 5. **Write a tailored Anschreiben** for your first target position
 6. **Set up profiles** on LinkedIn, XING, and StepStone
-7. **Start applying** - and apply for your [Blue Card](/blog/germany-blue-card-guide-pakistanis/) or [Chancenkarte](/blog/chancenkarte-opportunity-card-germany-pakistan/) if you have not already
+7. **Start applying** - and apply for your [Blue Card](/germany-blue-card-guide-pakistanis/) or [Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/) if you have not already
 
 Your CV is your first impression in the German job market. Take the time to get it right - the format matters as much as the content. A well-structured Lebenslauf signals to German employers that you understand their professional culture and are serious about building your career in Germany.
 

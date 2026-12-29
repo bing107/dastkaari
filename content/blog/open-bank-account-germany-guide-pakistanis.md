@@ -25,7 +25,7 @@ Germany runs on direct bank transfers. Unlike Pakistan where cash and mobile wal
 - **Health insurance:** Both public and private health insurers require a German bank account for Lastschrift (direct debit).
 - **Utilities and mobile contracts:** Electricity, internet, and phone plans all require a German IBAN.
 - **Tax ID (Steueridentifikationsnummer):** While you do not need a bank account to get your tax ID, your employer needs your bank details alongside your tax ID to process payroll.
-- **Anmeldung follow-up:** Many administrative processes after your [address registration](/blog/first-30-days-germany-checklist-pakistanis/) require bank details.
+- **Anmeldung follow-up:** Many administrative processes after your [address registration](/first-30-days-germany-checklist-pakistanis/) require bank details.
 
 The bottom line: until you have a German bank account with an IBAN starting with "DE", you are stuck. Get this done as early as possible - ideally in your first few days.
 
@@ -353,7 +353,7 @@ Here is the step-by-step banking plan tailored for Pakistani expats arriving in 
 - [ ] Open an **N26** account. Complete video verification with your passport.
 
 ### Week 1 in Germany
-- [ ] Complete your [Anmeldung (address registration)](/blog/first-30-days-germany-checklist-pakistanis/) as soon as possible.
+- [ ] Complete your [Anmeldung (address registration)](/first-30-days-germany-checklist-pakistanis/) as soon as possible.
 - [ ] Start using your N26 account for daily spending.
 - [ ] Give your N26 IBAN to your employer for salary deposits.
 
@@ -366,7 +366,7 @@ Here is the step-by-step banking plan tailored for Pakistani expats arriving in 
 - [ ] Once your traditional bank account is active, consider switching your salary deposit there for Schufa-building purposes.
 - [ ] Set up a monthly transfer to Wise for sending money to Pakistan.
 - [ ] Request your **free Schufa self-assessment** online to establish your baseline score.
-- [ ] Review your [cost of living budget](/blog/cost-of-living-germany-2026-pakistanis/) and set up automatic savings.
+- [ ] Review your [cost of living budget](/cost-of-living-germany-2026-pakistanis/) and set up automatic savings.
 
 ## Frequently Asked Questions
 
@@ -396,11 +396,11 @@ Yes, absolutely. There is no limit on how many bank accounts you can hold. Most 
 
 ## What Comes Next
 
-Once your banking is sorted, you can focus on the other critical tasks in your first month. Check out our [complete first 30 days checklist](/blog/first-30-days-germany-checklist-pakistanis/) for a full breakdown of everything you need to do after arriving in Germany, from Anmeldung to health insurance.
+Once your banking is sorted, you can focus on the other critical tasks in your first month. Check out our [complete first 30 days checklist](/first-30-days-germany-checklist-pakistanis/) for a full breakdown of everything you need to do after arriving in Germany, from Anmeldung to health insurance.
 
-If you are still in the planning stage and considering your visa options, our [Blue Card guide](/blog/germany-blue-card-guide-pakistanis/) covers the fastest path to working in Germany as a skilled professional from Pakistan.
+If you are still in the planning stage and considering your visa options, our [Blue Card guide](/germany-blue-card-guide-pakistanis/) covers the fastest path to working in Germany as a skilled professional from Pakistan.
 
-And once you are settled and budgeting your new life, our [cost of living guide](/blog/cost-of-living-germany-2026-pakistanis/) gives you realistic numbers for what to expect in cities like Berlin, Munich, Frankfurt, and Hamburg.
+And once you are settled and budgeting your new life, our [cost of living guide](/cost-of-living-germany-2026-pakistanis/) gives you realistic numbers for what to expect in cities like Berlin, Munich, Frankfurt, and Hamburg.
 
 ---
 

@@ -235,7 +235,7 @@ If you are over 30 or enrolled in a non-degree program, you may need private hea
 
 For the visa application itself, you need travel health insurance valid for at least the first 90 days. Many students use the insurance bundles offered by Expatrio or Fintiba (included with their blocked account packages). After arrival, you must switch to or enroll in German statutory health insurance.
 
-For a detailed comparison of public vs. private health insurance, read our [complete guide to health insurance in Germany](/blog/health-insurance-germany-guide-pakistanis/).
+For a detailed comparison of public vs. private health insurance, read our [complete guide to health insurance in Germany](/health-insurance-germany-guide-pakistanis/).
 
 ---
 
@@ -323,7 +323,7 @@ Here is a realistic timeline for Pakistani students targeting a **Winter Semeste
 
 ## After Arrival: Your First Steps in Germany
 
-Once you land in Germany with your student visa, you need to complete several administrative steps quickly. We cover these in detail in our [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/), but here is a study-specific summary:
+Once you land in Germany with your student visa, you need to complete several administrative steps quickly. We cover these in detail in our [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/), but here is a study-specific summary:
 
 ### Within the First 2 Weeks
 
@@ -338,7 +338,7 @@ Once you land in Germany with your student visa, you need to complete several ad
 6. **Get your tax ID (Steuer-ID)** - This arrives by mail automatically after your Anmeldung, but you can also request it from the Finanzamt.
 7. **Apply for a SIM card and internet** - Prepaid SIMs from Aldi Talk, Lidl Connect, or O2 are affordable options.
 
-For the complete step-by-step guide, read our [First 30 Days in Germany Checklist for Pakistanis](/blog/first-30-days-germany-checklist-pakistanis/).
+For the complete step-by-step guide, read our [First 30 Days in Germany Checklist for Pakistanis](/first-30-days-germany-checklist-pakistanis/).
 
 ---
 
@@ -390,7 +390,7 @@ After graduating from a German university, you are legally entitled to an **18-m
 
 ### EU Blue Card (Section 18g AufenthG)
 
-Once you find a qualified job matching your degree, you can apply for an [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/). In 2026, the salary thresholds are:
+Once you find a qualified job matching your degree, you can apply for an [EU Blue Card](/germany-blue-card-guide-pakistanis/). In 2026, the salary thresholds are:
 
 - **Standard professions:** EUR 50,700/year
 - **Shortage occupations** (IT, engineering, science, medicine): EUR 45,934.20/year
@@ -401,7 +401,7 @@ The Blue Card is the fastest path to permanent residency - you can apply after j
 
 After 2-3 years on a Blue Card (or 5 years on a regular work permit), you can apply for permanent residency (Niederlassungserlaubnis). German citizenship is possible after 5-8 years of total residence, depending on your integration level and German proficiency.
 
-For a detailed breakdown of the Blue Card process, read our [Germany Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/).
+For a detailed breakdown of the Blue Card process, read our [Germany Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/).
 
 ---
 
@@ -450,7 +450,7 @@ Your blocked account provides EUR 992/month. Here is how that typically breaks d
 | Personal and misc | 50-100 |
 | **Total** | **755-1,060** |
 
-Costs vary significantly by city. Munich and Frankfurt are the most expensive; cities in eastern Germany (Leipzig, Dresden, Chemnitz) are the most affordable. For a detailed city-by-city breakdown, see our [Cost of Living in Germany 2026 guide](/blog/cost-of-living-germany-2026-pakistanis/).
+Costs vary significantly by city. Munich and Frankfurt are the most expensive; cities in eastern Germany (Leipzig, Dresden, Chemnitz) are the most affordable. For a detailed city-by-city breakdown, see our [Cost of Living in Germany 2026 guide](/cost-of-living-germany-2026-pakistanis/).
 
 ---
 
@@ -462,7 +462,7 @@ Most public universities in Germany charge no tuition fees for Bachelor's and Ma
 
 ### Can I bring my family on a student visa?
 
-Family reunification on a student visa is technically possible but very difficult. You must prove you can financially support your family members (additional blocked account funds) and have adequate housing. Most students wait until they have a work permit or Blue Card to bring family. Read our article on [family reunification](/blog/germany-job-seeker-visa-pakistan/) for more details.
+Family reunification on a student visa is technically possible but very difficult. You must prove you can financially support your family members (additional blocked account funds) and have adequate housing. Most students wait until they have a work permit or Blue Card to bring family. Read our article on [family reunification](/germany-job-seeker-visa-pakistan/) for more details.
 
 ### How long does the entire process take from start to finish?
 

@@ -13,7 +13,7 @@ showDisclaimer: false
 showTOC: true
 ---
 
-You have polished your [German-format CV](/blog/german-cv-resume-guide-pakistani-professionals/), applied to roles that match your skills, and now you have received an interview invitation from a German company. Congratulations - but the real challenge starts here.
+You have polished your [German-format CV](/german-cv-resume-guide-pakistani-professionals/), applied to roles that match your skills, and now you have received an interview invitation from a German company. Congratulations - but the real challenge starts here.
 
 German job interviews are structured, direct, and operate under cultural norms that are quite different from what you may be used to in Pakistan, the Gulf, or North America. The good news is that these differences are entirely predictable. Once you understand how German interview culture works, you can prepare effectively and walk into every interview with confidence.
 
@@ -50,7 +50,7 @@ This is usually conducted by an HR representative (Personalabteilung), not the h
 
 **How to prepare:**
 - Have your CV open in front of you
-- Know your salary range (research this in our [salary guide](/blog/salary-guide-germany-2026-pakistani-professionals/))
+- Know your salary range (research this in our [salary guide](/salary-guide-germany-2026-pakistani-professionals/))
 - Prepare a 90-second summary of your career and why you are interested in this role
 - Test your internet connection, microphone, and camera if it is a video call
 - Find a quiet room with a neutral background
@@ -141,7 +141,7 @@ Salary negotiation in Germany follows conventions that differ from both Pakistan
 **When will they ask about salary?** Often in the very first phone screen. "Was sind Ihre Gehaltsvorstellungen?" (What are your salary expectations?) is one of the most common early questions.
 
 **How to prepare:**
-- Research the market rate for your role, experience level, and city. Our [salary guide](/blog/salary-guide-germany-2026-pakistani-professionals/) has detailed breakdowns.
+- Research the market rate for your role, experience level, and city. Our [salary guide](/salary-guide-germany-2026-pakistani-professionals/) has detailed breakdowns.
 - Think in gross annual salary (Bruttojahresgehalt). This is how salaries are discussed in Germany.
 - Account for whether the company pays 12 or 13 monthly salaries (some companies pay a 13th month salary as a bonus).
 
@@ -292,7 +292,7 @@ If you are a Pakistani citizen, the topic of work authorization will come up. Ge
 - If your salary will meet the Blue Card threshold, mention this: "The salary range for this role meets the Blue Card requirements, so the process should be straightforward."
 - Do not be apologetic about needing a visa. Many German companies actively recruit internationally and are experienced with the process.
 
-**If asked about your long-term plans:** Express commitment to staying in Germany. German employers invest in training and onboarding, and they want to see a return on that investment. Mentioning your interest in [permanent residency](/blog/permanent-residency-germany-niederlassungserlaubnis-guide/) or long-term settlement is reassuring.
+**If asked about your long-term plans:** Express commitment to staying in Germany. German employers invest in training and onboarding, and they want to see a return on that investment. Mentioning your interest in [permanent residency](/permanent-residency-germany-niederlassungserlaubnis-guide/) or long-term settlement is reassuring.
 
 ## Pakistani-Specific Considerations
 
@@ -373,10 +373,10 @@ Use this checklist before every interview with a German company:
 - [ ] Researched the company (products, recent news, culture, size, Kununu reviews)
 - [ ] Prepared 2-minute professional summary
 - [ ] Prepared 5+ STAR-method stories covering teamwork, conflict, deadlines, leadership, and failure
-- [ ] Researched salary range and prepared negotiation range - see our [salary guide](/blog/salary-guide-germany-2026-pakistani-professionals/)
+- [ ] Researched salary range and prepared negotiation range - see our [salary guide](/salary-guide-germany-2026-pakistani-professionals/)
 - [ ] Prepared answers for "Why Germany?" and "Why this company?"
 - [ ] Prepared 3-5 questions to ask the interviewer
-- [ ] Updated [CV in German format](/blog/german-cv-resume-guide-pakistani-professionals/) and printed copies (for in-person)
+- [ ] Updated [CV in German format](/german-cv-resume-guide-pakistani-professionals/) and printed copies (for in-person)
 - [ ] Tested video call setup (camera, mic, internet, background)
 - [ ] Chosen appropriate outfit for the industry
 - [ ] Confirmed interview time (remember time zone differences if interviewing from Pakistan - Germany is UTC+1, Pakistan is UTC+5)
@@ -385,6 +385,6 @@ Use this checklist before every interview with a German company:
 
 ## Moving Forward After the Interview
 
-Getting hired by a German company is a significant milestone, but it is also just the beginning. Once you accept an offer, you will need to deal with the [German work culture](/blog/german-work-culture-guide-pakistanis/) - from understanding the probation period (Probezeit) to building relationships with German colleagues.
+Getting hired by a German company is a significant milestone, but it is also just the beginning. Once you accept an offer, you will need to deal with the [German work culture](/german-work-culture-guide-pakistanis/) - from understanding the probation period (Probezeit) to building relationships with German colleagues.
 
 The interview process at German companies rewards preparation, honesty, and professionalism. Pakistani professionals bring strong technical skills, multilingual abilities, and cross-cultural experience - all qualities that German employers value. Go in prepared, be authentically yourself, and trust that your skills speak for themselves.

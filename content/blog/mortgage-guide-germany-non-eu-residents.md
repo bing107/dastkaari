@@ -15,7 +15,7 @@ showTOC: true
 
 Buying property in Germany as a Pakistani is legally straightforward - there are no restrictions on foreigners owning real estate here. The harder part is financing it. Getting a mortgage as a non-EU resident takes more preparation than a German citizen would need, but it's absolutely possible. Thousands of expats do it every year.
 
-This guide focuses on the mortgage side of the equation. If you want the broader property-buying picture first, read our [guide to buying property in Germany as a Pakistani expat](/blog/buy-property-germany-pakistani-expat-guide/). This article goes deeper on financing - eligibility, banks, documents, and process.
+This guide focuses on the mortgage side of the equation. If you want the broader property-buying picture first, read our [guide to buying property in Germany as a Pakistani expat](/buy-property-germany-pakistani-expat-guide/). This article goes deeper on financing - eligibility, banks, documents, and process.
 
 ## What German Banks Actually Care About
 
@@ -45,7 +45,7 @@ Your residence permit type is the single biggest variable in mortgage approval. 
 
 LTV stands for Loan-to-Value - the percentage of the property's purchase price (or bank valuation, whichever is lower) that the bank will lend. If a bank offers 70% LTV on a €400,000 apartment, you need at least €120,000 in cash for the down payment, plus the purchase costs on top.
 
-The practical takeaway for Pakistanis on a [Blue Card](/blog/germany-blue-card-guide-pakistanis/): the longer you've been employed in Germany and the more stable your income history, the better your terms will be. If you can wait until you hold a Niederlassungserlaubnis before buying, you'll get significantly better financing.
+The practical takeaway for Pakistanis on a [Blue Card](/germany-blue-card-guide-pakistanis/): the longer you've been employed in Germany and the more stable your income history, the better your terms will be. If you can wait until you hold a Niederlassungserlaubnis before buying, you'll get significantly better financing.
 
 ## Down Payment Requirements
 
@@ -92,7 +92,7 @@ German banks want a complete picture before they'll even give you a preliminary 
 - Evidence of your down payment savings (account statements)
 - Documentation of any existing liabilities (other loans, credit cards)
 
-A clean Schufa is important. If you've been in Germany for less than a year, you might have a thin Schufa file rather than a bad one - which is different. Banks understand this for recent immigrants. See our guide to [opening a bank account in Germany](/blog/open-bank-account-germany-guide-pakistanis/) for how to start building your credit profile from day one.
+A clean Schufa is important. If you've been in Germany for less than a year, you might have a thin Schufa file rather than a bad one - which is different. Banks understand this for recent immigrants. See our guide to [opening a bank account in Germany](/open-bank-account-germany-guide-pakistanis/) for how to start building your credit profile from day one.
 
 ## Which Banks and Brokers Work with Non-EU Applicants
 
@@ -160,7 +160,7 @@ A few things that genuinely move the needle for non-EU applicants:
 
 **Show 6-12 months of German payslips.** Even if you technically qualify earlier, banks feel more confident when they can see a track record in Germany.
 
-**Build your Schufa profile first.** This takes time. A bank account, a mobile phone contract, and a credit card used responsibly all help. Read our [settling-in checklist](/blog/first-30-days-germany-checklist-pakistanis/) for what to set up when you arrive.
+**Build your Schufa profile first.** This takes time. A bank account, a mobile phone contract, and a credit card used responsibly all help. Read our [settling-in checklist](/first-30-days-germany-checklist-pakistanis/) for what to set up when you arrive.
 
 **Have your down payment clearly in a German bank account.** Funds sitting in a Pakistani bank account need to be transferred and documented. Use a service like {{< affiliate "wise" >}} to transfer money internationally with competitive exchange rates, then let the funds settle for a few months before applying.
 
@@ -174,7 +174,7 @@ The main requirements: a stable German income, enough cash for a 25-40% down pay
 
 Start with a mortgage broker rather than cold-applying to banks directly. Brokers understand which lenders are currently open to non-EU applicants and can save you both time and unnecessary Schufa inquiries.
 
-For the full property-buying picture, read our guide to [buying property in Germany as a Pakistani expat](/blog/buy-property-germany-pakistani-expat-guide/). And when you're ready to send your down payment savings back from Pakistan, {{< affiliate "wise" >}} offers transparent exchange rates with no hidden fees.
+For the full property-buying picture, read our guide to [buying property in Germany as a Pakistani expat](/buy-property-germany-pakistani-expat-guide/). And when you're ready to send your down payment savings back from Pakistan, {{< affiliate "wise" >}} offers transparent exchange rates with no hidden fees.
 
 ---
 

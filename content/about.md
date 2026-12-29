@@ -64,7 +64,7 @@ For the full detail — our sourcing standards, how we handle numbers, our updat
 
 If you are planning your move or just starting to explore the idea, our comprehensive hub page is the best place to begin:
 
-**[How to Move to Germany from Pakistan — The Complete Guide](/blog/how-to-move-to-germany-from-pakistan/)**
+**[How to Move to Germany from Pakistan — The Complete Guide](/how-to-move-to-germany-from-pakistan/)**
 
 It connects you to all our detailed guides, organized by where you are in your journey.
 

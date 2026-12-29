@@ -27,7 +27,7 @@ In Pakistan, many of us learned to handle work through relationships, flexibilit
 
 The good news? Once you understand the logic behind German work culture, it actually makes a lot of sense. And many Pakistani professionals who adapt to it end up loving the clarity, fairness, and work-life balance it offers.
 
-If you are still looking for your first role, check out our guide on [tech jobs in Germany for Pakistani developers](/blog/tech-jobs-germany-pakistani-developers/) to understand the job market first.
+If you are still looking for your first role, check out our guide on [tech jobs in Germany for Pakistani developers](/tech-jobs-germany-pakistani-developers/) to understand the job market first.
 
 ## Punctuality Is Not a Suggestion - It Is Sacred
 
@@ -122,7 +122,7 @@ Forget the elaborate Pakistani office lunches with biryani shared across departm
 - Lunch break is typically 30-60 minutes
 - If there is a company canteen (Kantine), it is usually affordable (€3-6) and reasonably good
 - Going out for a restaurant lunch is occasional, not daily
-- **Finding halal food:** Most Kantinen are not halal, but will have vegetarian options. Many German cities have good halal restaurants and döner shops nearby. Check [our first 30 days guide](/blog/first-30-days-germany-checklist-pakistanis/) for tips on finding halal food in your city
+- **Finding halal food:** Most Kantinen are not halal, but will have vegetarian options. Many German cities have good halal restaurants and döner shops nearby. Check [our first 30 days guide](/first-30-days-germany-checklist-pakistanis/) for tips on finding halal food in your city
 
 ### After-Work Drinks (Feierabendbier)
 
@@ -178,7 +178,7 @@ German meetings are structured, efficient, and surprisingly short (when done rig
 5. **Do not take excessive sick days** in the first months unless genuinely ill. German sick leave rights are excellent (more on that below), but frequent absences during Probezeit raise flags
 6. **Learn the tools and processes.** Even if you think your previous company's way was better, adapt first, suggest improvements later
 
-For context on what salary you should be earning during this period, check our [salary guide for Pakistani professionals in Germany](/blog/salary-guide-germany-2026-pakistani-professionals/).
+For context on what salary you should be earning during this period, check our [salary guide for Pakistani professionals in Germany](/salary-guide-germany-2026-pakistani-professionals/).
 
 ## Homeoffice: The Post-COVID Normal
 
@@ -277,7 +277,7 @@ Were you in the meeting where it was discussed? Then you were part of the decisi
 
 ## Your First 90 Days: A Practical Approach
 
-**Days 1-30:** Observe. Learn the tools, processes, and team dynamics. Be punctual, ask questions, and do not try to change anything yet. Check out our [first 30 days in Germany checklist](/blog/first-30-days-germany-checklist-pakistanis/) for settling-in tasks that run parallel to starting work.
+**Days 1-30:** Observe. Learn the tools, processes, and team dynamics. Be punctual, ask questions, and do not try to change anything yet. Check out our [first 30 days in Germany checklist](/first-30-days-germany-checklist-pakistanis/) for settling-in tasks that run parallel to starting work.
 
 **Days 31-60:** Start contributing more actively. Offer opinions in meetings (backed by data). Begin building social connections through lunch and coffee. Request your first feedback session with your manager.
 
@@ -295,4 +295,4 @@ Give it six months. You might just find that Feierabend becomes your favorite Ge
 
 ---
 
-*Have questions about working in Germany? Check out our guides on [tech jobs for Pakistani developers](/blog/tech-jobs-germany-pakistani-developers/) and [salary expectations in Germany](/blog/salary-guide-germany-2026-pakistani-professionals/).*
+*Have questions about working in Germany? Check out our guides on [tech jobs for Pakistani developers](/tech-jobs-germany-pakistani-developers/) and [salary expectations in Germany](/salary-guide-germany-2026-pakistani-professionals/).*

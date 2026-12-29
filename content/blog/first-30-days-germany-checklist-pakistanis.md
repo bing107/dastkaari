@@ -128,7 +128,7 @@ After your Anmeldung, the **Bundeszentralamt für Steuern** (Federal Central Tax
 
 ### Register at the Ausländerbehörde (Foreigners' Office)
 
-If you arrived on a work visa or [Blue Card](/blog/germany-blue-card-guide-pakistanis/), you will need to convert your visa into a **residence permit** (*Aufenthaltstitel*) at the local Ausländerbehörde. If you came on a [Job Seeker Visa](/blog/germany-job-seeker-visa-pakistan/), you will need to visit once you have found employment.
+If you arrived on a work visa or [Blue Card](/germany-blue-card-guide-pakistanis/), you will need to convert your visa into a **residence permit** (*Aufenthaltstitel*) at the local Ausländerbehörde. If you came on a [Job Seeker Visa](/germany-job-seeker-visa-pakistan/), you will need to visit once you have found employment.
 
 **What you need:**
 - Passport with current visa
@@ -326,7 +326,7 @@ But here is what we can tell you from experience: it gets dramatically better af
 
 The key is to follow this checklist systematically, ask for help when you need it (the Pakistani community in Germany is incredibly welcoming), and give yourself grace during the transition.
 
-If you are still planning your move, check out our [Complete EU Blue Card Guide](/blog/germany-blue-card-guide-pakistanis/) for the most popular work visa route, or our [Job Seeker Visa Guide](/blog/germany-job-seeker-visa-pakistan/) if you want to come to Germany to find a job first.
+If you are still planning your move, check out our [Complete EU Blue Card Guide](/germany-blue-card-guide-pakistanis/) for the most popular work visa route, or our [Job Seeker Visa Guide](/germany-job-seeker-visa-pakistan/) if you want to come to Germany to find a job first.
 
 You have made a brave decision. Germany is a great place to build a future. Welcome - or as the Germans say, **Willkommen!**
 

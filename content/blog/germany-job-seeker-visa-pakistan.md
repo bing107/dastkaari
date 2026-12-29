@@ -29,7 +29,7 @@ The Job Seeker Visa (*Visum zur Arbeitsuche*) is a residence permit under **Sect
 
 It is **not a work permit**. You cannot work on this visa. Instead, it gives you a window of time - up to **six months** - to attend interviews, network, and secure a job offer while living in Germany.
 
-Once you find qualifying employment, you convert to a proper work visa like the [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/) or a standard skilled worker residence permit, without leaving Germany.
+Once you find qualifying employment, you convert to a proper work visa like the [EU Blue Card](/germany-blue-card-guide-pakistanis/) or a standard skilled worker residence permit, without leaving Germany.
 
 ### Why It Matters for Pakistanis
 
@@ -63,7 +63,7 @@ While not always a strict legal requirement, the German embassy in Islamabad typ
 
 ### 3. Proof of Financial Means
 
-You need to demonstrate that you can support yourself in Germany for the duration of your stay without working. This is based on the official monthly subsistence rate, which is **approximately €1,091 per month in 2026** (about €6,546 for a six-month stay) held in a blocked bank account (*Sperrkonto*). Because this figure is tied to the annual subsistence rate and is adjusted periodically, always confirm the exact amount with the German mission in Islamabad or Karachi before you apply. Note also that the points-based [Chancenkarte (Opportunity Card)](/blog/chancenkarte-opportunity-card-germany-pakistan/) has now largely replaced the classic pre-arrival Job Seeker Visa for applicants from outside Germany, so compare both routes.
+You need to demonstrate that you can support yourself in Germany for the duration of your stay without working. This is based on the official monthly subsistence rate, which is **approximately €1,091 per month in 2026** (about €6,546 for a six-month stay) held in a blocked bank account (*Sperrkonto*). Because this figure is tied to the annual subsistence rate and is adjusted periodically, always confirm the exact amount with the German mission in Islamabad or Karachi before you apply. Note also that the points-based [Chancenkarte (Opportunity Card)](/chancenkarte-opportunity-card-germany-pakistan/) has now largely replaced the classic pre-arrival Job Seeker Visa for applicants from outside Germany, so compare both routes.
 
 Accepted providers for a Sperrkonto include:
 
@@ -226,9 +226,9 @@ Once you receive a job offer, you can convert your Job Seeker Visa to a work per
 
 ### Option 1: EU Blue Card (Recommended)
 
-If your job meets the Blue Card requirements - recognized degree, qualifying salary (€50,700 for standard professions, €45,934.20 for shortage occupations in 2026) - the [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/) is the best option. It offers the fastest path to permanent residency and the most flexibility.
+If your job meets the Blue Card requirements - recognized degree, qualifying salary (€50,700 for standard professions, €45,934.20 for shortage occupations in 2026) - the [EU Blue Card](/germany-blue-card-guide-pakistanis/) is the best option. It offers the fastest path to permanent residency and the most flexibility.
 
-Read our [complete EU Blue Card guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/) for detailed eligibility and salary thresholds.
+Read our [complete EU Blue Card guide for Pakistanis](/germany-blue-card-guide-pakistanis/) for detailed eligibility and salary thresholds.
 
 ### Option 2: Skilled Worker Visa (Section 18a/18b)
 
@@ -298,7 +298,7 @@ The Ausländerbehörde may ask for proof that you are actively searching. Keep a
 
 ### Can I bring my family on the Job Seeker Visa?
 
-**No.** The Job Seeker Visa is for the applicant only. Family reunification becomes possible after you convert to a work permit like the [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/).
+**No.** The Job Seeker Visa is for the applicant only. Family reunification becomes possible after you convert to a work permit like the [EU Blue Card](/germany-blue-card-guide-pakistanis/).
 
 ### What if I do not find a job in 6 months?
 
@@ -327,7 +327,7 @@ There are no official statistics, but anecdotally, Pakistanis in IT and engineer
 | Path to PR | After converting | 21-27 months | 4 years |
 | Family reunification | No | Yes (immediate) | Yes |
 
-For a detailed comparison of the Blue Card route, read our [EU Blue Card guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/).
+For a detailed comparison of the Blue Card route, read our [EU Blue Card guide for Pakistanis](/germany-blue-card-guide-pakistanis/).
 
 ## The Bottom Line
 
@@ -339,4 +339,4 @@ But for those who prepare thoroughly, network actively, and approach the process
 
 *Have questions about the Job Seeker Visa? We are building more guides on [settling in Germany](/blog/), [finding housing](/blog/), and [German bureaucracy](/blog/). Stay tuned - and good luck!*
 
-*For the recommended next step after finding a job, read our [Complete EU Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/).*
+*For the recommended next step after finding a job, read our [Complete EU Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/).*

@@ -23,13 +23,13 @@ Getting your Pakistani degree recognized in Germany is not just a bureaucratic f
 
 ### Employment and the Blue Card
 
-The [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/) - the most popular visa route for Pakistani professionals - requires proof that your degree is comparable to a German university qualification. Without proper recognition, your Blue Card application can be rejected outright.
+The [EU Blue Card](/germany-blue-card-guide-pakistanis/) - the most popular visa route for Pakistani professionals - requires proof that your degree is comparable to a German university qualification. Without proper recognition, your Blue Card application can be rejected outright.
 
 Even for non-Blue Card work visas, German employers and immigration authorities (Ausländerbehörde) often want to see evidence that your qualifications meet German standards. A recognized degree also affects your salary negotiations - employers are more willing to offer competitive compensation when they can verify your educational background.
 
 ### The Chancenkarte (Opportunity Card)
 
-The [Chancenkarte](/blog/chancenkarte-opportunity-card-germany-pakistan/) points-based system awards points for recognized qualifications. A degree rated positively in anabin or backed by a ZAB Statement of Comparability can make the difference between qualifying and falling short.
+The [Chancenkarte](/chancenkarte-opportunity-card-germany-pakistan/) points-based system awards points for recognized qualifications. A degree rated positively in anabin or backed by a ZAB Statement of Comparability can make the difference between qualifying and falling short.
 
 ### Regulated Professions
 
@@ -401,7 +401,7 @@ A **Studienkolleg** is a preparatory college that bridges the gap between your P
 
 ### Alternative: Direct Master's Admission
 
-If you hold a four-year Bachelor's degree from an H+ rated institution and want to pursue a Master's degree in Germany, you can typically apply directly to German universities without going through Studienkolleg. Many Pakistani professionals use the [student visa route](/blog/germany-student-visa-pakistan-guide/) to upgrade their qualifications.
+If you hold a four-year Bachelor's degree from an H+ rated institution and want to pursue a Master's degree in Germany, you can typically apply directly to German universities without going through Studienkolleg. Many Pakistani professionals use the [student visa route](/germany-student-visa-pakistan-guide/) to upgrade their qualifications.
 
 ## Documents Checklist: What You Need
 
@@ -440,7 +440,7 @@ Here is a consolidated checklist of documents to prepare for degree recognition 
 3. **Apply for the ZAB Statement of Comparability early.** It can take up to 3 months, and you do not need a job offer to apply.
 4. **Keep multiple certified copies of everything.** You will need them for the visa application, the Ausländerbehörde, your employer, and potentially professional recognition bodies.
 5. **Use the Recognition Finder tool** at [anerkennung-in-deutschland.de](https://www.anerkennung-in-deutschland.de/en/interest/finder/profession) to identify the exact requirements for your profession and federal state.
-6. **Prepare a well-structured [German CV](/blog/german-cv-resume-guide-pakistani-professionals/)** that clearly presents your recognized qualifications.
+6. **Prepare a well-structured [German CV](/german-cv-resume-guide-pakistani-professionals/)** that clearly presents your recognized qualifications.
 
 ### Avoid These Mistakes
 

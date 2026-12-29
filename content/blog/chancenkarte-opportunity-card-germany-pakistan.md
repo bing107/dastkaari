@@ -32,7 +32,7 @@ While in Germany on the Chancenkarte, you are allowed to:
 - **Take trial employment** (Probearbeit) for up to two weeks per employer
 - **Attend job interviews** and networking events
 
-The Chancenkarte is **not** a work permit in itself. It is a gateway visa. Once you find a qualifying job, you convert it into a regular skilled worker visa or an [EU Blue Card](/blog/germany-blue-card-guide-pakistanis/) at your local immigration office (Auslaenderbehorde) without needing to leave Germany.
+The Chancenkarte is **not** a work permit in itself. It is a gateway visa. Once you find a qualifying job, you convert it into a regular skilled worker visa or an [EU Blue Card](/germany-blue-card-guide-pakistanis/) at your local immigration office (Auslaenderbehorde) without needing to leave Germany.
 
 ## Two Tracks to Get the Chancenkarte
 
@@ -253,7 +253,7 @@ Processing time is typically **6 to 12 weeks**. During peak periods, it can take
 
 ### Step 7: Enter Germany
 Once approved, you receive a national visa (D-Visa) valid for entry into Germany. After arrival, you must:
-- Register your address (Anmeldung) within 14 days --- see our [First 30 Days Checklist](/blog/first-30-days-germany-checklist-pakistanis/)
+- Register your address (Anmeldung) within 14 days --- see our [First 30 Days Checklist](/first-30-days-germany-checklist-pakistanis/)
 - Open a German bank account
 - Arrange German health insurance
 - Begin your job search
@@ -296,7 +296,7 @@ The 2-week trial employment provision is unique to the Chancenkarte and extremel
 This is the most important part: the Chancenkarte is your entry ticket, but your goal is to convert it into a long-term work permit. Here is how:
 
 ### Path 1: EU Blue Card
-If you have a **university degree** and find a job with a salary meeting the [Blue Card threshold](/blog/germany-blue-card-guide-pakistanis/) (EUR 45,934.20/year in 2026 for shortage occupations, EUR 50,700 for standard professions --- check current figures):
+If you have a **university degree** and find a job with a salary meeting the [Blue Card threshold](/germany-blue-card-guide-pakistanis/) (EUR 45,934.20/year in 2026 for shortage occupations, EUR 50,700 for standard professions --- check current figures):
 1. Get a signed employment contract from your German employer
 2. Visit your local Auslaenderbehorde (immigration office)
 3. Apply to switch from Chancenkarte to EU Blue Card
@@ -335,7 +335,7 @@ The Chancenkarte has effectively **replaced the old Job Seeker Visa** for people
 
 The Chancenkarte is objectively better in almost every way --- double the duration, work rights, trial employment, and open to vocational qualifications. The only consideration is the higher financial requirement, which makes sense given the longer stay.
 
-For more details on the old system, see our [Job Seeker Visa guide](/blog/germany-job-seeker-visa-pakistan/).
+For more details on the old system, see our [Job Seeker Visa guide](/germany-job-seeker-visa-pakistan/).
 
 ## Tips for Pakistani Applicants
 
@@ -373,7 +373,7 @@ Beyond the blocked account (which you get back monthly), budget for:
 - Health insurance (EUR 100-200/month for travel insurance initially)
 - Living expenses (EUR 400-600/month for food and basics)
 
-For a detailed cost breakdown, see our [Cost of Living Guide](/blog/cost-of-living-germany-2026-pakistanis/).
+For a detailed cost breakdown, see our [Cost of Living Guide](/cost-of-living-germany-2026-pakistanis/).
 
 ### 7. Network with Pakistani Expats
 The Pakistani community in Germany is active and supportive. Join:
@@ -396,7 +396,7 @@ If your Chancenkarte expires without finding qualifying employment, you must lea
 Yes. An IELTS score of **6.0 or above** is generally accepted as equivalent to B2 English. For the C1 bonus point, you typically need **IELTS 7.0+**.
 
 ### Do I need a job offer to apply for the Chancenkarte?
-No. That is the entire point of the Chancenkarte --- it allows you to enter Germany **without** a job offer. If you already have a job offer, you should apply directly for a [work permit or Blue Card](/blog/germany-blue-card-guide-pakistanis/) instead.
+No. That is the entire point of the Chancenkarte --- it allows you to enter Germany **without** a job offer. If you already have a job offer, you should apply directly for a [work permit or Blue Card](/germany-blue-card-guide-pakistanis/) instead.
 
 ### Can I apply from inside Germany?
 If you are already legally in Germany on another visa (e.g., student visa, tourist visa), you may be able to switch to the Chancenkarte at your local Auslaenderbehorde. However, rules vary by immigration office, so check with your local authority.
@@ -428,7 +428,7 @@ If you are a Pakistani professional scoring 6 or more points, there has never be
 *This guide was last verified in March 2026. German immigration rules can change. Always confirm current requirements with the [German Embassy in Pakistan](https://pakistan.diplo.de/pk-en/service/2632954-2632954) or the official [Make it in Germany](https://www.make-it-in-germany.com/en/visa-residence/opportunity-card/job-search) portal before applying.*
 
 **Related Guides:**
-- [Germany Blue Card Guide for Pakistanis](/blog/germany-blue-card-guide-pakistanis/) --- If you already have a job offer
-- [Germany Job Seeker Visa from Pakistan](/blog/germany-job-seeker-visa-pakistan/) --- The predecessor visa path
-- [First 30 Days in Germany Checklist](/blog/first-30-days-germany-checklist-pakistanis/) --- What to do after you arrive
-- [Cost of Living in Germany 2026](/blog/cost-of-living-germany-2026-pakistanis/) --- Budget planning for your stay
+- [Germany Blue Card Guide for Pakistanis](/germany-blue-card-guide-pakistanis/) --- If you already have a job offer
+- [Germany Job Seeker Visa from Pakistan](/germany-job-seeker-visa-pakistan/) --- The predecessor visa path
+- [First 30 Days in Germany Checklist](/first-30-days-germany-checklist-pakistanis/) --- What to do after you arrive
+- [Cost of Living in Germany 2026](/cost-of-living-germany-2026-pakistanis/) --- Budget planning for your stay
