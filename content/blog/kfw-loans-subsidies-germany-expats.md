@@ -2,9 +2,9 @@
 title: "KfW Loans and Subsidies in Germany: A Guide for Pakistani Expats Buying or Renovating"
 slug: "kfw-loans-subsidies-germany-expats"
 description: "KfW loans and subsidies in Germany explained for Pakistani expats: who can apply, how the Hausbank process works, and which programs help buyers and renovators."
-date: 2026-12-15
+date: 2026-12-29
 lastVerified: "2026-12-29"
-draft: true
+draft: false
 showDisclaimer: true
 categories: ["Real Estate & Investment"]
 tags: ["KfW", "kfw loans", "subsidies", "real estate", "property", "germany", "expat", "energy efficient", "financing"]
