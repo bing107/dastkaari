@@ -92,7 +92,7 @@ If you are on a Blue Card, check our [complete Blue Card guide](/germany-blue-ca
 - Name changes
 - Death certificates
 
-**What to expect:** If you are planning to marry in Germany, prepare for a document marathon. Pakistani marriage certificates need to be apostilled and sometimes translated by a sworn translator. The Standesamt will verify everything - this process can take months.
+**What to expect:** If you are planning to marry in Germany, prepare for a document marathon. Pakistani documents often have to be checked in Pakistan through the German embassy, and sometimes translated by a sworn translator. The Standesamt will verify everything - this process can take months.
 
 ### Agentur für Arbeit (Federal Employment Agency)
 
@@ -130,8 +130,8 @@ You need to build a document folder (a real, physical folder - Germans love pape
 5. **Health insurance confirmation** (Versicherungsnachweis)
 6. **Employment contract** or university enrollment letter
 7. **Rental contract** (Mietvertrag) or landlord confirmation (Wohnungsgeberbestätigung)
-8. **Birth certificate** - apostilled and with a certified German translation
-9. **Marriage certificate** (if applicable) - apostilled and translated
+8. **Birth certificate** - the original, with a certified German translation if the office asks for one
+9. **Marriage certificate** (if applicable) - the original, translated if the office asks
 10. **Bank account details** (IBAN)
 11. **Tax ID** (Steueridentifikationsnummer) - once you receive it
 
@@ -139,7 +139,7 @@ You need to build a document folder (a real, physical folder - Germans love pape
 
 - **Always bring originals AND copies.** German offices will often keep copies but want to see originals for verification. Make 3 copies of everything - you will use them.
 - **Get certified translations** (beglaubigte Übersetzung) of all Pakistani documents. Only use sworn translators (vereidigte Übersetzer) - random translations are not accepted.
-- **Apostille your Pakistani documents** before leaving Pakistan. The Ministry of Foreign Affairs in Islamabad handles this. It is much harder to get apostilles from Germany.
+- **Don't pay for an apostille.** The Apostille Convention [doesn't apply between Germany and Pakistan](https://www.auswaertiges-amt.de/de/2570832-2570832). Bring your originals. See [how German offices check Pakistani documents](/how-to-move-to-germany-from-pakistan/).
 - **Keep a digital backup.** Scan everything and store it in a cloud folder. When an office asks for a document you were not expecting, you can print it at any copy shop.
 
 ---

@@ -25,7 +25,7 @@ Before we get into the 30-day plan, make sure you have these sorted before your 
 
 - **Passport** with valid visa (at least 6 months validity beyond your planned stay)
 - **Visa approval letter** and all supporting documents (originals + copies)
-- **Apostilled/attested documents:** degree certificates, marriage certificate (if applicable), birth certificate
+- **Original documents:** degree certificates, marriage certificate (if applicable), birth certificate
 - **Passport-sized biometric photos** (take 20 - you will use them everywhere in Germany)
 - **Cash in euros** (EUR 500-1,000 for the first few days before your bank account is set up)
 - **Proof of accommodation** for the first few weeks (hotel booking, Airbnb confirmation, or letter from your host)

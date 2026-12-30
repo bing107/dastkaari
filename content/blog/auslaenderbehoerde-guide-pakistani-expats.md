@@ -152,7 +152,7 @@ Here is what to bring for the most common scenarios:
 - [ ] Professional qualifications
 
 **Family reunification:**
-- [ ] Marriage certificate (apostilled and with certified German translation)
+- [ ] Marriage certificate (ask your office whether it needs a German translation)
 - [ ] Proof of spouse's German language skills (usually A1 certificate)
 - [ ] Spouse's passport and visa
 - [ ] Proof of adequate living space (landlord confirmation of apartment size)
@@ -306,11 +306,11 @@ If you applied for a new permit or extension **before your current permit expire
 
 Based on years of community experience, these are the issues that disproportionately affect Pakistani expats:
 
-### 1. Document Apostille and Translation Issues
+### 1. Document Check and Translation Issues
 
-Pakistani documents (degree certificates, marriage certificates, police clearance) often need to be **apostilled by the Ministry of Foreign Affairs in Islamabad** and then translated into German by a **sworn translator** (*vereidigter Übersetzer*) in Germany. If your documents are not properly apostilled or translated, the ABH will reject them.
+An apostille won't help: the convention [doesn't apply between Germany and Pakistan](https://www.auswaertiges-amt.de/de/2570832-2570832), and the German embassy [can't legalise Pakistani civil documents](https://pakistan.diplo.de/pk-en/service/legal-uess-1680522). Instead, an office in Germany can ask the embassy to have your documents checked in Pakistan, which can take many months. Offices may also ask for a German translation by a **sworn translator** (*vereidigter Übersetzer*).
 
-**What to do:** Get your documents apostilled before leaving Pakistan. If you are already in Germany, contact the Pakistani embassy in Berlin or consulate in Frankfurt. For translations, use only sworn translators - a list is available on the website of your local Landgericht (regional court).
+**What to do:** Bring the originals from Pakistan and ask your office early whether it wants a document check. For translations, use only sworn translators - a list is available on the website of your local Landgericht (regional court).
 
 ### 2. Degree Recognition Problems
 

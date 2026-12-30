@@ -246,29 +246,11 @@ HEC attestation verifies:
 
 **Do this before you leave Pakistan.** Getting HEC attestation while abroad is significantly more difficult and may require someone to act on your behalf in Pakistan.
 
-## Apostille vs. Legalization for Pakistani Documents
+## An Apostille Doesn't Work for Germany
 
-This area has changed significantly in recent years, so pay close attention.
+Pakistan joined the Apostille Convention in 2023, and its foreign ministry (MOFA) issues apostilles. But Germany [objected to Pakistan joining](https://www.hcch.net/en/instruments/conventions/status-table/notifications/?csid=1466&disp=type), so the convention [doesn't apply between the two countries](https://www.auswaertiges-amt.de/de/2570832-2570832). An earlier version of this guide said otherwise. That was wrong.
 
-### Pakistan and the Apostille Convention
-
-Pakistan acceded to the Hague Apostille Convention, which entered into force on **March 9, 2023**. The Apostille Act, 2024 was permanently enacted by Parliament in September 2024, with the **Ministry of Foreign Affairs (MOFA)** designated as the competent authority for issuing apostille certificates.
-
-### What This Means for Your Documents
-
-Since Pakistan is now a member of the Apostille Convention and Germany is also a member, Pakistani public documents (including HEC-attested degrees) can be apostilled by MOFA for use in Germany. This **replaces** the older, more complicated legalization process that previously required attestation by the German Embassy in Islamabad.
-
-### The Process
-
-1. **Get HEC attestation** on your degree (see above)
-2. **Apply for MOFA apostille** through the MOFA apostille portal ([apostille.mofa.gov.pk](https://apostille.mofa.gov.pk/))
-3. **Submit the apostilled document** to the German authority requesting it
-
-### Important Notes
-
-- The apostille certifies the **authenticity of the signature and seal** on your document, not the content of the degree itself
-- Not all German authorities require apostilled documents - some accept HEC-attested originals. Check the specific requirements of the institution or authority you are dealing with
-- For ZAB applications, apostille is generally not required - HEC attestation and clear scans are usually sufficient
+For your degree, HEC attestation is what matters. Don't pay an agent for an apostille "for Germany". If an office asks you for a MOFA stamp, get that request in writing first. Our [guide to moving to Germany](/how-to-move-to-germany-from-pakistan/) explains how German offices check Pakistani documents instead.
 
 ## Sworn Translations (Beglaubigte Übersetzungen)
 
@@ -411,7 +393,6 @@ Here is a consolidated checklist of documents to prepare for degree recognition 
 
 - [ ] **Degree certificate(s)** - original and copies
 - [ ] **HEC attestation** on all degree certificates
-- [ ] **MOFA apostille** (if required by the requesting authority)
 - [ ] **Transcripts / mark sheets** - all semesters, complete
 - [ ] **Sworn German translation** of any documents not in English or German
 - [ ] **Passport** (valid for at least 6 months beyond your intended stay)
@@ -479,7 +460,7 @@ For IT and tech roles, many employers focus on skills and experience over formal
 1. **Check anabin first** - it is free and gives you an immediate indication of where you stand
 2. **HEC attestation is non-negotiable** - get it done before leaving Pakistan
 3. **The ZAB Statement of Comparability (€208, up to 3 months)** is your official credential evaluation document
-4. **Pakistan is now part of the Apostille Convention** - MOFA apostille has replaced the old embassy legalization process
+4. **Don't pay for an apostille for Germany** - the Apostille Convention doesn't apply between Germany and Pakistan
 5. **Regulated professions require full Berufsanerkennung** - plan for additional time, exams, and language requirements
 6. **The Recognition Partnership visa** lets you start working in Germany while completing recognition
 7. **Four-year degrees from HEC-recognized universities** are generally well-recognized; older two-year degrees may face challenges

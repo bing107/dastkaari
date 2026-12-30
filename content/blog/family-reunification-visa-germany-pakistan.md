@@ -139,7 +139,7 @@ Exams are held on regular schedules - typically monthly. Check the [Goethe-Insti
 
 Your marriage must be legally valid. For Pakistani marriages:
 
-- **Nikah performed in person** with a registered nikah nama - Accepted. You will need the nikah nama attested by the Pakistani Ministry of Foreign Affairs and then apostilled or legalized.
+- **Nikah performed in person** with a registered nikah nama - Accepted. Check the [missions' family visa page](https://pakistan.diplo.de/pk-en/service/1-visa-fz-seite-1676108) for the exact documents they want.
 - **Court marriage in Pakistan** - Accepted with proper documentation.
 - **Telephonic nikah** - **Not accepted.** German authorities check passport entry/exit stamps to verify the couple was physically present. Do not attempt this - it will result in rejection.
 
@@ -191,7 +191,7 @@ Adult children generally cannot benefit from family reunification unless they ha
 7. **Verpflichtungserklärung** (formal obligation/sponsorship letter) - Obtained from the local Ausländerbehörde. This is a legally binding commitment to financially support your family member.
 8. **Income tax statement** (Einkommensteuerbescheid) or bank statements - Last 3-6 months
 
-**Important:** All Pakistani documents must be translated into German by a certified translator, and official documents must be apostilled or legalized by the Pakistani Ministry of Foreign Affairs.
+**Important:** Follow the document list on the [missions' family visa page](https://pakistan.diplo.de/pk-en/service/1-visa-fz-seite-1676108), which also says which languages they accept. An apostille won't help: the convention [doesn't apply between Germany and Pakistan](https://www.auswaertiges-amt.de/de/2570832-2570832). The mission may have your documents checked by a lawyer instead, at your cost.
 
 ## Application Process - The New Consular Services Portal
 
@@ -246,7 +246,7 @@ Let's be realistic about timelines. The German Embassy in Islamabad has historic
 | A1 exam preparation and certificate | 3-5 months |
 | Document collection and attestation | 2-4 weeks |
 | Portal registration and preliminary review | 2-4 weeks |
-| Waiting for embassy appointment | 1-3 months |
+| Waiting for an appointment in Islamabad | [Several months](https://pakistan.diplo.de/resource/blob/2680610/f7ab27e539395937bd43bcc674d0d508/merkblatt-urkundenueberpruefung-botschaft-islamabad-data.pdf) (September 2026) |
 | Embassy appointment to visa decision | 1-3 months |
 | **Total from start to visa in hand** | **6-12 months** |
 
@@ -343,7 +343,7 @@ Understanding why applications get rejected helps you submit a stronger applicat
 
 **Problem:** The spouse has not passed the A1 exam or submitted an expired certificate.
 
-**Solution:** Pass the Goethe-Zertifikat A1 before applying. The certificate does not expire, but the exam should be recent. If you fail, you can retake it - there is no penalty for multiple attempts.
+**Solution:** Pass the Goethe-Zertifikat A1 before applying. For the visa, the certificate [can't be older than a year](https://pakistan.diplo.de/pk-en/service/1-visa-fz-seite-1676108). If you fail, you can retake it - there is no penalty for multiple attempts.
 
 ### 5. Telephonic Nikah
 
