@@ -167,7 +167,7 @@ When you first arrive in Germany, you have no Schufa history at all. This is not
 
 ### How to Build Your Schufa as a Newcomer
 
-1. **Open a German bank account immediately.** N26 is popular with expats because it offers instant online opening with no Schufa check. Traditional banks like Deutsche Bank, Commerzbank, or your local Sparkasse also work well and may build your profile faster.
+1. **Open a German bank account soon after you register your address.** A branch bank is usually the easiest start with a Pakistani passport. Our [bank account guide](/open-bank-account-germany-guide-pakistanis/) shows which documents each bank wants.
 
 2. **Register your address (Anmeldung).** This connects you to the German system and is required for virtually everything.
 
@@ -394,7 +394,7 @@ Here is a realistic timeline for finding housing as a Pakistani expat arriving i
 ### Week 1-2 in Germany
 
 - [ ] Complete your Anmeldung at the Bürgeramt. See our [First 30 Days Checklist](/first-30-days-germany-checklist-pakistanis/) for details.
-- [ ] Open a German bank account (N26, or a local bank).
+- [ ] Open a German bank account (see our bank account guide).
 - [ ] Start receiving your salary so you have German payslips.
 - [ ] Order your Schufa BonitätsAuskunft.
 - [ ] Start applying to apartments aggressively - aim for 5-10 applications per day.

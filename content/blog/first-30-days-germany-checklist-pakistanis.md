@@ -76,17 +76,17 @@ The **Anmeldung** (city registration) is the single most important administrativ
 
 You need a German bank account (IBAN) to receive your salary, pay rent, and set up health insurance. Here are your best options:
 
-**Online banks (fastest, recommended for your first account):**
+**Online banks (usually once you have your residence card):**
 
-- **[N26](https://n26.com):** Free basic account, app-based, opens in minutes via video verification. Very popular with expats. Works with your passport - no Anmeldung needed to open, though you will need to update your address later.
-- **[Wise](https://wise.com)** (formerly TransferWise): Excellent for receiving your salary and sending money back to Pakistan. Multi-currency account with great exchange rates. The Wise debit card works everywhere in Germany.
+- **[N26](https://n26.com):** App-based account with a free basic plan. Its October 2025 list asks Pakistanis for a plastic German residence card valid for at least one year, so it usually won't work in your first weeks.
+- **[Wise](https://wise.com)** (formerly TransferWise): Multi-currency account, useful for sending money to Pakistan. It issues no German IBAN.
 
 **Traditional banks (for later):**
 - **Sparkasse**, **Deutsche Bank**, **Commerzbank** - these require an in-person appointment and your Meldebescheinigung. They are useful for getting a *Girokonto* (current account) that some landlords and insurers prefer, but they are slower to open.
 
-**Our recommendation:** Open an N26 or Wise account immediately for day-to-day banking, then open a traditional bank account in week 2-3 if needed for your employer or landlord.
+**Our recommendation:** Book a branch appointment for just after your address registration. Add an app bank later if you want one. Our [bank account guide](/open-bank-account-germany-guide-pakistanis/) shows which documents each bank wants.
 
-**Sending money to Pakistan:** Wise consistently offers the best EUR-to-PKR exchange rates with low fees. Set this up early so you can send money home without losing thousands of rupees to bad exchange rates.
+**Sending money to Pakistan:** Compare what arrives in rupees after all fees, not just the advertised rate. Wise is one option.
 
 ### Day 5-7: Health Insurance Enrollment
 
