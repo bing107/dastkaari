@@ -19,7 +19,7 @@ Now you can book a 1-on-1 video call with us and get answers tailored to your sp
 
 - **Blue Card applications** - Requirements, salary thresholds, document checklist, and common mistakes that delay approvals
 - **Visa strategy** - Which visa type makes sense for your profile (Blue Card, Chancenkarte, student pathway, freelancer visa)
-- **Document preparation** - What to get attested, translated, and apostilled before you leave Pakistan
+- **Document preparation** - What to get attested and translated before you leave Pakistan (an apostille does not work for Germany)
 - **Ausländerbehörde appointments** - What to expect, what to bring, and how to handle follow-up requests
 - **Family reunification planning** - Bringing your spouse and children to Germany, income requirements, and timelines
 - **Job search strategy** - Where to look, how to tailor your CV for German employers, and what recruiters actually care about

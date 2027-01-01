@@ -629,6 +629,8 @@ section:not(.hero) .btn-outline:hover {
 }
 .newsletter-privacy a { color: var(--gold-light); }
 
+.newsletter-hint { font-size: 0.9rem; color: var(--text-light); }
+
 /* Newsletter inside articles */
 .article-body-container .newsletter-section {
   border-radius: var(--radius);

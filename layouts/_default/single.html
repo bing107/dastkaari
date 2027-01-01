@@ -20,8 +20,14 @@
     {{ end }}
 
     <div class="article-body">
+      {{ if eq .Section "blog" }}
+      <p class="newsletter-hint">Rules and amounts change. <a href="#newsletter">Get one short email a month</a> with what's new.</p>
+      {{ end }}
       {{ .Content }}
     </div>
+
+    {{/* Newsletter signup: right after the article, before boxes and links */}}
+    {{ partial "newsletter.html" . }}
 
     {{/* Author byline + bio box — E-E-A-T for YMYL content */}}
     {{ partial "author-box.html" . }}
@@ -49,9 +55,6 @@
       {{ end }}
     </div>
     {{ end }}
-
-    {{/* Newsletter signup */}}
-    {{ partial "newsletter.html" . }}
 
     {{/* Recommended affiliate tools */}}
     {{ partial "recommended-tools.html" . }}
