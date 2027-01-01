@@ -117,11 +117,11 @@ This is the largest additional cost and varies by German state:
 | State (Bundesland) | Rate |
 |---|---|
 | Bavaria (Bayern) | 3.5% |
-| Saxony (Sachsen) | 3.5% |
+| Saxony (Sachsen) | 5.5% |
 | Hamburg | 5.5% |
 | Baden-Württemberg | 5.0% |
 | Hesse (Hessen) | 6.0% |
-| Berlin | 6.0% (increasing to 6.5% in 2026) |
+| Berlin | 6.0% |
 | North Rhine-Westphalia (NRW) | 6.5% |
 | Brandenburg | 6.5% |
 | Schleswig-Holstein | 6.5% |
@@ -129,7 +129,7 @@ This is the largest additional cost and varies by German state:
 | Lower Saxony (Niedersachsen) | 5.0% |
 | Saxony-Anhalt (Sachsen-Anhalt) | 5.0% |
 | Rhineland-Palatinate (Rheinland-Pfalz) | 5.0% |
-| Bremen | 5.0% |
+| Bremen | 5.5% |
 | Mecklenburg-Vorpommern | 6.0% |
 | Saarland | 6.5% |
 
@@ -266,9 +266,9 @@ The notary instructs the land registry (Grundbuchamt) to transfer ownership to y
 | **Rental yield (gross)** | 4.1% |
 | **Avg. rent per sqm** | EUR 11.01 |
 | **Growth forecast (2026)** | 4-5% |
-| **Transfer tax** | 3.5% |
+| **Transfer tax** | 5.5% |
 
-**Outlook:** Leipzig is one of the fastest-growing cities in eastern Germany. Prices are roughly half of Berlin but rising fast (3.2% increase in 2025 alone). The combination of low entry costs, the 3.5% transfer tax (Saxony), and above-average rental yields makes Leipzig attractive for Pakistani investors looking to enter the market with less capital. BMW, Porsche, and DHL have major operations here. Growing student and young professional population.
+**Outlook:** Leipzig is one of the fastest-growing cities in eastern Germany. Prices are roughly half of Berlin but rising fast (3.2% increase in 2025 alone). Low entry prices and above-average rental yields make Leipzig attractive for Pakistani investors looking to enter the market with less capital. BMW, Porsche, and DHL have major operations here. Growing student and young professional population.
 
 ### Dresden
 
@@ -278,9 +278,9 @@ The notary instructs the land registry (Grundbuchamt) to transfer ownership to y
 | **Rental yield (gross)** | 3.8% |
 | **Avg. rent per sqm** | EUR 9.89 |
 | **Growth forecast (2026)** | 3-4% |
-| **Transfer tax** | 3.5% |
+| **Transfer tax** | 5.5% |
 
-**Outlook:** Saxony's capital with a strong semiconductor and technology cluster (sometimes called "Silicon Saxony"). TSMC's new fab and other chip investments are driving job growth and housing demand. Similar entry price level to Leipzig but slightly lower rental yields. Benefits from Saxony's low 3.5% transfer tax. Good long-term fundamentals.
+**Outlook:** Saxony's capital with a strong semiconductor and technology cluster (sometimes called "Silicon Saxony"). TSMC's new fab and other chip investments are driving job growth and housing demand. Similar entry price level to Leipzig but slightly lower rental yields. Saxony's transfer tax has been 5.5% since 2023. Good long-term fundamentals.
 
 ### Which City Should You Choose?
 
@@ -289,7 +289,7 @@ The notary instructs the land registry (Grundbuchamt) to transfer ownership to y
 | **Highest rental yield** | Leipzig, Berlin, Stuttgart |
 | **Lowest entry cost** | Leipzig, Dresden |
 | **Strongest capital appreciation** | Berlin, Munich |
-| **Lowest transaction costs** | Munich, Leipzig, Dresden (3.5% tax) |
+| **Lowest transaction costs** | Munich (3.5% transfer tax) |
 | **Best for owner-occupation first** | Wherever you live and work |
 
 ## Buying vs. Renting: Long-Term Comparison

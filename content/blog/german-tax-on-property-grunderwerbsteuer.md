@@ -2,9 +2,9 @@
 title: "Grunderwerbsteuer Explained: German Property Transfer Tax for Pakistani Buyers"
 slug: "german-tax-on-property-grunderwerbsteuer"
 description: "Grunderwerbsteuer is Germany's property transfer tax. See rates by state, who pays, exemptions, and how to cut the bill, written for Pakistani expat buyers."
-date: 2026-12-17
-lastVerified: "2026-12-17"
-draft: true
+date: 2027-01-01
+lastVerified: "2027-01-01"
+draft: false
 showDisclaimer: true
 categories: ["Real Estate & Investment"]
 tags: ["grunderwerbsteuer", "property transfer tax", "german property tax", "buying property germany", "kaufnebenkosten", "expat", "real estate"]
@@ -15,7 +15,7 @@ showTOC: true
 
 You found a flat you like at €300,000. The bank is friendly, the notary has a date free, and then someone tells you there's another bill of up to €19,500 that the bank won't lend against. That bill is the Grunderwerbsteuer, Germany's property transfer tax.
 
-It's the single biggest extra cost when you buy property in Germany, and it catches many first-time buyers off guard. This guide explains what Grunderwerbsteuer is, what it costs in each state, who pays, when you pay, and where you can legally reduce it. It's written for Pakistani professionals in Germany and for overseas Pakistanis planning a purchase.
+It's usually the biggest extra cost when you buy property in Germany, and it catches many first-time buyers off guard. This guide explains what Grunderwerbsteuer is, what it costs in different states, who pays, when you pay, and where you can legally reduce it. It's written for Pakistani professionals in Germany and for overseas Pakistanis planning a purchase.
 
 This article covers the tax itself. For the full picture of buying, see our [guide to buying property in Germany as a Pakistani expat](/buy-property-germany-pakistani-expat-guide/).
 
@@ -62,7 +62,7 @@ That's a gap of €9,000 between the cheapest and most expensive state, for the 
 
 By law, both buyer and seller are liable to the tax office. In practice, the purchase contract almost always says the buyer pays, and that's the norm across Germany. Sellers don't normally carry it.
 
-So plan on paying it yourself. Unlike the broker commission, which is split between buyer and seller for residential purchases, the transfer tax lands on you.
+So plan on paying it yourself. Unlike the broker commission, which is usually split between buyer and seller for residential purchases, the transfer tax lands on you.
 
 **Banks expect you to cover it from your own savings.** Most lenders won't finance the Kaufnebenkosten (the extra buying costs), and Grunderwerbsteuer is the largest of them. Some banks are flexible when your equity is strong, but don't count on it. We cover this in the [mortgage guide](/mortgage-guide-germany-non-eu-residents/).
 
@@ -106,7 +106,7 @@ The key word is **realistic**. Inflating the value of the kitchen to save tax is
 
 ### Maintenance reserve in apartments
 
-When you buy a flat in an owners' association (Wohnungseigentümergemeinschaft), part of the purchase price may reflect your share of the maintenance reserve (Instandhaltungsrücklage). Under German tax court practice, that share is often not treated as part of the taxable property price. Whether it applies to your deal depends on the contract wording and the current tax authority approach. Ask your notary or Steuerberater instead of assuming.
+When you buy a flat in an owners' association (Wohnungseigentümergemeinschaft), part of the price reflects your share of the maintenance reserve (Instandhaltungsrücklage). **This doesn't lower your tax.** Germany's Federal Fiscal Court (Bundesfinanzhof) decided on 16 September 2020, in case [II R 49/17](https://www.bundesfinanzhof.de/en/entscheidungen/entscheidungen-online/decision-detail/STRE202110004/), that the purchase price isn't reduced by that share. Older articles and some sellers still say otherwise, so don't count on a saving here.
 
 ### Cancelled contracts
 
@@ -159,7 +159,7 @@ Both belong in your cost calculation. One is a lump sum at the start and the oth
 
 1. Look up the current Grunderwerbsteuer rate for the state where you plan to buy, using the state finance ministry website.
 2. Calculate the tax on your target price and add it to your equity requirement.
-3. Ask the notary about listing movable items and about the maintenance reserve, before the contract is final.
+3. Ask the notary about listing movable items before the contract is final.
 4. Put the tax amount aside in cash, because the notice arrives after the notary appointment.
 5. If you'll rent the property out, speak to a Steuerberater before signing, not after.
 
@@ -172,6 +172,6 @@ Buying property in Germany is one of the biggest financial steps you'll take as 
 - Grunderwerbsteuergesetz (GrEStG), available at [gesetze-im-internet.de](https://www.gesetze-im-internet.de)
 - Your notary (Notar) for contract wording
 
-**Disclaimer:** This article is for informational purposes only and does not constitute legal advice. Immigration rules change frequently. Always verify current requirements with the relevant German authorities or consult a qualified immigration lawyer.
+**Disclaimer:** This article is general information, not tax or legal advice. Tax rates and rules change. Check with your Finanzamt, a notary or a tax advisor (Steuerberater) before you sign.
 
-*Last verified: 17 December 2026.*
+*Last verified: 1 January 2027.*
