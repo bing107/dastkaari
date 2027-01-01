@@ -1,414 +1,195 @@
 ---
-title: "Send Money to Pakistan from Germany - 2026"
+title: "Send Money from Germany to Pakistan: 2027 Cost Guide"
 date: 2026-03-09
 slug: "send-money-pakistan-germany-cheapest-ways"
-description: "Cheapest ways to send money from Germany to Pakistan in 2026. Wise, Remitly, Western Union compared with real fees and exchange rates."
+description: "Send money from Germany to Pakistan: costs compared on 1 January 2027, tax relief for family support, hundi risks, and how to send money the other way."
 tags: ["remittance", "send money", "pakistan", "germany", "wise", "remitly", "western union", "expat finance"]
 categories: ["Settling In"]
 pillars: ["Settling In"]
 draft: false
 author: "Dastkaari"
-lastVerified: "March 2026"
-showDisclaimer: false
+lastVerified: "2027-01-01"
+showDisclaimer: true
 showTOC: true
 ---
 
-Pakistan is one of the largest remittance-receiving countries in the world. In the fiscal year 2024-25, overseas Pakistanis sent over $30 billion home through official channels - and a significant share of that comes from Europe, including Germany. If you are a Pakistani working in Germany, sending money home is not optional. It is part of life. Whether you are supporting family, paying off a loan, building a house, or investing back home, you need a reliable, cheap, and fast way to move euros into Pakistani rupees.
+The cheapest way to send money from Germany to Pakistan is usually an online transfer service, paid from your German bank account. In our check on 1 January 2027, Remitly delivered the most rupees of the four providers we compared, with Wise less than 1% behind. A Deutsche Bank transfer delivered about 8% less on EUR 500 when the sender paid all the charges.
 
-The problem? Most people stick with whatever method they tried first - often a bank wire or Western Union - and never compare. That can cost you hundreds of euros per year in unnecessary fees and bad exchange rates. This guide compares every major option available in Germany in 2026, with real numbers, so you can make an informed choice.
+That order can change any day. Compare the **rupees that arrive**, not the fee, each time you send.
 
-## Why the Transfer Method Matters More Than You Think
+**Affiliate note:** Wise is one of our two [affiliate partners](/disclaimer/), and we may earn a commission if you sign up through the "Recommended Tools" box. We earn nothing from Remitly, Western Union or Deutsche Bank. The tables are in alphabetical order.
 
-Let us say you send €500 home every month. The difference between the cheapest and most expensive method can be **€15-25 per transfer**. Over a year, that is **€180-300** lost to fees and poor exchange rates. For someone sending €1,000 monthly, the annual difference can exceed **€500**.
+## What Arrives in Pakistan: Our Price Check
 
-The cost of a money transfer has two components:
+A transfer has two costs: the fee, and the gap between the provider's exchange rate and the market rate. "Zero fee" tells you nothing about the second one.
 
-1. **The transfer fee** - the upfront charge the service takes
-2. **The exchange rate markup** - the hidden cost where the provider gives you a worse rate than the real mid-market rate and keeps the difference
+These figures come from [Wise's comparison tool](https://wise.com/gb/compare/?sourceCurrency=EUR&targetCurrency=PKR&sendAmount=500), which collects prices for transfers from Germany. We read its [data feed](https://api.wise.com/v4/comparisons/?sourceCurrency=EUR&targetCurrency=PKR&sendAmount=500&sourceCountry=DE) at about 1:45 pm German time on 1 January 2027. The page itself may show fewer providers. Wise is one of the competitors, so treat the figures as a starting point.
 
-Many services advertise "zero fees" but bury the cost in a terrible exchange rate. Always check the total amount your recipient will receive in PKR - that is the only number that matters.
+**If you send EUR 500:**
 
-## The Mid-Market Rate: Your Benchmark
+| Provider | Fee | Rate (PKR per euro) | Rupees received |
+|---|---|---|---|
+| Deutsche Bank | EUR 36.55 | 287.85 | 133,406 |
+| Remitly | EUR 0 | 291.00 | 145,500 |
+| Western Union | EUR 2.99 | 287.40 | 142,838 |
+| Wise | EUR 4.73 | 291.38 | 144,312 |
 
-Before comparing services, you need to know the **mid-market exchange rate** (also called the interbank rate). This is the real exchange rate that banks use when trading currencies with each other. No service will give you this exact rate - they all add a markup - but the closer they get, the better the deal.
+**If you send other amounts:**
 
-As of March 2026, the mid-market EUR to PKR rate is approximately **1 EUR = 325 PKR**. You can check the live rate on Google, XE.com, or Wise at any time.
+| Provider | Received for EUR 300 | Received for EUR 1,000 |
+|---|---|---|
+| Deutsche Bank | PKR 75,835 | PKR 277,333 |
+| Remitly | PKR 87,300 | PKR 291,000 |
+| Western Union | PKR 85,647 | PKR 287,266 |
+| Wise | PKR 86,441 | PKR 288,988 |
 
-When a service offers you 318 PKR per euro instead of 325, that 2.2% difference on a €1,000 transfer means your family receives **7,000 PKR less**. That is real money.
+**Why is the Deutsche Bank fee so high?** EUR 36.55 is the "OUR" option, where you pay all the charges. It includes a flat EUR 25 for other banks. With the standard "SHARE" option, the [price list](https://www.deutsche-bank.de/content/dam/deutschebank/de/shared/pdf/kontakt-und-service/preis-und-leistungsverzeichnis-der-deutsche-bank-ag.pdf) gives EUR 11.55 for an online transfer of these amounts. At the same rate, about PKR 140,600 of your EUR 500 would be sent, but other banks can deduct their own charges on the way.
 
-## Complete Comparison: All Major Transfer Options
+For reference, the State Bank of Pakistan's own [revaluation rate](https://www.sbp.org.pk/assets/document/mark-to-market-revaluation-exchange-rate-31-december-2026.pdf) was PKR 291.91 per euro on 31 December 2026. Older guides that use 325 are out of date.
 
-Here is every significant way to send money from Germany to Pakistan in 2026, ranked from cheapest to most expensive.
+We could confirm Wise's rate and its EUR 1,000 fee on [its own page](https://wise.com/de/send-money/send-money-to-pakistan). That page gives EUR 8.21 if you approve the payment through your online banking, but EUR 10.03 for an ordinary bank transfer, so check the fee for your payment method. We couldn't confirm the Remitly and Western Union prices on their own pages, because the final price appears only once you start a transfer. MoneyGram also appeared in the data, close to Remitly, but we left it out because its website blocked our check.
 
-### 1. Wise (formerly TransferWise) - Best Overall
+### How to compare in two minutes
 
-Wise is the gold standard for international transfers and consistently offers the best deal for EUR to PKR.
+1. Open two or three providers and enter the same euro amount.
+2. Choose the same payment method and payout method in each. Card payments and cash pickup can cost more.
+3. Compare the final rupee amount.
+4. **Ignore welcome offers for regular transfers.** On the same day, [Remitly's page](https://www.remitly.com/de/en/pakistan) showed new customers a rate of 295.23. Check the normal rate before your second transfer.
 
-**How it works:** Wise uses the real mid-market exchange rate and charges a small, transparent fee on top. No hidden markup, no surprises.
+## Which Service Fits Your Family?
 
-- **Fee:** Approximately 0.6-0.7% of the transfer amount when paying by bank transfer (SEPA). Card payments cost slightly more (around 1.2-1.5%)
-- **Exchange rate:** Mid-market rate (the best you can get)
-- **Speed:** 1-2 business days (often same-day for bank deposits in Pakistan)
-- **Delivery options:** Bank deposit to any Pakistani bank account
-- **Payment methods:** Bank transfer (SEPA), debit card, credit card
-- **Minimum transfer:** €1
-- **Maximum transfer:** Up to €1,000,000 (verification required for large amounts)
+| Your relative needs | Options to check |
+|---|---|
+| Money in a bank account | [Remitly](https://www.remitly.com/de/en/pakistan), [Western Union](https://www.westernunion.com/de/en/send-money-to-pakistan.html), [Wise](https://wise.com/help/articles/2932334/guide-to-pkr-transfers) |
+| Money in a mobile wallet, such as Easypaisa | Remitly, [Western Union](https://www.westernunion.com/de/en/providers/easypaisa.html) |
+| Cash pickup | Remitly, Western Union |
 
-**Why Wise wins:** The combination of mid-market rate plus a low percentage fee almost always results in the most PKR received. Even when a competitor advertises "zero fees," Wise still delivers more rupees because those competitors hide costs in the exchange rate.
+**Use a bank account if you can.** It leaves the clearest record, and you need one for German tax relief (see below).
 
-### 2. Remitly - Best for Speed and Mobile Wallets
+Three limits apply if you use Wise, according to its [Pakistan guide](https://wise.com/help/articles/2932334/guide-to-pkr-transfers):
 
-Remitly is a strong competitor, especially popular for sending to Pakistan. They offer delivery to bank accounts, JazzCash, Easypaisa, and cash pickup.
+- It pays only into personal rupee bank accounts, not business accounts. It rejects or delays payments to "express" accounts at Meezan Bank and Allied Bank.
+- Transfers to an Asaan account with a PKR 500,000 limit are rejected.
+- The maximum is PKR 35 million per transfer.
 
-- **Fee:** €0-3.99 depending on transfer amount, payment method, and speed tier
-- **Exchange rate:** 1-2.5% markup over mid-market rate (varies by delivery speed)
-- **Speed:** Minutes to 3 business days depending on the tier chosen
-  - *Express:* Minutes (higher exchange rate markup)
-  - *Economy:* 3-5 business days (better rate)
-- **Delivery options:** Bank deposit, JazzCash, Easypaisa, cash pickup
-- **Payment methods:** Bank transfer, debit card, credit card
-- **First transfer:** Often fee-free with a promotional exchange rate on your first €1,000
+**How fast is it?** Wise says the money usually arrives the same day once it has been converted, and conversion can take up to two working days. Western Union says cash can be ready in minutes, while bank payouts can take a few business days. Extra identity checks can slow down any provider.
 
-**Best for:** People who need mobile wallet delivery (JazzCash/Easypaisa) or cash pickup at locations across Pakistan. Also a good option if your recipient does not have a bank account.
+### Is the State Bank's "free remittance" scheme still running?
 
-### 3. Xe (formerly Azimo) - Good Alternative
+Yes, for customers. The State Bank stopped refunding banks for it on 1 July 2026, but told them to [keep eligible remittances free](https://profit.pakistantoday.com.pk/2026/07/02/sbp-ends-tt-charges-reimbursement-for-banks-keeps-free-remittance-facility-intact) for sender and receiver. The minimum is USD 200.
 
-Xe acquired Azimo in 2023 and now operates remittance services under the Xe brand in Europe.
+Don't rely on it alone. It covers transfer charges, not the exchange rate, and a provider in Germany may still charge its own fee. Ask your relative's bank whether it deducted anything.
 
-- **Fee:** Often €0 for bank transfers (cost built into exchange rate)
-- **Exchange rate:** 1-2% markup over mid-market rate
-- **Speed:** 1-3 business days
-- **Delivery options:** Bank deposit, cash pickup
-- **Payment methods:** Bank transfer, debit card
+## How to Send Your First Transfer
 
-**Best for:** A decent middle-ground option. Check the total PKR received against Wise before committing.
+1. **Open a German bank account.** Our [bank account guide](/open-bank-account-germany-guide-pakistanis/) shows which banks accept a Pakistani passport.
+2. **Register with the transfer service** and verify your identity. Do this before you urgently need it.
+3. **Ask your relative for the IBAN and exact account name.** A Pakistani IBAN has 24 characters and starts with PK. Have it sent as text, not read out over the phone.
+4. **Choose bank transfer as the payment method**, then check whether another one is cheaper.
+5. **Send a small amount first** if the recipient is new.
+6. **Save the confirmation as a PDF.** It should show your name, the recipient, the amount and the date.
 
-### 4. Western Union - Best for Cash Pickup Network
+## Is the Provider Licensed?
 
-Western Union has the largest agent network in Pakistan with over 20,000 locations. If your recipient needs cash in hand, especially in smaller cities or rural areas, Western Union is hard to beat for accessibility.
+Anyone who runs a money transfer business in Germany [needs permission from BaFin](https://www.gesetze-im-internet.de/zag_2018/__10.html), the financial regulator, or a licence from another EU or EEA country that also covers Germany. The European Banking Authority links to the [official registers](https://www.eba.europa.eu/risk-and-data-analysis/data/registers/payment-institutions-register).
 
-- **Fee:** €1.99-10.99 depending on amount and payment method
-- **Exchange rate:** 2-5% markup over mid-market rate
-- **Speed:** Minutes for cash pickup; 1-3 days for bank deposit
-- **Delivery options:** Cash pickup (massive network), bank deposit
-- **Payment methods:** Bank transfer, debit/credit card, cash at agent locations in Germany
+For example, Remitly says it is regulated by the [Central Bank of Ireland](https://www.remitly.com/de/en/pakistan). Western Union names [Austria's financial regulator](https://www.westernunion.com/de/en/send-money-to-pakistan.html). If a shop, app or "agent" can't tell you who supervises it, don't hand over money.
 
-**Best for:** Cash pickup in remote areas of Pakistan. Not recommended for regular transfers due to high overall costs.
+## Why You Should Avoid Hundi and Hawala
 
-### 5. MoneyGram - Cash Pickup Alternative
+In hundi or hawala, you give euros to someone here, and their partner pays rupees to your family. No money visibly crosses the border. It may come with a better rate, but it's illegal at both ends.
 
-Similar to Western Union but with a slightly smaller network in Pakistan.
+- **Germany:** providing payment services without a licence carries [up to five years in prison or a fine](https://www.gesetze-im-internet.de/zag_2018/__63.html). The Bundestag's research service says hawala [can't be licensed at all](https://www.bundestag.de/resource/blob/1017570/bb60a4e1b0648d636ca19adb30192040/WD-4-059-24-S-pdf.pdf). That offence targets the operator. We found no official statement on customers, so get legal advice if you have used one.
+- **Pakistan:** the [Foreign Exchange Regulation Act](https://www.sbp.org.pk/assets/document/ordinance-foreign-exchange-manual.pdf) bans paying someone in Pakistan on behalf of a person abroad without State Bank permission (section 5). Breaking this rule, or helping someone to, can mean up to five years in prison, a fine or both, and the money can be confiscated (section 23). In March 2026, the government announced a new [crackdown](https://profit.pakistantoday.com.pk/2026/03/17/govt-forms-fia-sbp-unit-as-crackdown-on-hawala-hundi-intensifies).
 
-- **Fee:** €1.99-9.99 depending on amount and method
-- **Exchange rate:** 2-4% markup over mid-market rate
-- **Speed:** Minutes for cash pickup; 1-2 days for bank transfer
-- **Delivery options:** Cash pickup, bank deposit, JazzCash, Easypaisa
-- **Payment methods:** Bank transfer, card, cash at agent locations
+There's a practical risk too. If the money disappears, you have no regulator to complain to, and your family can't prove where it came from.
 
-**Best for:** An alternative to Western Union for cash pickup, sometimes with slightly better rates.
+**Never let anyone use your German account to pass money on**, even for a commission. That can make you the unlicensed operator.
 
-### 6. Bank SWIFT Transfer (Sparkasse, Deutsche Bank, Commerzbank, etc.)
+## Tax Relief in Germany for Supporting Family
 
-Sending money through your German bank via SWIFT is the most expensive option and should be avoided for regular remittances.
+Sending money home isn't taxed in itself, but you may be able to **deduct support for close relatives** under [Section 33a of the Income Tax Act](https://www.gesetze-im-internet.de/estg/__33a.html).
 
-- **Fee:** €15-45 per transfer (sending fee) + possible intermediary bank fees (€10-25) + receiving bank fee in Pakistan (PKR 500-1,500)
-- **Exchange rate:** 3-6% markup over mid-market rate
-- **Speed:** 3-5 business days
-- **Delivery options:** Bank deposit only
-- **Payment methods:** From your German bank account
+**Who counts:** people you must support under German law. That covers your spouse and [relatives in a direct line](https://www.gesetze-im-internet.de/bgb/__1601.html), such as parents. Your spouse's parents can count too. Brothers and sisters don't count. Neither do children if you or anyone else is entitled to Kindergeld or the child tax allowance for them.
 
-**Best for:** Almost never the best option. Only consider for very large transfers (€10,000+) where the flat fee becomes a smaller percentage, or when the receiving party specifically requires a SWIFT transfer for documentation purposes.
+**How much:** the finance ministry puts Pakistan in [country group 4](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2026-11-23-beruecks-auslaendischer-verhaeltnisse.pdf?__blob=publicationFile&v=3) for both 2026 and 2027, so you get a quarter of the normal maximum. For 2026 that's a quarter of [EUR 12,348](https://www.gesetze-im-internet.de/estg/__32a.html), or **EUR 3,087 per supported person per year**. It lowers your taxable income, so your tax saving is smaller than that. The 2027 figure could rise slightly, because a tax reform [didn't pass before the new year](https://www.haufe.de/oeffentlicher-dienst/entgelt/einkommensteuerreformgesetz-2027_150_706260.html) and may apply retroactively.
 
-## Cost Comparison Table: Real Numbers
+**How you must pay:** since 2025, only a **transfer to the supported person's own bank account** counts. The [finance ministry's rules](https://www.steuerschroeder.de/blog/wp-content/uploads/2025/10/2025-10-15-ausland-hinweise-unterhaltsaufw.pdf) (copy on a tax adviser's site) say:
 
-Here is what your recipient actually receives in Pakistan when you send different amounts. All calculations use the mid-market rate of 325 PKR/EUR as the benchmark (March 2026). Actual rates fluctuate daily - use these for comparison, not as exact quotes.
+| How you send it | Counts for tax relief? |
+|---|---|
+| Bank transfer to their account | Yes |
+| Transfer service paying into their bank account | Yes |
+| Mobile wallet with no clear link to a bank account | Normally no |
+| Cash, including cash carried by a friend | No |
 
-### Sending €500
+Cash pickup isn't named, but it doesn't reach a bank account, so don't expect it to count.
 
-| Service | Fee | Rate Offered (PKR/EUR) | Rate Markup | Recipient Gets (PKR) | Cost vs Mid-Market |
-|---------|-----|----------------------|-------------|----------------------|-------------------|
-| **Wise** | ~€3.25 | 325.00 | 0% | 161,444 | €3.25 |
-| **Remitly** (Economy) | €1.99 | 320.00 | 1.5% | 159,368 | €9.68 |
-| **Remitly** (Express) | €3.99 | 317.00 | 2.5% | 157,162 | €13.97 |
-| **Xe** | €0 | 321.75 | 1.0% | 160,875 | €5.00 |
-| **Western Union** | €4.99 | 312.00 | 4.0% | 154,440 | €24.10 |
-| **MoneyGram** | €3.99 | 315.00 | 3.1% | 156,174 | €16.87 |
-| **Bank SWIFT** | €25+ | 309.00 | 4.9% | ~147,775 | €41.50+ |
+**What else the tax office checks:**
 
-### Sending €1,000
+- Your relative must need the support and have little money of their own. Their income can reduce the amount.
+- People of working age are expected to work, with exceptions such as illness or caring for a child under six. This test doesn't apply to your spouse.
+- Money for a shared household is divided by everyone living there, including people who don't qualify.
+- Your own income can limit the deduction for anyone except your spouse.
+- You need a signed maintenance declaration (*Unterhaltserklärung*) for each person, normally confirmed by their local authority. Two-language forms are on the [federal forms site](https://www.formulare-bfinv.de). You may also have to prove your relative's income.
+- **Timing matters.** For anyone except your spouse, a first payment in December counts for only one month. Start early and pay regularly.
 
-| Service | Fee | Rate Offered (PKR/EUR) | Rate Markup | Recipient Gets (PKR) | Cost vs Mid-Market |
-|---------|-----|----------------------|-------------|----------------------|-------------------|
-| **Wise** | ~€6.50 | 325.00 | 0% | 322,888 | €6.50 |
-| **Remitly** (Economy) | €1.99 | 320.00 | 1.5% | 319,341 | €17.39 |
-| **Xe** | €0 | 321.75 | 1.0% | 321,750 | €10.00 |
-| **Western Union** | €7.99 | 312.00 | 4.0% | 309,508 | €41.21 |
-| **MoneyGram** | €5.99 | 315.00 | 3.1% | 313,154 | €30.71 |
-| **Bank SWIFT** | €35+ | 309.00 | 4.9% | ~298,185 | €79.00+ |
+Our [tax guide](/taxes-germany-guide-pakistani-expats/) explains how to file a return. For large sums or several relatives, ask a tax adviser or a *Lohnsteuerhilfeverein* (income tax help association).
 
-### Sending €2,000
+### Large gifts are different
 
-| Service | Fee | Rate Offered (PKR/EUR) | Rate Markup | Recipient Gets (PKR) | Cost vs Mid-Market |
-|---------|-----|----------------------|-------------|----------------------|-------------------|
-| **Wise** | ~€13.00 | 325.00 | 0% | 645,775 | €13.00 |
-| **Remitly** (Economy) | €1.99 | 320.00 | 1.5% | 639,363 | €32.77 |
-| **Xe** | €0 | 321.75 | 1.0% | 643,500 | €20.00 |
-| **Western Union** | €9.99 | 312.00 | 4.0% | 621,067 | €78.40 |
-| **MoneyGram** | €7.99 | 315.00 | 3.1% | 627,661 | €57.46 |
-| **Bank SWIFT** | €40+ | 309.00 | 4.9% | ~605,640 | €148.00+ |
+Reasonable support for living costs is [exempt from German gift tax](https://www.gesetze-im-internet.de/erbstg_1974/__13.html). A large gift, such as money for a house, may not be. The [tax-free amount](https://www.gesetze-im-internet.de/erbstg_1974/__16.html) is EUR 20,000 for a parent or sibling and EUR 500,000 for a spouse. Gifts to the same person [over ten years](https://www.gesetze-im-internet.de/erbstg_1974/__14.html) are added together. You and the recipient normally have to [tell the tax office in writing](https://www.gesetze-im-internet.de/erbstg_1974/__30.html) about a taxable gift within three months, so get advice before you send a large one.
 
-**Key takeaway:** Wise saves you roughly **€20-135 per transfer** compared to traditional methods like Western Union and bank SWIFT, depending on the amount. Over 12 monthly transfers of €1,000, that is **€200-400 saved per year** - money your family could actually use.
+## Do You Have to Report a Transfer?
 
-> **Note:** These figures are illustrative estimates based on typical fee structures and exchange rate markups as of March 2026. Always check the live rate and total received amount on each platform before sending.
+**Only above EUR 50,000.** If you live in Germany and pay more than that to someone abroad, or receive more than that from them, you must [report it to the Bundesbank](https://www.bundesbank.de/de/service/meldewesen/aussenwirtschaft/information-privatpersonen). The old limit of EUR 12,500 ended on 1 January 2025.
 
-## Speed Comparison
+- **It's your job, not your bank's.** A note from the bank is only a reminder.
+- **How:** private people who rarely report can do it by email or phone, on +49 69 9566 14800.
+- **When:** the Bundesbank asks for it in the same month. The [legal deadline](https://www.gesetze-im-internet.de/awv_2013/__71.html) is the seventh working day of the following month.
+- **Exception:** transfers between your own accounts don't count, unless the money is for buying something valuable abroad.
 
-| Service | Bank Deposit | Cash Pickup | Mobile Wallet |
-|---------|-------------|-------------|---------------|
-| **Wise** | 1-2 business days | N/A | N/A |
-| **Remitly** (Express) | Within hours | Minutes | Minutes |
-| **Remitly** (Economy) | 3-5 business days | N/A | N/A |
-| **Xe** | 1-3 business days | 1-2 days | N/A |
-| **Western Union** | 1-3 business days | Minutes | N/A |
-| **MoneyGram** | 1-2 business days | Minutes | Minutes |
-| **Bank SWIFT** | 3-5 business days | N/A | N/A |
+**Carrying cash?** If you leave Germany for Pakistan with EUR 10,000 or more, you must [declare it to customs](https://www.zoll.de/DE/Privatpersonen/Reisen/Reisen-in-einen-Nicht-EU-Staat/Einschraenkungen/Barmittel/barmittel_node.html) first.
 
-If speed is critical - say, a family emergency - Remitly Express or Western Union cash pickup gets money into hands within minutes. For regular monthly transfers, same-day or next-day delivery from Wise is more than fast enough.
+## Tax in Pakistan: What the PKR 5 Million Rule Means
 
-## Receiving Options in Pakistan
+This rule is often described as a tax-free allowance. It isn't quite that.
 
-### Bank Deposit
+Pakistan's tax office (FBR) can ask people to explain money they can't account for. [Section 111(4)](https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf) of the income tax law protects foreign remittances from that question, up to **PKR 5 million per tax year**. That's about EUR 17,100 at the State Bank rate above. The money must arrive through normal banking channels and be converted to rupees by a bank, which issues a certificate. Exchange companies and money transfer operators count too.
 
-The most common and recommended method. Your recipient needs:
-- A Pakistani bank account (savings or current)
-- The bank's IBAN or account number
-- Bank name and branch code (some services only need the IBAN)
+- **Above PKR 5 million,** the money isn't automatically taxed, but your family may have to show where it came from. Keep payslips and transfer records.
+- **Every year,** your relative should ask their bank for the encashment certificate.
+- **The rule doesn't make other income tax-free.** Payment for work is treated differently from family support.
 
-**Recommended Pakistani banks for receiving:**
+## Roshan Digital Account: For Your Own Money
 
-- **HBL (Habib Bank Limited)** - Pakistan's largest bank, extensive branch and ATM network, reliable for receiving international transfers
-- **UBL (United Bank Limited)** - Strong digital banking, UBL Digital app works well for tracking incoming transfers
-- **MCB (Muslim Commercial Bank)** - Wide branch network, good for recipients in smaller cities
-- **Meezan Bank** - Pakistan's largest Islamic bank, a popular choice for those who prefer Shariah-compliant banking
-- **Allied Bank / Bank Alfalah** - Both have extensive networks and handle remittances efficiently
+A [Roshan Digital Account](https://www.sbp.org.pk/our-operations/roshan-digital-accounts) is a Pakistani bank account that you open online from abroad. It suits saving or investing in Pakistan more than monthly family support. You can fund it only from abroad, and you can move the money back out without State Bank approval.
 
-**Tip:** Make sure your recipient's bank account is in PKR (rupee account), not a foreign currency account, unless you specifically want them to receive in euros or dollars.
+If you declare your income without documents, the State Bank limits incoming transfers to [USD 5,000 a month](https://www.sbp.org.pk/assets/documents/circulars/BPRD-2026-CL9-Consolidated-Customer-Onboarding-Framework.pdf). Check how Germany taxes any profit before you invest.
 
-### JazzCash
+## Sending Money from Pakistan to Germany
 
-JazzCash is Pakistan's largest mobile wallet with over 121,000 agent locations. Receiving international remittances on JazzCash is straightforward:
+This direction is much stricter. Money leaves Pakistan under State Bank rules, and the bank needs an approved purpose and documents.
 
-- Recipient needs a registered and active JazzCash account (linked to their CNIC)
-- Money arrives directly into the mobile wallet
-- Can be cashed out at any JazzCash agent or used for bill payments, mobile top-ups, and online shopping
-- **Supported by:** Remitly, MoneyGram, WorldRemit, and others
+- **Students:** banks can send up to [USD 70,000 per calendar year](https://www.sbp.org.pk/assets/document/Chapter-17-foreign-exchange-manual.pdf) for tuition and living costs (Chapter 17, paragraph 38). You need an admission letter and other papers. Our [blocked account guide](/blocked-account-germany-pakistan-fintiba-expatrio/) lists them.
+- **Family living abroad temporarily:** the State Bank considers requests for living costs (paragraph 46). They need a certificate from the Pakistani embassy.
+- **Cash:** adults can take out up to [USD 5,000 per visit and USD 30,000 a year](https://www.sbp.org.pk/assets/documents/press-release/Pr2-08-Nov-2022.pdf) in foreign currency. This limit dates from 2022, so confirm it before you fly.
+- **Pakistani bank cards:** the same 2022 notice caps international card spending at USD 30,000 a year. Banks also collect an advance tax of [0.5%](https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf), cut from 5% in 2026. The rate doubles for people who aren't on the FBR's active taxpayers' list.
 
-**Best for:** Recipients who do not have bank accounts or who live in areas with limited bank branches.
+For savings, a property sale or an inheritance, ask your bank in Pakistan which rule applies before you plan around the money. **Wise can't help here:** you [can't pay in rupees](https://wise.com/help/articles/2932334/guide-to-pkr-transfers) from a Pakistani bank.
 
-### Easypaisa
+## Frequently Asked Questions
 
-Similar to JazzCash, Easypaisa is another major mobile wallet in Pakistan:
+### Is it cheaper to send one large amount?
 
-- Recipient needs a registered Easypaisa account
-- Instant receipt of funds
-- Cash-out at Easypaisa agent locations
-- **Supported by:** Remitly, MoneyGram, WorldRemit
+Sometimes. Wise's fee was EUR 4.73 for EUR 500 and EUR 8.21 for EUR 1,000, so one larger transfer saved about EUR 1.25. Monthly payments are often safer for German tax relief.
 
-### Cash Pickup
+### Can my family win a prize for receiving money?
 
-Your recipient walks into a Western Union or MoneyGram agent location with their CNIC and a reference number, and collects cash. No bank account needed.
+Yes. Since October 2026, banks in Pakistan have run the free [Pasban prize draw](https://www.sbp.org.pk/assets/documents/press-release/PR-25-September-2026.pdf). It's for people who receive at least USD 100 into a bank account in each month of a quarter. The first draw is set for 15 January 2027. Entry costs nothing, so anyone asking for a fee to release a prize is a scammer.
 
-- **Western Union:** Over 20,000 locations in Pakistan
-- **MoneyGram:** Over 10,000 locations
-- **Best for:** Urgent transfers, recipients without bank accounts, small towns
+## Your Next Step
 
-## Step-by-Step: Setting Up Wise (Our Recommended Service)
+Before your next transfer, compare the final rupee amount at two licensed providers. If you support your parents or spouse, send it to their own bank account and save every receipt from January onwards.
 
-Here is how to set up Wise in Germany and send your first transfer to Pakistan.
-
-### Step 1: Create Your Wise Account
-
-1. Go to [wise.com](https://wise.com) or download the Wise app (iOS / Android)
-2. Sign up with your email address or Google/Apple account
-3. Select Germany as your country of residence
-
-### Step 2: Verify Your Identity
-
-1. Upload a photo of your passport or German Aufenthaltstitel (residence permit)
-2. Take a selfie for identity verification
-3. Provide your German address (Anmeldung address)
-4. Verification usually takes a few hours but can take up to 2 business days
-
-### Step 3: Set Up Your First Transfer
-
-1. Click "Send money"
-2. Enter the amount in EUR (e.g., €500)
-3. Select PKR as the recipient currency
-4. Wise immediately shows you:
-   - The exact fee (e.g., €3.25)
-   - The exchange rate (mid-market rate)
-   - The exact amount your recipient will get in PKR
-5. Review and confirm
-
-### Step 4: Add Your Recipient
-
-1. Enter your recipient's full name (must match their bank account name exactly)
-2. Enter their Pakistani bank account number or IBAN
-3. Select their bank from the dropdown (HBL, UBL, MCB, Meezan, etc.)
-
-### Step 5: Pay for the Transfer
-
-1. Choose your payment method:
-   - **Bank transfer (SEPA):** Cheapest option, takes a few hours to process
-   - **Debit card:** Slightly higher fee, instant processing
-   - **Credit card:** Highest fee, instant processing
-2. For SEPA, Wise gives you their bank details - transfer from your German bank (Sparkasse, N26, ING, etc.)
-3. Once Wise receives your payment, conversion happens at the mid-market rate
-
-### Step 6: Track and Confirm
-
-1. Track the transfer status in the Wise app or website
-2. You get notifications at each step: payment received, converted, sent, delivered
-3. Your recipient gets the PKR in their bank account, usually within 1-2 business days
-
-**Pro tip:** If you send money regularly, save your recipient's details. Future transfers take less than 2 minutes.
-
-> If you do not have a German bank account yet, read our guide on [how to open a bank account in Germany as a Pakistani](/open-bank-account-germany-guide-pakistanis/) - it covers everything from N26 and Wise to traditional Sparkasse accounts.
-
-## Tips for Getting the Best Exchange Rate
-
-### 1. Always Compare Before Sending
-
-Never assume the same service is cheapest every time. Exchange rate markups fluctuate. Spend 2 minutes checking Wise and Remitly before each transfer. Use the "recipient gets" amount as your comparison metric - not the fee or rate in isolation.
-
-### 2. Send by Bank Transfer, Not Card
-
-Paying by SEPA bank transfer is almost always cheaper than debit or credit card. The fee difference can be 0.5-1% of the transfer amount. If you are not in a rush, always choose bank transfer.
-
-### 3. Send Larger Amounts Less Frequently
-
-If you send €500 every month, consider sending €1,000 every two months instead. The flat fee component becomes proportionally smaller on larger transfers. Of course, only do this if your family's cash flow allows it.
-
-### 4. Avoid Weekends and Holidays
-
-Currency markets are closed on weekends. Some services process weekend transfers at Monday's rate, which may be different from what you saw on Friday. For the most predictable rates, initiate transfers during European banking hours on weekdays.
-
-### 5. Set Rate Alerts
-
-Wise and Xe both let you set exchange rate alerts. If you have flexibility on timing, set an alert for your target rate (e.g., "notify me when EUR/PKR crosses 330") and send when the rate is favorable.
-
-### 6. Never Use Airport or Hotel Currency Exchange
-
-This should go without saying, but airport exchange counters offer rates that are 5-10% worse than online services. Never use them for remittances.
-
-## Tax Implications: What You Need to Know
-
-### Germany Side
-
-**Germany does not tax remittances.** Sending money to your family in Pakistan is not a taxable event in Germany. There is no limit on how much you can send, and you do not need to report personal remittances on your German tax return.
-
-However, if you are sending very large amounts (€12,500 or more in a single transaction or within a month), German banks are required to report this to the Bundesbank for statistical purposes under the Außenwirtschaftsverordnung (Foreign Trade Regulation). This is an automatic reporting requirement - it does not trigger any tax liability, but be aware that large transfers are tracked.
-
-### Pakistan Side
-
-**Pakistan does not tax incoming remittances through official channels** - but documentation matters.
-
-- Foreign remittances up to **PKR 5 million per year** (approximately €15,000) received through official banking channels are exempt from income tax without detailed source documentation
-- For amounts exceeding PKR 5 million, the Federal Board of Revenue (FBR) may ask for source documentation (employment contract, salary slips, bank statements from Germany)
-- Remittances through **unofficial channels (hawala/hundi)** are illegal and may attract a 10% withholding tax if discovered, plus legal consequences
-- Your recipient should keep **bank encashment certificates** for all incoming remittances - these serve as proof that the money came through legal channels and may be needed for tax filings or property purchases
-
-**Critical advice:** Always send money through official, regulated channels (Wise, Remitly, Western Union, bank transfer). Apart from the legal issues, official remittances help Pakistan's foreign exchange reserves and contribute to the country's economic data. The State Bank of Pakistan actively encourages formal remittance channels and has made it easier than ever through initiatives like the Roshan Digital Account.
-
-## Roshan Digital Account: A Special Option for Overseas Pakistanis
-
-The **Roshan Digital Account (RDA)** is a State Bank of Pakistan initiative launched specifically for Non-Resident Pakistanis (NRPs). It is not a remittance service per se, but it provides a Pakistani bank account that you can open and manage entirely from Germany - no need to visit Pakistan.
-
-### What RDA Offers
-
-- **Open a Pakistani bank account remotely** with banks like HBL, UBL, Meezan, MCB, Allied Bank, Standard Chartered, and others
-- **Send money to your own account** in Pakistan via SWIFT transfer (reduced correspondent bank fees - typically $5-9 per transaction)
-- **Invest in Naya Pakistan Certificates** - fixed-income government securities with attractive returns (denominated in PKR or USD)
-- **Invest in the Pakistan Stock Exchange** directly
-- **Buy property in Pakistan** with full repatriation rights (you can bring the sale proceeds back to Germany)
-- **Full repatriation** - you can move money back out of Pakistan without SBP approval, up to the balance in your RDA
-
-### Who Should Use RDA?
-
-RDA is not ideal for regular family remittances (SWIFT fees are higher than Wise, and the process is slower). But it is excellent if you want to:
-
-- Invest in Pakistani government bonds (Naya Pakistan Certificates offer competitive rates)
-- Buy property in Pakistan with legal protection and repatriation rights
-- Maintain a Pakistani bank account for your own use when visiting
-- Invest in the Pakistan Stock Exchange from Germany
-
-If you are interested in Pakistani real estate investment, check our detailed guide on [buying property in Germany as a Pakistani expat](/buy-property-germany-pakistani-expat-guide/) - many of the financial principles apply to both markets.
-
-## Regular vs. One-Time Transfers: Which Approach?
-
-### Regular Monthly Transfers
-
-If you send money home every month (as most Pakistani expats do), here is the optimal setup:
-
-1. **Primary service: Wise** - Set up your recipient once, send via SEPA bank transfer each month. Lowest total cost for bank-to-bank transfers
-2. **Backup service: Remitly** - Keep an account active for situations where you need faster delivery or mobile wallet delivery (JazzCash/Easypaisa)
-3. **Emergency backup: Western Union** - For urgent cash pickup when your family needs money within minutes
-
-**Monthly routine:** On payday (or whenever you send), open Wise, enter the amount, confirm, and pay by bank transfer. The whole process takes under 3 minutes once set up.
-
-### One-Time Large Transfers
-
-For large transfers (buying property, car, wedding expenses, etc.):
-
-1. **Compare rates carefully** - the exchange rate difference on €5,000-20,000 is significant
-2. **Consider splitting across 2-3 days** - if the amount is very large and you want to average out exchange rate fluctuations
-3. **Use Wise for amounts up to €10,000** - still the best rate in most cases
-4. **Consider RDA for investment transfers** - especially if you want repatriation rights
-5. **Document everything** - keep screenshots of rates, confirmation emails, and bank statements for both German and Pakistani tax records
-
-## Common Mistakes Pakistani Expats Make
-
-### 1. Using Their German Bank for SWIFT Transfers
-
-Your Sparkasse or Deutsche Bank will happily send a SWIFT transfer to Pakistan - and charge you €25-40 in fees plus a terrible exchange rate. Use Wise instead and save 70-80% on costs.
-
-### 2. Not Checking the Exchange Rate
-
-"Zero fee" means nothing if the exchange rate is 3% worse than mid-market. Always compare the total PKR received, not just the advertised fee.
-
-### 3. Using Hawala/Hundi
-
-Informal money transfer channels are illegal in both Germany and Pakistan. Beyond the legal risk, you have zero protection if the money disappears. And you are depriving Pakistan of official foreign exchange reserves that the country desperately needs.
-
-### 4. Sending Cash with Travelers
-
-Carrying more than €10,000 in cash across borders without declaring it is illegal under EU regulations. Undeclared cash can be seized. Even amounts under €10,000 can raise questions. Use official digital channels instead.
-
-### 5. Never Comparing Services
-
-The cheapest service last year might not be cheapest this year. Remittance companies frequently adjust their fees and exchange rate markups. Spend 2 minutes comparing before each transfer.
-
-## Managing Costs: How Remittances Fit Your Budget
-
-If you are living in Germany on a typical salary, remittances are probably one of your biggest monthly expenses after rent. To understand how remittances fit into your overall financial picture, read our detailed breakdown of the [cost of living in Germany for Pakistanis in 2026](/cost-of-living-germany-2026-pakistanis/).
-
-A good rule of thumb: most Pakistani expats in Germany send 15-25% of their net salary home. On a net salary of €2,500/month, that is €375-625 per month in remittances. At that level, saving even 2% on transfer costs puts an extra €90-150 per year in your family's pocket.
-
-## Summary: Our Recommendations
-
-| Scenario | Best Service | Why |
-|----------|-------------|-----|
-| Regular monthly transfers | **Wise** | Lowest total cost (mid-market rate + small fee) |
-| Need mobile wallet delivery | **Remitly** | Delivers to JazzCash and Easypaisa |
-| Urgent cash pickup | **Western Union** | Largest agent network in Pakistan, minutes delivery |
-| Investment in Pakistan | **Roshan Digital Account** | Repatriation rights, Naya Pakistan Certificates |
-| Very large transfers (€10,000+) | **Wise** (or compare with Xe) | Percentage fee stays low even on large amounts |
-| First-time sender | **Remitly** | Fee-free first transfer with promotional rate |
-
-The bottom line: **Wise is the best option for most Pakistani expats in Germany** for regular transfers. Set it up once, link your German bank account, save your recipient's details, and each monthly transfer takes less than 3 minutes. Your family gets more rupees, and you keep more euros.
-
-Stop overpaying. The money you save on transfer fees is money your family can actually use.
-
----
-
-*Last verified: March 2026. Exchange rates and fees change frequently - always confirm the current rate and total received amount on the provider's website before sending. This article contains general information about financial services and is not financial advice.*
+**Disclaimer:** This article is for informational purposes only and is not legal, tax or financial advice. Prices and rules change. Check them with the provider or authority before you send money.

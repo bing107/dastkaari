@@ -262,11 +262,11 @@ The new Consular Services Portal is expected to reduce wait times because the pr
 | A1 preparation course (optional) | PKR 30,000-60,000 |
 | Document attestation (MoFA) | PKR 2,000-5,000 per document |
 | Certified translation of documents | PKR 3,000-8,000 per document |
-| Visa application fee (adult) | EUR 75 (approximately PKR 25,000) |
-| Visa application fee (child under 18) | EUR 37.50 (approximately PKR 12,500) |
+| Visa application fee (adult) | EUR 75 (approximately PKR 22,000) |
+| Visa application fee (child under 18) | EUR 37.50 (approximately PKR 11,000) |
 | Travel health insurance | EUR 30-50 for the initial period |
 | Residence permit fee in Germany | Approximately EUR 100 per person |
-| **Total estimated cost per adult** | **EUR 300-500 (PKR 100,000-165,000)** |
+| **Total estimated cost per adult** | **EUR 300-500 (about PKR 88,000-146,000)** |
 
 Note: The visa fee is non-refundable, even if the application is rejected.
 

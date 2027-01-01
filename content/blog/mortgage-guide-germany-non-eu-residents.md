@@ -162,7 +162,7 @@ A few things that genuinely move the needle for non-EU applicants:
 
 **Build your Schufa profile first.** This takes time. A bank account, a mobile phone contract, and a credit card used responsibly all help. Read our [settling-in checklist](/first-30-days-germany-checklist-pakistanis/) for what to set up when you arrive.
 
-**Have your down payment clearly in a German bank account.** Funds sitting in a Pakistani bank account need to be transferred and documented. Use a service like {{< affiliate "wise" >}} to transfer money internationally with competitive exchange rates, then let the funds settle for a few months before applying.
+**Have your down payment clearly in a German bank account.** Money in a Pakistani bank account has to leave Pakistan under State Bank rules, so ask your bank there which rule applies and which documents it needs. Wise can't help with this step, because you [can't pay in rupees from a Pakistani bank](https://wise.com/help/articles/2932334/guide-to-pkr-transfers). Start early and keep every document, because the German bank will ask where the money came from.
 
 **Apply to multiple lenders in a short window.** Credit inquiries cluster-count as one in Schufa if made within 10 days. Your broker can submit to multiple banks simultaneously without damaging your score.
 
@@ -174,7 +174,7 @@ The main requirements: a stable German income, enough cash for a 25-40% down pay
 
 Start with a mortgage broker rather than cold-applying to banks directly. Brokers understand which lenders are currently open to non-EU applicants and can save you both time and unnecessary Schufa inquiries.
 
-For the full property-buying picture, read our guide to [buying property in Germany as a Pakistani expat](/buy-property-germany-pakistani-expat-guide/). And when you're ready to send your down payment savings back from Pakistan, {{< affiliate "wise" >}} offers transparent exchange rates with no hidden fees.
+For the full property-buying picture, read our guide to [buying property in Germany as a Pakistani expat](/buy-property-germany-pakistani-expat-guide/). If your down payment is still in Pakistan, read about [sending money from Pakistan to Germany](/send-money-pakistan-germany-cheapest-ways/#sending-money-from-pakistan-to-germany) before you plan around it.
 
 ---
 

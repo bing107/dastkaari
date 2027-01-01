@@ -246,9 +246,9 @@ You can deduct charitable donations up to 20% of your gross income on your annua
 
 Eid is not complete without sending Eidi to nieces, nephews, and younger cousins back in Pakistan. The good news: transferring money from Germany to Pakistan is easy and affordable.
 
-**Best options (cheapest and fastest):**
+**Options to compare:**
 
-- **Wise (formerly TransferWise):** Consistently the best exchange rates. Transfers arrive in 1-2 business days. Low fees.
+- **Wise:** Uses the market exchange rate and charges a separate fee. Pays into personal bank accounts only, usually the same day once the money is converted, which can take up to two working days. It isn't always the cheapest. Wise is one of our [affiliate partners](/disclaimer/).
 - **Remitly:** Good rates, offers instant transfer to Pakistani bank accounts or JazzCash/Easypaisa wallets.
 - **Western Union:** More expensive but useful for cash pickup if the recipient does not have a bank account.
 - **Your German bank (Auslandsüberweisung):** Usually the worst option - high fees, poor exchange rates, slow.

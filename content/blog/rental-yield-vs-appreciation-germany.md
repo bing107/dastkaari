@@ -97,7 +97,7 @@ Say your net yield is 3% and your mortgage costs 3.5%. Each month, the rent does
 
 As a non-EU resident, expect banks to ask for a larger down payment than they would from a German citizen, and your permit type matters. We cover this in detail in our [mortgage guide for non-EU residents](/mortgage-guide-germany-non-eu-residents/). Work out your numbers with the bank's offered rate before you fall in love with a flat.
 
-If your down payment is coming from savings in Pakistan, plan the transfer early and keep the paper trail. A service like {{< affiliate "wise" >}} can handle the currency conversion, and the bank will want to see where the money came from.
+If your down payment is coming from savings in Pakistan, plan the transfer early and keep the paper trail. Ask your bank in Pakistan which State Bank rule covers it, because [money leaving Pakistan](/send-money-pakistan-germany-cheapest-ways/#sending-money-from-pakistan-to-germany) needs an approved purpose and documents. The German bank will want to see where the money came from.
 
 ## Taxes on Rent and on Sale
 

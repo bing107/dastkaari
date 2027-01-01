@@ -123,7 +123,7 @@ KfW support reduces the cost of the project, but it does not remove the purchase
 
 You also still need a down payment. KfW loans are usually offered as a part of the financing, not the whole thing, so your bank decides how much equity it wants from you.
 
-If you plan to move your savings from Pakistan for the equity share, give the money time to arrive and to appear in your German account before you apply. A service like {{< affiliate "wise" >}} can help with the transfer itself, and your bank will want to see where the money came from.
+If you plan to move your savings from Pakistan for the equity share, give the money time to arrive and to appear in your German account before you apply. The transfer has to go through a bank in Pakistan under State Bank rules, so ask that bank first what it allows. Our [money transfer guide](/send-money-pakistan-germany-cheapest-ways/#sending-money-from-pakistan-to-germany) explains the limits. Your German bank will want to see where the money came from.
 
 ## Common Mistakes to Avoid
 

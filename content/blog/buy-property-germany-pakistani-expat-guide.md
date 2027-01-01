@@ -79,7 +79,7 @@ This is where many Pakistani expats get caught off guard. German banks require a
 | Blue Card holder (30%) | EUR 90,000 | EUR 36,000 | **EUR 126,000** |
 | Non-resident (50%) | EUR 150,000 | EUR 36,000 | **EUR 186,000** |
 
-These numbers are real. If you are transferring funds from Pakistan, plan well in advance. Use services like [Wise](https://wise.com) for transparent exchange rates and lower transfer fees compared to traditional banks.
+These numbers are real. If you are transferring funds from Pakistan, plan well in advance. Money can only leave Pakistan under State Bank rules, so ask your bank there what it allows before you sign anything. Wise can't help, because you [can't pay in rupees from a Pakistani bank](https://wise.com/help/articles/2932334/guide-to-pkr-transfers).
 
 ### Which Banks Lend to Expats?
 
@@ -351,7 +351,7 @@ If you earn rental income in Germany and want to send money to Pakistan:
 
 - Germany has a **double taxation agreement** with Pakistan. You will not be taxed twice on the same income.
 - Rental income from German property is taxed in Germany first. Pakistan generally exempts this income or provides a credit for German taxes paid.
-- Use services like Wise or Remitly for efficient transfers. Traditional bank wire transfers can cost EUR 25-50 per transfer plus unfavorable exchange rates.
+- Compare the rupees that arrive at two or three licensed providers each time. Our [money transfer guide](/send-money-pakistan-germany-cheapest-ways/) has dated prices. If you send more than EUR 50,000 to someone else abroad, you must [report it to the Bundesbank](https://www.bundesbank.de/de/service/meldewesen/aussenwirtschaft/information-privatpersonen).
 
 Consult a tax advisor (Steuerberater) who understands both German and Pakistani tax law, especially for larger amounts.
 

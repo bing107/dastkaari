@@ -208,7 +208,7 @@ Here is what a **comfortable single professional lifestyle** costs across German
 | **Total expenses** | **€1,558** |
 | **Remaining (savings + remittance)** | **€1,242** |
 
-That is roughly **PKR 400,000** per month available for savings and sending home. Not bad at all.
+That is roughly **PKR 360,000** per month (at about PKR 292 per euro on 31 December 2026) available for savings and sending home. Not bad at all.
 
 ### Budget 2: Couple in Frankfurt (One Income)
 
@@ -266,16 +266,16 @@ Even in entry-level roles, you can comfortably live in Germany and send money ho
 
 ## Sending Money Home: Remittances to Pakistan
 
-Most Pakistani expats in Germany send money home regularly. The cheapest and fastest way to do this in 2026 is through **[Wise](https://wise.com)** (formerly TransferWise). Here is how the main options compare:
+Many Pakistanis in Germany send money home regularly. No provider is always the cheapest, so compare the rupees that arrive each time. These are the prices for EUR 1,000 on 1 January 2027, from [Wise's comparison data](https://wise.com/gb/compare/?sourceCurrency=EUR&targetCurrency=PKR&sendAmount=1000), in alphabetical order:
 
-| Service | Transfer Fee (€1,000 to PKR) | Exchange Rate | Speed | Notes |
-|---------|------------------------------|---------------|-------|-------|
-| **Wise** | €3 – €7 | Mid-market rate | 1–2 days | Best overall value. Transparent fees. |
-| Western Union | €5 – €15 | Marked-up rate (1.5–3% worse) | Minutes to 1 day | Higher total cost due to rate markup |
-| Bank wire (Deutsche Bank, Commerzbank) | €15 – €35 | Poor rate (2–4% markup) | 3–5 days | Most expensive option |
-| Remitly | €2 – €5 | Competitive rate | 1–3 days | Good alternative to Wise |
+| Service | Fee | Rate (PKR per euro) | Rupees received |
+|---------|-----|---------------------|-----------------|
+| Deutsche Bank (sender pays all charges) | EUR 36.55 | 287.85 | 277,333 |
+| Remitly | EUR 0 | 291.00 | 291,000 |
+| Western Union | EUR 2.99 | 288.13 | 287,266 |
+| Wise | EUR 8.21 | 291.38 | 288,988 |
 
-**Our recommendation:** Set up a Wise account as soon as you have your German bank account. You will save hundreds of euros per year compared to traditional bank transfers. For a monthly remittance of €500, the difference between Wise and a bank wire can be €20–€40 per transfer - that adds up to €240–€480 per year.
+Wise is one of our [affiliate partners](/disclaimer/) and also a competitor in this comparison. Our [money transfer guide](/send-money-pakistan-germany-cheapest-ways/) explains the prices, the tax relief for supporting family and the reporting rules.
 
 ## Money-Saving Tips for Pakistanis in Germany
 
@@ -344,7 +344,7 @@ Now that you know what living in Germany costs, here are the logical next steps:
 
 1. **Plan your move:** If you are considering the Blue Card route, read our [complete EU Blue Card guide for Pakistanis](/germany-blue-card-guide-pakistanis/) for step-by-step instructions.
 2. **Build your first-month budget:** Use the numbers above to plan for your security deposit, first month's rent, and initial setup costs. Budget €3,000–€5,000 for the first month.
-3. **Set up your finances early:** Open a Wise account before you leave Pakistan to have a cheap remittance channel ready from day one.
+3. **Set up your finances early:** Plan to open a [German bank account](/open-bank-account-germany-guide-pakistanis/) soon after you register your address. Don't count on Wise before you move: you [can't hold money with it](https://wise.com/help/articles/2813542/where-do-i-need-to-live-to-hold-money-with-wise) while you live in Pakistan.
 
 Germany is not cheap - but it offers something Pakistan's economy cannot: **stability, predictability, and upward mobility**. Your rent will not double overnight, your savings hold their value, and the social safety net means an unexpected hospital visit will not bankrupt you.
 
