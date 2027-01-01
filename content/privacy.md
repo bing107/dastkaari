@@ -2,17 +2,21 @@
 title: "Privacy Policy"
 date: 2026-03-09
 slug: "privacy"
-description: "How Dastkaari handles your data. We use Google Analytics and AdSense but collect no personal information. Read our full privacy policy."
+description: "How Dastkaari handles your data. We use Google Analytics and AdSense, and store your email address only if you join our newsletter. Read our full privacy policy."
 draft: false
 ---
 
-**Last updated:** March 9, 2026
+**Last updated:** January 1, 2027
 
 At Dastkaari ("we," "us," or "our"), we respect your privacy. This Privacy Policy explains what information we collect when you visit **dastkaari.com**, how we use it, and your rights as a visitor.
 
 ## What Data We Collect
 
-We do **not** require you to create an account, and we do **not** collect personal information through forms or registrations. Our data collection is limited to the analytics and advertising tools described below.
+We do **not** require you to create an account. The only personal information we ask for through a form is your email address, and only if you choose to join our newsletter. Beyond that, our data collection is limited to the analytics and advertising tools described below.
+
+## Newsletter
+
+If you sign up for our newsletter, your email address is stored by [Buttondown](https://buttondown.com/legal/privacy), a newsletter service based in the United States that sends our emails. We use it only to send you the updates you asked for, based on your consent (Art. 6(1)(a) GDPR). You confirm your address by email before you are added. Every email has an unsubscribe link, and you can ask us to delete your address at any time by writing to hello@dastkaari.com.
 
 ## Google Analytics (GA4)
 
@@ -47,13 +51,13 @@ Some of our content contains affiliate links to third-party services, including 
 
 We only recommend products and services we believe are genuinely useful for our audience.
 
-## No Personal Data Collection
+## What We Do Not Collect
 
 As of the last updated date, we do not:
 
 - Require user accounts or logins
-- Collect names, email addresses, or phone numbers through forms
-- Store any personal data on our servers
+- Collect names or phone numbers through forms
+- Store any personal data on our own servers (newsletter addresses are stored by Buttondown)
 
 If this changes in the future, we will update this policy accordingly.
 
@@ -67,7 +71,7 @@ Since our site serves an audience in the European Union, you have the following 
 - **Right to object** — You can object to data processing, including opting out of analytics and personalized advertising.
 - **Right to data portability** — You can request your data in a machine-readable format.
 
-Since we do not collect personal data directly, most of these rights pertain to data collected by third-party tools (Google Analytics, Google AdSense, Cloudflare). Please refer to their respective privacy policies to exercise your rights with those services.
+Apart from newsletter addresses, which you can ask us about directly, most of these rights pertain to data collected by third-party tools (Google Analytics, Google AdSense, Cloudflare). Please refer to their respective privacy policies to exercise your rights with those services.
 
 ## How to Opt Out of Tracking
 
