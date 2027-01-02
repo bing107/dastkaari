@@ -3,7 +3,7 @@ title: "Schufa Score in Germany: What It Is and How Pakistanis Can Build One"
 slug: "schufa-score-germany-guide-pakistanis"
 description: "What the Schufa score is, why landlords ask for it, and how Pakistani newcomers with no credit history can get a Schufa report and build a good score."
 date: 2026-12-22
-lastVerified: "2026-12-22"
+lastVerified: "2027-01-02"
 draft: true
 showDisclaimer: true
 categories: ["Settling In"]
@@ -29,7 +29,17 @@ Schufa also isn't the only credit agency in Germany. Others such as Crif and Cre
 
 ## What the Schufa Score Actually Measures
 
-The score is an estimate of how likely you are to pay your bills on time. In its current form it's shown as a percentage, where a higher number is better. Many people also see a verbal rating next to the number, such as "good" or "sufficient". The exact bands and the way the score is calculated are set by Schufa and change from time to time, so check Schufa's own explanation on its website rather than trusting a table from a forum post.
+The score is an estimate of how likely you are to pay your bills on time. Since 17 March 2026, Schufa shows it as a number of points on a scale from 100 to 999, and a higher number is better. The new score is based on 12 criteria that Schufa has published. It replaces the old percentage-based score, which is no longer what you'll see when you look at your own data.
+
+Schufa groups the points into classes. According to Schufa, these are the top three:
+
+- **776 to 999 points:** "excellent" (hervorragend), a low risk of default
+- **709 to 775 points:** "good" (gut), an average risk
+- **642 to 708 points:** "acceptable" (akzeptabel), a slightly higher risk
+
+Scores below that fall into weaker classes. Check Schufa's own explanation of the classes on its website rather than trusting a table from a forum post.
+
+The switch isn't instant. Companies are moving over gradually, and Schufa plans for the new score to replace its older industry scores by the end of 2028. So a company might still look at an older score for a while. Companies also make the final decision on a contract, not Schufa.
 
 What goes into your file, in broad terms:
 
@@ -70,6 +80,8 @@ Banks check your Schufa before lending. If you plan to buy property one day, sta
 
 You have a legal right under the EU data protection rules (GDPR, Article 15) to get a copy of the data a company stores about you. Schufa offers this as a **free data copy ("Datenkopie")**. You can request it on Schufa's website. It's meant for your own information and is a different product from the paid report.
 
+You can also see your new score for free at any time. Register for the free Schufa account (web or app), and you can check your data and your score there. Registration works with the online ID function of your ID card or residence permit, or with a letter containing a PIN. In the free account the score is updated quarterly, according to Schufa.
+
 Landlords generally don't accept the plain free data copy, because it's not formatted as a credit report. For rental applications, Schufa sells a paid report (the "BonitätsAuskunft") that you can show to landlords. Prices change, so look at the current price on Schufa's website before ordering. Schufa also has a digital option where the landlord is given a secure link instead of a PDF. Landlords usually say which version they want.
 
 A few practical tips:
@@ -91,7 +103,7 @@ When the file is empty, landlords usually want another kind of reassurance. Thes
 
 **Explain the situation upfront.** A short, polite note with your application, saying you've just moved and your Schufa is empty because you're new, helps. Landlords have seen it many times.
 
-**Offer the deposit in full.** German law caps a rental deposit at three months' net rent excluding utilities (BGB, section 551). You can't be asked for more than that, but you can show that you've got it ready.
+**Offer the deposit in full.** German law caps a rental deposit at three months' net cold rent, excluding utilities (BGB, section 551). You can't be asked for more than that, but you can show that you've got it ready. Tenants may also pay the deposit in three equal monthly instalments, so the cap is less heavy on your first month's budget.
 
 ## How to Build a Good Schufa Score
 
@@ -102,7 +114,7 @@ You build a score the boring way: by being a reliable customer for a while. Here
 3. **Keep one or two contracts in your own name.** A phone contract and an electricity contract that you pay without trouble are enough to show a pattern.
 4. **Don't apply for many loans and credit cards at once.** Each comparison shopping spree can look like desperation. If you compare loan offers, use the "Konditionsanfrage" (rate inquiry) option, which is designed not to affect your score.
 5. **Open a credit card only if you'd use it responsibly.** A card you pay off in full each month is fine. A card you max out is not.
-6. **Check your file once a year.** The free data copy lets you spot mistakes early.
+6. **Check your file once a year.** The free data copy and the free Schufa account let you spot mistakes early.
 
 If you send money back to family in Pakistan every month, keep that separate from your German account habits. A service like {{< affiliate "wise" >}} handles the transfer itself, but it won't change your Schufa. Your file only cares about the contracts and accounts that report to it.
 
@@ -127,7 +139,7 @@ If you spot an entry that's wrong, write to Schufa and the company that reported
 - Open a German current account in your first weeks
 - Choose prepaid or a simple contract for your phone at the start
 - Set up automatic payments for fixed bills
-- Request your free data copy after a few months to check it
+- Request your free data copy or register for the free Schufa account after a few months to check it
 - Order the paid report only when a landlord asks for it
 - Keep your payslips and employment contract ready for flat applications
 
@@ -139,6 +151,7 @@ For the next step in your move, read our [first 30 days in Germany checklist](/f
 
 ## Official and Primary Sources
 
-- Schufa Holding AG: schufa.de (free data copy, paid report, how the score works)
+- Schufa Holding AG: schufa.de (free data copy, free Schufa account, paid report, how the score works)
+- [Verbraucherzentrale, new Schufa score](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neuer-schufascore-die-wichtigsten-infos-123061)
 - GDPR, Article 15 (right of access), eur-lex.europa.eu
-- German Civil Code (BGB), section 551 on rental deposits: gesetze-im-internet.de
+- [German Civil Code (BGB), section 551 on rental deposits](https://www.gesetze-im-internet.de/bgb/__551.html)
