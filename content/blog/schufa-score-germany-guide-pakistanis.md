@@ -2,9 +2,9 @@
 title: "Schufa Score in Germany: What It Is and How Pakistanis Can Build One"
 slug: "schufa-score-germany-guide-pakistanis"
 description: "What the Schufa score is, why landlords ask for it, and how Pakistani newcomers with no credit history can get a Schufa report and build a good score."
-date: 2026-12-22
+date: 2027-01-02
 lastVerified: "2027-01-02"
-draft: true
+draft: false
 showDisclaimer: true
 categories: ["Settling In"]
 tags: ["Schufa", "Schufa score", "credit score Germany", "renting in Germany", "Pakistani expats", "settling in"]
