@@ -389,6 +389,7 @@ Many German companies use intermediaries (*Vermittler*) to find freelancers. Get
 3. **Get letters of intent early** - Even preliminary agreements help your application
 4. **Save at least EUR 10,000-15,000** - For the initial months while you build your client base
 5. **Learn basic German** - A1/A2 level is not required for most Freiberufler visas, but it helps immensely with bureaucracy and daily life
+6. **Ask a Protectorate of Emigrants office before you book a flight** - Pakistan's overseas ministry says [everyone leaving on a work visa](https://ophrd.gov.pk/Detail/MjZjNzE5OGItYjQyZC00MzFmLWE4YzEtZWYxNDgzNjQ1MmU2) must register there first. We couldn't confirm how the rule is applied to self-employment visas.
 
 ### After You Arrive
 
@@ -413,9 +414,9 @@ Many German companies use intermediaries (*Vermittler*) to find freelancers. Get
 The freelancer visa is initially temporary (1-3 years, renewable). After building a successful freelance career, you can apply for:
 
 - **Settlement permit (*Niederlassungserlaubnis*)** normally after **5 years**. The faster three-year route for the self-employed [doesn't cover freelance permits](https://www.gesetze-im-internet.de/aufenthg_2004/__21.html)
-- **German citizenship** after **5-8 years** (with B1 German, financial self-sufficiency, and integration requirements met)
+- **German citizenship** normally after [**5 years**](https://www.gesetze-im-internet.de/stag/__10.html) (with B1 German, secure income and the other conditions met)
 
-Since 2024, Germany no longer asks you to renounce your old nationality. Pakistan's embassy in Berlin said in [January](https://pakemb.de/wp-content/uploads/2026/01/IMG_2965.jpeg) and [March 2026](https://pakemb.de/wp-content/uploads/2026/03/reclamation_pakistani_nationality.jpg) that Pakistan now has a dual nationality arrangement with Germany, and that people of Pakistani origin who become German don't have to renounce their Pakistani nationality. If you formally renounced it earlier, you can [apply to reclaim it](https://pakemb.de/consular-services/reclamation-of-pakistani-nationality/). The passport office's [country list](https://dgip.gov.pk/immigration/dual_nationality.php) still carries an older, narrower note on Germany, and we couldn't find the legal notification itself. So ask your Pakistani mission for written confirmation before you apply.
+Since 2024, Germany no longer asks you to renounce your old nationality. Pakistan's embassy in Berlin said in [January](https://pakemb.de/wp-content/uploads/2026/01/IMG_2965.jpeg) and [March 2026](https://pakemb.de/wp-content/uploads/2026/03/reclamation_pakistani_nationality.jpg) that Pakistan now has a dual nationality arrangement with Germany, and that people of Pakistani origin who become German don't have to renounce their Pakistani nationality. If you formally renounced it earlier, you can [apply to reclaim it](https://pakemb.de/consular-services/reclamation-of-pakistani-nationality/). The passport office's [country list](https://dgip.gov.pk/immigration/dual_nationality.php) includes Germany too, but we couldn't find the legal notification itself. So ask your Pakistani mission for written confirmation before you apply. Our [dual citizenship guide](/germany-dual-citizenship-pakistan/) has the details.
 
 ## Frequently Asked Questions
 

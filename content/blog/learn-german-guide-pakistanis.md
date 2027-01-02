@@ -27,7 +27,7 @@ German is not optional for many immigration pathways. You need specific language
 
 - **Spouse/family reunification visas** - A1 certificate required before arrival
 - **Permanent residency (Niederlassungserlaubnis)** - B1 level required
-- **German citizenship** - B1 level (or B2 for naturalization under the new law)
+- **German citizenship** - [B1 level](https://www.gesetze-im-internet.de/stag/__10.html)
 - **Medical profession** - C1 level for Approbation (medical license)
 - **University admission** - B2 or C1 depending on the programme
 
@@ -106,7 +106,7 @@ Here is a quick reference for the German level required for different milestones
 | Spouse/family visa | **A1** | Must pass exam before visa issuance; Blue Card holder spouses are exempt |
 | Integration course completion | **B1** | Target level after 600-hour course |
 | Permanent residency (Niederlassungserlaubnis) | **B1** | Required after 5 years; 3 years if married to German citizen |
-| German citizenship (naturalization) | **B1-B2** | B1 minimum; new rules may require higher |
+| German citizenship (naturalization) | **B1** | Normally after 5 years of legal residence |
 | University admission (most programmes) | **B2-C1** | DSH-2 or TestDaF 4 typically required |
 | Medical Approbation (doctors) | **C1** | Plus Fachsprachprüfung (medical language exam) |
 | Nursing recognition | **B2** | For Berufsanerkennung |

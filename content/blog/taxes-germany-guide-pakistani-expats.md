@@ -437,7 +437,7 @@ Many Pakistanis compare German salaries to Gulf countries (UAE, Saudi Arabia) wh
 | Unemployment protection | Included - up to 12 months of benefits if you lose your job | None |
 | Kindergeld | €259/month per child | None |
 | Path to permanent residency | Yes, after 21–27 months (Blue Card) | Very difficult |
-| Path to citizenship | Yes, after 5–8 years | Nearly impossible |
+| Path to citizenship | Yes, normally after 5 years | Nearly impossible |
 
 The higher deductions in Germany buy you **social security, healthcare, pension rights, and a path to permanent settlement.** Your net salary is lower, but your total compensation - including benefits and long-term security - is often comparable or better.
 
